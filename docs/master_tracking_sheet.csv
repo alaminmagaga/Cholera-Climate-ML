@@ -1,0 +1,9 @@
+dataset_name,source,download_date,owner,status,notes_issues
+NCDC cholera reports,NCDC public reports,,,not_started,Manual extraction required
+Nigeria state boundaries,Public boundary dataset,,,not_started,Need state-name standardization
+CHIRPS rainfall,CHIRPS monthly precipitation,,,not_started,Aggregate to state-month
+ERA5 climate variables,ERA5 monthly reanalysis,,,not_started,Need registration and export workflow
+JMP WASH indicators,WHO/UNICEF JMP,,,not_started,Keep water and sanitation metrics only
+WorldPop population,WorldPop Nigeria,,,not_started,Use for total population and density
+Nigeria poverty layer,Public poverty dataset,,,not_started,Aggregate to state level
+JRC Global Surface Water,JRC GSW tiles,,,not_started,Process occurrence seasonality and maximum extent
