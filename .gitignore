@@ -1,0 +1,14 @@
+# Local/editor artifacts
+.claude/
+.tmp_*.html
+.vendor/
+**/__pycache__/
+
+# Downloaded and derived project data
+/data/boundaries/
+/data/climate/
+/data/ncdc/
+/data/Raw data/*
+!/data/Raw data/.gitkeep
+/data/processed_data/*
+!/data/processed_data/.gitkeep
