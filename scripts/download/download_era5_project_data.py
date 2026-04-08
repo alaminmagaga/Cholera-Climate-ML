@@ -107,8 +107,13 @@ def main() -> None:
     parser.add_argument("--start-year", type=int, default=2015)
     parser.add_argument("--end-year", type=int, default=2025)
     parser.add_argument("--output-dir", type=pathlib.Path, default=DEFAULT_OUTPUT_DIR)
+    parser.add_argument("--monthly-only", action="store_true")
+    parser.add_argument("--daily-only", action="store_true")
     parser.add_argument("--test", action="store_true")
     args = parser.parse_args()
+
+    if args.monthly_only and args.daily_only:
+        raise RuntimeError("Choose only one of --monthly-only or --daily-only.")
 
     cdsapi_module = ensure_cdsapi()
     client = build_client(cdsapi_module)
@@ -118,21 +123,24 @@ def main() -> None:
     daily_dir = args.output_dir / "daily_max"
     suffix = "test" if args.test else f"{args.start_year}_{args.end_year}"
 
-    for variable in MONTHLY_VARIABLES:
-        output_file = monthly_dir / f"era5_monthly_nigeria_{variable}_{suffix}.nc"
-        request = build_monthly_request(variable, years, DEFAULT_AREA, args.test)
-        retrieve_if_missing(client, MONTHLY_DATASET, request, output_file)
+    if not args.daily_only:
+        for variable in MONTHLY_VARIABLES:
+            output_file = monthly_dir / f"era5_monthly_nigeria_{variable}_{suffix}.nc"
+            request = build_monthly_request(variable, years, DEFAULT_AREA, args.test)
+            retrieve_if_missing(client, MONTHLY_DATASET, request, output_file)
 
-    for year in years:
-        year_suffix = "test" if args.test else year
-        daily_output = daily_dir / f"era5_dailymax_nigeria_{DAILY_MAX_VARIABLE}_{year_suffix}.nc"
-        daily_request = build_daily_max_request(year, DEFAULT_AREA, args.test)
-        retrieve_if_missing(client, DAILY_DATASET, daily_request, daily_output)
-        if args.test:
-            break
+    if not args.monthly_only:
+        for year in years:
+            year_suffix = "test" if args.test else year
+            daily_output = daily_dir / f"era5_dailymax_nigeria_{DAILY_MAX_VARIABLE}_{year_suffix}.nc"
+            daily_request = build_daily_max_request(year, DEFAULT_AREA, args.test)
+            retrieve_if_missing(client, DAILY_DATASET, daily_request, daily_output)
+            if args.test:
+                break
 
     print("ERA5 download workflow completed.")
 
 
 if __name__ == "__main__":
     main()
+

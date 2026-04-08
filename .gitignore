@@ -2,13 +2,14 @@
 .claude/
 .tmp_*.html
 .vendor/
+.venv/
+.python_deps/
 **/__pycache__/
 
-# Downloaded and derived project data
-/data/boundaries/
+# Raw and external data stay out of Git
+/data/Raw data/
 /data/climate/
-/data/ncdc/
-/data/Raw data/*
-!/data/Raw data/.gitkeep
-/data/processed_data/*
-!/data/processed_data/.gitkeep
+/data/ncdc/cholera_sitreps/
+/data/external/
+/tools/
+/data/boundaries/

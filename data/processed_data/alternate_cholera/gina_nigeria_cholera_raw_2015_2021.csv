@@ -1,0 +1,258 @@
+Entry ID,Date,Year,State,Local Government Area,Cases,Deaths,Confirmed,Hospitalised/Treated ,CFR (%),M/F,Age,OCV Delivered,Population,"Cases/100,000","Deaths/100,000",IDP/Displacement,Socio-cultural,Food/Water,Environmental,Rural/Urban,Sanitation & Hygiene,Education,Occupation,Household/Setting,Conflict (Y),Interventions ,Aid,Reference,Year_num,month,state_clean
+NGA15-1-1-1,1 Jan,2015.0,,,"2,108",97,,,4.602,,,,"181,137,448",1.1638,0.0536,,,,,,,,,,,,,https://public.emdat.be,2015.0,1.0,
+NGA15-1-14-1,14 Jan,2015.0,Rivers,Angoni,170,20,,,11.765,,,,"181,137,448",0.0939,0.011,,,,,,,,,,,Treatment centres ,,https://promedmail.org/promed-posts/,2015.0,1.0,Rivers
+NGA15-1-25-1,25 Jan,2015.0,Kano,Gaya,216,2,,,0.926,,,,"181,137,448",0.1192,0.0011,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2015.0,1.0,Kano
+NGA15-3-8-1,8 Mar,2015.0,Rivers,Andoni,"10,903",3,,,0.028,,,,"181,137,448",6.0192,0.0017,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2015.0,3.0,Rivers
+NGA15-8-1-1,1 Aug,2015.0,Kaduna,Zaria,40,10,,,25.0,,,,"181,137,448",0.0221,0.0055,,,,,,,,,,,,,"Sule, I.B., Yahaya, M., Aisha, A.A., Zainab, A.D., Ummulkhulthum, B. and Nguku, P., 2017. Descriptive epidemiology of a cholera outbreak in Kaduna State, Northwest Nigeria, 2014. The Pan African medical journal, 27.",2015.0,8.0,Kaduna
+NGA15-9-7-1,7 Sep,2015.0,Borno,Maiduguri,187,,,,,,,,"181,137,448",0.1032,,IDP camp,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2015.0,9.0,Borno
+NGA15-9-11-1,11 Sep,2015.0,Jigawa,Birnin Kudu,50,1,,,2.0,27M:23F,,,"181,137,448",0.0276,0.0006,,,,,,Handwashing,Poor cholera understanding ,,,,,,"Nnaji, R.N., Ajumobi, O., Oladimeji, A., Sarki, M., Buba, M., Sale, F. and Nguku, P., 2016. Cholera outbreak investigation, Gajala community, Birnin kudu local government area (LGA), Jigawa state, Nigeria, September 2015. International Journal of Infectious Diseases, 45, pp.144-145.",2015.0,9.0,Jigawa
+NGA15-9-11-2,11 Sep,2015.0,Borno,Maiduguri,385,13,,,3.377,,Median 31yrs,,"181,137,448",0.2125,0.0072,IDP camp,,,,,Hygiene ,,,Contact with case ,,,,"Abubakar, A.T., Dalhat, M. and Nguku, P., 2016. Cholera outbreak-IDP camps in Maiduguri, northern Nigeria, September 2015. International Journal of Infectious Diseases, 45, p.132.",2015.0,9.0,Borno
+NGA15-9-28-1,28 Sep,2015.0,Borno,Maiduguri,187,16,,,8.556,,,,"181,137,448",0.1032,0.0088,IDP camp,,,,,,,,,,,,https://promedmail.org/promed-posts/,2015.0,9.0,Borno
+NGA15-11-24-1,24 Nov,2015.0,Borno,,961,,,,,,,,"181,137,448",0.5305,,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2015.0,11.0,Borno
+NGA16-3-14-1,14 Mar,2016.0,Jigawa,,10,0,,,0.0,,,,"185,960,289",0.0054,,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2016.0,3.0,Jigawa
+NGA16-3-28-1,28 Mar,2016.0,Jigawa,,19,0,,,0.0,,,,"185,960,289",0.0102,,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2016.0,3.0,Jigawa
+NGA16-6-13-1,13 Jun,2016.0,Kano,Bichi,53,2,,,3.774,,,,"185,960,289",0.0285,0.0011,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2016.0,6.0,Kano
+NGA16-8-9-1,9 Aug,2016.0,Borno,Rann,19,8,,,42.105,,,,"185,960,289",0.0102,0.0043,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2016.0,8.0,Borno
+NGA16-9-16-1,16 Sep,2016.0,Lagos,,14,1,,,7.143,,,,"185,960,289",0.0075,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,9.0,Lagos
+NGA16-9-22-1,22 Sep,2016.0,Lagos,Isolo,45,6,,,13.333,,,,"185,960,289",0.0242,0.0032,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2016.0,9.0,Lagos
+NGA16-9-30-1,30 Sep,2016.0,,,36,1,4,,2.778,,,,"185,960,289",0.0194,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,9.0,
+NGA16-10-1-1,1 Oct,2016.0,,,3,,,,,,,,"185,960,289",0.0016,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,10.0,
+NGA16-10-14-1,14 Oct,2016.0,,,13,4,1,,30.769,,,,"185,960,289",0.007,0.0022,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,10.0,
+NGA16-10-21-1,21 Oct,2016.0,Oyo,Akinyele,6,,,,,,,,"185,960,289",0.0032,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,10.0,Oyo
+NGA16-11-11-1,11 Nov,2016.0,Lagos,Kosofe,2,,,,,,,,"185,960,289",0.0011,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,11.0,Lagos
+NGA16-11-25-1,25 Nov,2016.0,Gombe,Gombe,1,,,,,,,,"185,960,289",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2016.0,11.0,Gombe
+NGA17-2-10-1,10 Feb,2017.0,Federal Capital Territory ,Kuje,5,,,,,,,,"190,873,311",0.0026,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,2.0,Abuja Federal Capital Territory
+NGA17-2-24-1,24 Feb,2017.0,Gombe,Gombe,1,,,,,,,,"190,873,311",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,2.0,Gombe
+NGA17-3-10-1,10 Mar,2017.0,,,7,,,,,,,,"190,873,311",0.0037,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,3.0,
+NGA17-3-17-1,17 Mar,2017.0,Gombe,Gombe,1,,,,,,,,"190,873,311",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,3.0,Gombe
+NGA17-4-21-1,21 Apr,2017.0,Zamfara,,7,0,,,0.0,,,,"190,873,311",0.0037,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,4.0,Zamfara
+NGA17-5-5-1,5 May,2017.0,Cross River,Obudu,1,0,,,0.0,,,,"190,873,311",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,5.0,Cross River
+NGA17-5-26-1,26 May,2017.0,,,5,0,,,0.0,,,,"190,873,311",0.0026,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,5.0,
+NGA17-6-7-1,7 Jun,2017.0,Kwara,,"1,558",11,,,0.706,,,,"190,873,311",0.8162,0.0058,,,,,,,,,,,,,https://public.emdat.be,2017.0,6.0,Kwara
+NGA17-6-7-1,9 Jun,2017.0,,,77,1,,,1.299,,,,"190,873,311",0.0403,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,6.0,
+NGA17-6-16-1,16 Jun,2017.0,Kwara ,,126,1,,,0.794,,,,"190,873,311",0.066,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,6.0,Kwara
+NGA17-6-25-1,25 Jun,2017.0,Kwara,,83,1,1,,1.205,,,,"190,873,311",0.0435,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,6.0,Kwara
+NGA17-7-2-1,2 Jul,2017.0,,,186,10,0,,5.376,,,,"190,873,311",0.0974,0.0052,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,7.0,
+NGA17-7-9-1,9 Jul,2017.0,,,109,1,3,,0.917,,,,"190,873,311",0.0571,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,7.0,
+NGA17-7-9-2,9 Jul,2017.0,Kwara,,"1,617",17,13,,1.051,,,,"190,873,311",0.8472,0.0089,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2017.0,7.0,Kwara
+NGA17-7-12-1,12 Jul,2017.0,Kwara,,1558,11,,,0.706,50% M:49% F,,,"190,873,311",0.8162,0.0058,,,,,,Sanitation,,,,,,,https://promedmail.org/promed-posts/,2017.0,7.0,Kwara
+NGA17-7-16-1,16 Jul,2017.0,,,36,2,2,,5.556,,,,"190,873,311",0.0189,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,7.0,
+NGA17-7-21-1,21 Jul,2017.0,Kwara,,1617,17,,,1.051,M children 51.6% of cases,460 cases 1-5 years,,"190,873,311",0.8472,0.0089,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,7.0,Kwara
+NGA17-7-23-1,23 Jul,2017.0,,,81,3,3,,3.704,,,,"190,873,311",0.0424,0.0016,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,7.0,
+NGA17-7-30-1,30 Jul,2017.0,Kwara,Ilorin East,2,0,0,,0.0,,,,"190,873,311",0.001,0.0,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,7.0,Kwara
+NGA17-7-30-2,30 Jul,2017.0,Kwara,,"1,627",22,18,,1.352,,,,"190,873,311",0.8524,0.0115,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=9,2017.0,7.0,Kwara
+NGA17-8-6-1,6 Aug,2017.0,Kwara,Ilorin East,23,0,3,,0.0,,,,"190,873,311",0.012,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,8.0,Kwara
+NGA17-8-13-1,13 Aug,2017.0,,,92,10,,,10.87,,,,"190,873,311",0.0482,0.0052,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,8.0,
+NGA17-8-14-1,14 Aug,2017.0,Borno,,"5,889",43,,,0.73,"3,088F:2,801M","1,477 0-4 yrs, 1,104 5-9 yrs, 727 10-19 yrs, >20 yrs 1,628",,"190,873,311",3.0853,0.0225,,,,,,,,Caring for sick ,,,,,"Denue, B.A., Akawu, C.B., Kwayabura, S.A. and Kida, I., 2018. Low case fatality during 2017 cholera outbreak in Borno State, North Eastern Nigeria. Annals of African medicine, 17(4), p.203.",2017.0,8.0,Borno
+NGA17-8-20-1,20 Aug,2017.0,,,24,1,4,,4.167,,,,"190,873,311",0.0126,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,8.0,
+NGA17-8-20-2,20 Aug,2017.0,Borno,Jere,5,,2,,,,,,"190,873,311",0.0026,,Muna Garage IDP camp,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=9,2017.0,8.0,Borno
+NGA17-8-21-1,21 Aug,2017.0,Borno,,"5,000",,,,,,,,"190,873,311",2.6195,,,,,,,,,,,,,,"Ngwa, M.C., Wondimagegnehu, A., Okudo, I., Owili, C., Ugochukwu, U., Clement, P., Devaux, I., Pezzoli, L., Ihekweazu, C., Jimme, M.A. and Winch, P., 2020. The multi-sectorial emergency response to a cholera outbreak in Internally Displaced Persons camps in Borno State, Nigeria, 2017. BMJ global health, 5(1).",2017.0,8.0,Borno
+NGA17-8-27-1,27 Aug,2017.0,,,106,2,0,,1.887,,,,"190,873,311",0.0555,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,8.0,
+NGA17-9-3-1,3 Sep,2017.0,,,424,1,0,,0.236,,,,"190,873,311",0.2221,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,9.0,
+NGA17-9-3-1,3 Sep,2017.0,Borno,,,14,,,,,,,"190,873,311",,0.0073,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+NGA17-9-4-1,4 Sep,2017.0,Borno,,70,,,,0.0,,,,"190,873,311",0.0367,,IDP camp,,,,,,,,,,,MSF,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+NGA17-9-4-2,4 Sep,2017.0,Borno,,"1,626",40,,,2.46,,53.6% cases <10 yrs ,,"190,873,311",0.8519,0.021,,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2017.0,9.0,Borno
+NGA17-9-5-1,5 Sep,2017.0,Borno,,319,20,,,6.27,,,,"190,873,311",0.1671,0.0105,IDP camp,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+NGA17-9-5-1,5 Sep,2017.0,Borno,,375,21,,,5.6,,,,"190,873,311",0.1965,0.011,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+,8 Sep,2017.0,,,"1,165",30,50,,2.575,,,,"190,873,311",0.6104,0.0157,"IDP camp (Muna Garage, Agric, Sangya & Bulabulin)",,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=9,2017.0,9.0,
+NGA17-9-10-1,10 Sep,2017.0,,,708,18,4,,2.542,,,,"190,873,311",0.3709,0.0094,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,9.0,
+NGA17-9-15-1,15 Sep,2017.0,Kebbi,Dandi,216,18,,,8.333,,,,"190,873,311",0.1132,0.0094,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,9.0,Kebbi
+NGA17-9-16-1,16 Sep,2017.0,Borno,,1926,44,,,2.285,,,,"190,873,311",1.009,0.0231,Muna Garage IDP camp,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+NGA17-9-17-1,17 Sep,2017.0,,,907,26,1,,2.867,,,,"190,873,311",0.4752,0.0136,,,,,,,,,,,,NCDC,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,9.0,
+NGA17-9-17-2,17 Sep,2017.0,,,651,,,,,,,,"190,873,311",0.3411,,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2017.0,9.0,
+NGA17-9-18-1,18 Sep,2017.0,Borno,,"2,300",44,,,1.913,,,,"190,873,311",1.205,0.0231,IDP camp,,,,,,,,,Y,,,https://promedmail.org/promed-posts/,2017.0,9.0,Borno
+NGA17-9-18-1,18 Sep,2017.0,Borno,,,,,,,,,"811,959",,,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2017.0,9.0,Borno
+NGA17-9-22-1,22 Sep,2017.0,Borno,,"3,498",53,107,,1.515,,,"915,005","190,873,311",1.8326,0.0278,Muna Garage IDP camp,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2017.0,9.0,Borno
+NGA17-9-24-1,24 Sep,2017.0,,,107,2,,,1.869,,,,"190,873,311",0.0561,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,9.0,
+NGA17-10-1-1,1 Oct,2017.0,,,20,,,,,,,,"190,873,311",0.0105,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,10.0,
+NGA17-10-8-1,8 Oct,2017.0,,,50,1,,,2.0,,,,"190,873,311",0.0262,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,10.0,
+NGA17-10-8-2,8 Oct,2017.0,Borno,,"4,704",60,119,,1.276,,,"844,305","190,873,311",2.4645,0.0314,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2017.0,10.0,Borno
+NGA17-10-15-1,15 Oct,2017.0,,,19,1,,,5.263,,,,"190,873,311",0.01,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,10.0,
+NGA17-10-22-1,22 Oct,2017.0,Borno,Monguno,72,,,,,,,,"190,873,311",0.0377,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,10.0,Borno
+NGA17-10-29-1,29 Oct,2017.0,,,108,3,,,2.778,,,,"190,873,311",0.0566,0.0016,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,10.0,
+NGA17-11-2-1,2 Nov,2017.0,Borno,,"5,281",61,220,,1.155,,,,"190,873,311",2.7668,0.032,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,11.0,Borno
+NGA17-11-5-1,5 Nov,2017.0,,,14,,,,,,,,"190,873,311",0.0073,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,11.0,
+NGA17-11-12-1,12 Nov,2017.0,,,22,0,0,,0.0,,,,"190,873,311",0.0115,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,11.0,
+NGA17-11-12-2,12 Nov,2017.0,Borno,,"5,336",61,354,,1.143,,,"896,919","190,873,311",2.7956,0.032,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2017.0,11.0,Borno
+NGA17-11-19-1,19 Nov,2017.0,,,10,0,0,,0.0,,,,"190,873,311",0.0052,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,11.0,
+NGA17-11-26-1,26 Nov,2017.0,,,7,0,0,,0.0,,,,"190,873,311",0.0037,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,11.0,
+NGA17-12-3-1,3 Dec,2017.0,,,8,0,1,,0.0,,,,"190,873,311",0.0042,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,12.0,
+NGA17-12-10–1,10 Dec,2017.0,,,11,,,,,,,,"190,873,311",0.0058,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,12.0,
+NGA17-12-17-1,17 Dec,2017.0,,,156,5,6,,3.205,,,,"190,873,311",0.0817,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,12.0,
+NGA17-12-20-1,20 Dec,2017.0,Nasarawa,Toto,,4,,,,2 F,,,"190,873,311",,0.0021,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2017.0,12.0,Nasarawa
+NGA17-12-24-1,24 Dec,2017.0,,,172,5,4,,2.907,,,,"190,873,311",0.0901,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,12.0,
+NGA17-12-31-1,31 Dec,2017.0,Kano,,121,9,5,,7.438,,,,"190,873,311",0.0634,0.0047,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2017.0,12.0,Kano
+NGA18-1-1-1,1 Jan,2018.0,,,"43,996",836,980,20224,1.9,"22,322F:21,674M","<2 2,602, 2-4 7,651, 5-10 8,068, 10-14 3,300, >15 21,014",,"195,874,740",22.4613,0.4268,Displacement ,Religious festivals,,Dry season,,,,,,Y,,,"Elimian, K.O., Musah, A., Mezue, S., Oyebanji, O., Yennan, S., Jinadu, A., Williams, N., Ogunleye, A., Fall, I.S., Yao, M. and Eteng, W.E., 2019. Descriptive epidemiology of cholera outbreak in Nigeria, January–November, 2018: implications for the global roadmap strategy. BMC public health, 19(1), p.1264.",2018.0,1.0,
+NGA18-1-5-1,5 Jan,2018.0,,,84,5,1,,5.952,,,,"195,874,740",0.0429,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,1.0,
+NGA18-1-12-1,12 Jan,2018.0,,,40,4,1,,10.0,,,,"195,874,740",0.0204,0.002,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,1.0,
+NGA18-1-28-1,28 Jan,2018.0,,,8,0,0,,0.0,,,,"195,874,740",0.0041,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,1.0,
+NGA18-1-28-2,28 Jan,2018.0,,,15,2,0,,13.333,,,,"195,874,740",0.0077,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,1.0,
+NGA18-2-11-1,11 Feb,2018.0,,,12,0,0,,,,,,"195,874,740",0.0061,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,2.0,
+NGA18-2-13-1,13 Feb,2018.0,Borno,Kukawa,502,1,69,,0.199,,,,"195,874,740",0.2563,0.0005,IDP camp,,,,,,,,,,,,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates,2018.0,2.0,Borno
+NGA18-2-25-1,25 Feb,2018.0,,,11,1,0,,9.091,,,,"195,874,740",0.0056,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,2.0,
+NGA18-3-4-1,4 Mar,2018.0,,,12,2,2,,16.667,,,,"195,874,740",0.0061,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,3.0,
+NGA18-3-4-2,4 Mar,2018.0,,,189,4,6,,2.116,,,,"195,874,740",0.0965,0.002,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,3.0,
+NGA18-3-8-1,8 Mar,2018.0,Borno,,608,3,69,,0.493,,,,"195,874,740",0.3104,0.0015,,,,,,,,,,,,"ALIMA, MSF",https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,3.0,Borno
+NGA18-3-18-1,18 Mar,2018.0,,,175,5,15,,2.857,,,,"195,874,740",0.0893,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,3.0,
+NGA18-3-25-1,25 Mar,2018.0,,,351,5,6,,1.425,,,,"195,874,740",0.1792,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,3.0,
+NGA18-4-1-1,1 Apr,2018.0,,,337,8,19,,2.374,,,,"195,874,740",0.172,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-4-8-1,8 Apr,2018.0,,,602,9,13,,1.495,,,,"195,874,740",0.3073,0.0046,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-4-15-1,15 Apr,2018.0,,,615,3,16,,0.488,,,,"195,874,740",0.314,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-4-22-1,22 Apr,2018.0,,,599,3,12,,0.501,,,,"195,874,740",0.3058,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-4-29-1,29 Apr,2018.0,,,527,4,2,,0.759,,,,"195,874,740",0.269,0.002,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-4-29-2,29 Apr,2018.0,,,297,2,32,,0.673,,,,"195,874,740",0.1516,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,4.0,
+NGA18-5-6-1,6 May,2018.0,,,733,0,8,,0.0,,,,"195,874,740",0.3742,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,5.0,
+NGA18-5-9-1,9 May,2018.0,Bauchi,,,,,,,,,,,,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2018.0,5.0,Bauchi
+NGA18-5-12-1,12 May,2018.0,Adamawa,,"1,500",25,,,1.667,,,"378,800","195,874,740",0.7658,0.0128,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2018.0,5.0,Adamawa
+NGA18-5-20-1,20 May,2018.0,,,190,17,17,,8.947,,,,"195,874,740",0.097,0.0087,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,5.0,
+NGA18-5-21-1,21 May,2018.0,Yobe,,404,15,16,,3.713,,,,"195,874,740",0.2063,0.0077,IDP camp,,,,,,,,,Y,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,5.0,Yobe
+NGA18-5-27-1,27 May,2018.0,,,832,8,8,,0.962,,,,"195,874,740",0.4248,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,5.0,
+NGA18-5-27-2,27 May,2018.0,Adamawa,,482,13,,,2.697,,,,"195,874,740",0.2461,0.0066,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,5.0,Adamawa
+NGA18-6-3-1,3 Jun,2018.0,,,910,6,12,,0.659,,,,"195,874,740",0.4646,0.0031,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,6.0,
+NGA18-6-3-2,3 Jun,2018.0,Borno,,808,3,87,,0.371,,,,"195,874,740",0.4125,0.0015,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,6.0,Borno
+NGA18-6-7-1,7 Jun,2018.0,Plateau,,93,3,,,3.226,,,,"195,874,740",0.0475,0.0015,,,,,,Sanitation,,,,,,,https://promedmail.org/promed-posts/,2018.0,6.0,Plateau
+NGA18-6-10-1,10 Jun,2018.0,,,800,7,22,,0.875,,,,"195,874,740",0.4084,0.0036,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,6.0,
+NGA18-6-10-1,10 Jun,2018.0,Adamawa,,"1,227",20,44,,1.63,,,,"195,874,740",0.6264,0.0102,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,6.0,Adamawa
+NGA18-6-17-1,17 Jun,2018.0,,,725,9,9,,1.241,,,,"195,874,740",0.3701,0.0046,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,6.0,
+NGA18-6-24-1,24 Jun,2018.0,,,828,9,9,,1.087,,,,"195,874,740",0.4227,0.0046,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,6.0,
+NGA18-6-24-2,24 Jun,2018.0,Adamawa,,"1,412",25,47,,1.771,,"710 cases <15yrs, 437 cases 15-34yrs",,"195,874,740",0.7209,0.0128,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,6.0,Adamawa
+NGA18-6-25-1,25 Jun,2018.0,Bauchi,,,,,,,,,,,,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2018.0,6.0,Bauchi
+NGA18-7-1-1,1 Jul,2018.0,,,744,14,22,,1.882,,,,"195,874,740",0.3798,0.0071,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,7.0,
+NGA18-7-8-1,8 Jul,2018.0,,,469,8,16,,1.706,,,,"195,874,740",0.2394,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,7.0,
+NGA18-7-15-1,15 Jul,2018.0,,,671,8,3,,1.192,,,,"195,874,740",0.3426,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,7.0,
+NGA18-7-15-2,15 Jul,2018.0,,,367,4,12,,1.09,,,,"195,874,740",0.1874,0.002,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,7.0,
+NGA18-7-22-1,22 Jul,2018.0,,,191,8,3,,4.188,,,,"195,874,740",0.0975,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,7.0,
+NGA18-7-29-1,29 Jul,2018.0,,,534,12,23,,2.247,,,,"195,874,740",0.2726,0.0061,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,7.0,
+NGA18-8-5-1,5 Aug,2018.0,,,595,12,13,,2.017,,,,"195,874,740",0.3038,0.0061,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,8.0,
+NGA18-8-12-1,12 Aug,2018.0,,,962,18,21,,1.871,,,,"195,874,740",0.4911,0.0092,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,8.0,
+NGA18-8-12-2,12 Aug,2018.0,,,898,22,,,2.45,,,,"195,874,740",0.4585,0.0112,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,8.0,
+NGA18-8-18-1,18 Aug,2018.0,,,57,0,19,,0.0,,,,"195,874,740",0.0291,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,8.0,
+NGA18-8-26-1,26 Aug,2018.0,,,452,22,0,,4.867,,,,"195,874,740",0.2308,0.0112,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,8.0,
+NGA18-9-2-1,2 Sep,2018.0,,,"1,446",20,6,,1.383,,,,"195,874,740",0.7382,0.0102,,,,,,,,,,,Rapid response team deployed,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,9.0,
+NGA18-9-9-1,9 Sep,2018.0,,,"1,715",38,27,,2.216,,,,"195,874,740",0.8756,0.0194,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,9.0,
+NGA18-9-13-1,13 Sep,2018.0,Borno,,"1,102",21,64,,1.906,,,,"195,874,740",0.5626,0.0107,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,9.0,Borno
+NGA18-9-16-1,16 Sep,2018.0,,,"2,126",38,27,,1.787,,,,"195,874,740",1.0854,0.0194,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,9.0,
+NGA18-9-16-2,16 Sep,2018.0,Adamawa,,"2,105",34,25,,1.615,,,,"195,874,740",1.0747,0.0174,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,9.0,Adamawa
+NGA18-9-17-1,17 Sep,2018.0,Yobe ,,932,61,37,,6.545,,,,"195,874,740",0.4758,0.0311,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2018.0,9.0,Yobe
+NGA18-9-23-1,23 Sep,2018.0,,,"2,492",44,8,,1.766,,,,"195,874,740",1.2722,0.0225,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,9.0,
+NGA18-9-30-1,30 Sep,2018.0,,,"2,052",18,26,,0.877,,,,"195,874,740",1.0476,0.0092,,,,,,,,,,,National emergency operations centre actived,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,9.0,
+NGA18-10-4-1,4 Oct,2018.0,Yobe,,1319,61,,,4.625,,~72% <5 yrs,,"195,874,740",0.6734,0.0311,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2018.0,10.0,Yobe
+NGA18-10-14-1,14 Oct,2018.0,,,"1,226",5,7,,0.408,,,,"195,874,740",0.6259,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,10.0,
+NGA18-10-21-1,21 Oct,2018.0,,,954,8,25,,0.839,,,,"195,874,740",0.487,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,10.0,
+NGA18-10-28-1,28 Oct,2018.0,,,454,8,25,,1.762,,,,"195,874,740",0.2318,0.0041,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,10.0,
+NGA18-11-4-1,4 Nov,2018.0,,,342,40,9,,11.696,,,,"195,874,740",0.1746,0.0204,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,11.0,
+NGA18-11-11-1,11 Nov,2018.0,,,175,2,11,,1.143,,,,"195,874,740",0.0893,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,11.0,
+NGA18-11-12-1,12 Nov,2018.0,,,"10,000",175,,,1.75,,,,"195,874,740",5.1053,0.0893,IDP camp,,,,,,,,,Y,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,11.0,
+NGA18-11-18-1,18 Nov,2018.0,,,47,2,13,,4.255,,,,"195,874,740",0.024,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,11.0,
+NGA18-11-25-1,25 Nov,2018.0,,,61,0,0,,0.0,,,,"195,874,740",0.0311,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,11.0,
+NGA18-11-26-1,26 Nov,2018.0,Yobe,Gulani,,,,,,,,"68,620",,,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2018.0,11.0,Yobe
+NGA18-11-28-1,28 Nov,2018.0,Borno,Jere,,,,,,,,"374,782",,,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2018.0,11.0,Borno
+NGA18-12-2-1,2 Dec,2018.0,,,62,5,9,,8.065,,,,"195,874,740",0.0317,0.0026,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,12.0,
+NGA18-12-9-1,9 Dec,2018.0,,,37,3,0,,8.108,,,,"195,874,740",0.0189,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,12.0,
+NGA18-12-23-1,23 Dec,2018.0,,,6,0,0,,0.0,,,,"195,874,740",0.0031,0.0,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2018.0,12.0,
+NGA19-1-6-1,6 Jan,2019.0,Bauchi,Dass,1,0,0,,0.0,,,,"200,963,599",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,1.0,Bauchi
+NGA19-1-13-1,13 Jan,2019.0,,,18,0,0,,0.0,,,,"200,963,599",0.009,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,1.0,
+NGA19-1-20-1,20 Jan,2019.0,,,29,1,1,,3.448,,,,"200,963,599",0.0144,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,1.0,
+NGA19-1-27-1,27 Jan,2019.0,,,14,3,1,,21.429,,,,"200,963,599",0.007,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,1.0,
+NGA19-2-3-1,3 Feb,2019.0,,,7,0,0,,0.0,,,,"200,963,599",0.0035,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,2.0,
+NGA19-2-10-1,10 Feb,2019.0,Kano,,14,0,0,,0.0,,,,"200,963,599",0.007,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,2.0,Kano
+NGA19-2-17-1,17 Feb,2019.0,,,33,0,0,,0.0,,,,"200,963,599",0.0164,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,2.0,
+NGA19-2-23-1,23 Feb,2019.0,Bayelsa,,75,6,2,,8.0,,,,"200,963,599",0.0373,0.003,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,2.0,Bayelsa
+NGA19-3-3-1,3 Mar,2019.0,,,34,2,0,,5.882,,,,"200,963,599",0.0169,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,
+NGA19-3-10-1,10 Mar,2019.0,,,5,0,0,,0.0,,,,"200,963,599",0.0025,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,
+NGA19-3-11-1,11 Mar,2019.0,Bayelsa,,14,,,,,,,,"200,963,599",0.007,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/cholera-in-wca/regional-updates/268-2019-bulletins/807-cholera-outbreaks-in-central-and-west-africa-2019-regional-update-week-13,2019.0,3.0,Bayelsa
+NGA19-3-17-1,17 Mar,2019.0,Bayelsa,,11,1,1, ,9.091,,,,"200,963,599",0.0055,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,Bayelsa
+NGA19-3-24-1,24 Mar,2019.0,,,25,3,1,,12.0,,,,"200,963,599",0.0124,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,
+NGA19-3-31-1,31 Mar,2019.0,,,12,0,2,,0.0,,,,"200,963,599",0.006,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,
+NGA19-3-24-1,24 Mar,2019.0,Taraba,,1,,,,,,,,"200,963,599",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,3.0,Taraba
+NGA19-4-8-1,8 Apr,2019.0,,,91,4,0,,4.396,,,,"200,963,599",0.0453,0.002,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,4.0,
+NGA19-4-15-1,15 Apr,2019.0,Bayelsa,,6,,,,,,,,"200,963,599",0.003,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2019.0,4.0,Bayelsa
+NGA19-4-16-1,16 Apr,2019.0,,,96,0,0,,0.0,,,,"200,963,599",0.0478,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,4.0,
+NGA19-4-24-1,24 Apr,2019.0,,,85,0,0,,0.0,,,,"200,963,599",0.0423,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,4.0,
+NGA19-4-29-1,29 Apr,2019.0,,,47,0,0,,0.0,,,,"200,963,599",0.0234,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,4.0,
+NGA19-5-6-1,6 May,2019.0,,,12,0,0,,0.0,,,,"200,963,599",0.006,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,5.0,
+NGA19-5-13-1,13 May,2019.0,,,17,0,0,,0.0,,,,"200,963,599",0.0085,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,5.0,
+NGA19-5-20-1,20 May,2019.0,,,26,0,0,,0.0,,,,"200,963,599",0.0129,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,5.0,
+NGA19-5-27-1,27 May,2019.0,,Ogbia,7,,,,,,,,"200,963,599",0.0035,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,5.0,
+NGA19-5-27-2,27 May,2019.0,,Yenogoa,9,,,,,,,,"200,963,599",0.0045,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,5.0,
+NGA19-6-3-1,3 Jun,2019.0,,,15,0,0,,0.0,,,,"200,963,599",0.0075,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,
+NGA19-6-4-1,4 Jun,2019.0,Adamawa,,12,,,,,,,,"200,963,599",0.006,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,Adamawa
+NGA19-6-5-1,5 Jun,2019.0,Bayelsa,,2,,,,,,,,"200,963,599",0.001,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,Bayelsa
+NGA19-6-6-1,6 Jun,2019.0,Oyo,,1,,,,,,,,"200,963,599",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,Oyo
+NGA19-6-8-1,8 Jun,2019.0,Bayelsa,,16,,,,,,,,"200,963,599",0.008,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2019.0,6.0,Bayelsa
+NGA19-6-10-1,10 Jun,2019.0,,,86,1,0,,1.163,,,,"200,963,599",0.0428,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,
+NGA19-6-17-1,17 Jun,2019.0,,,75,0,0,,0.0,,,,"200,963,599",0.0373,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,
+NGA19-6-18-1,18 Jun,2019.0,Adamawa,,91,1,8,,1.099,60% cases in F,,,"200,963,599",0.0453,0.0005,,,,,,,,,,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2019.0,6.0,Adamawa
+NGA19-6-22-1,22 Jun,2019.0,Adamawa,,28,,,,,,,,"200,963,599",0.0139,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2019.0,6.0,Adamawa
+NGA19-6-24-1,24 Jun,2019.0,,,64,1,8,,1.563,,,,"200,963,599",0.0318,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,6.0,
+NGA19-7-1-1,1 Jul,2019.0,,,82,1,36,,1.22,,,,"200,963,599",0.0408,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,7.0,
+NGA19-7-8-1,8 Jul,2019.0,,,114,0,0,,0.0,,,,"200,963,599",0.0567,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,7.0,
+NGA19-7-15-1,15 Jul,2019.0,,,225,2,13,,0.889,,,,"200,963,599",0.112,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,7.0,
+NGA19-7-22-1,22 Jul,2019.0,,,192,0,18,,0.0,,,,"200,963,599",0.0955,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,7.0,
+NGA19-7-29-1,29 Jul,2019.0,Adamawa,,83,0,14,,0.0,,,,"200,963,599",0.0413,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,7.0,Adamawa
+NGA19-8-1-1,1 Aug,2019.0,Adamawa,,665,4,,,0.602,,,,"200,963,599",0.3309,0.002,,,,,,,,,,,,,https://public.emdat.be,2019.0,8.0,Adamawa
+NGA19-8-5-1,5 Aug,2019.0,Adamawa,,72,0,24,,0.0,,,,"200,963,599",0.0358,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,8.0,Adamawa
+NGA19-8-12-1,12 Aug,2019.0,,,57,0,19,,0.0,,,,"200,963,599",0.0284,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,8.0,
+NGA19-8-19-1,19 Aug,2019.0,Adamawa,,49,0,12,,0.0,,,,"200,963,599",0.0244,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,8.0,Adamawa
+NGA19-8-26-1,26 Aug,2019.0,,,33,0,11,,0.0,,,,"200,963,599",0.0164,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,8.0,
+NGA19-9-2-1,2 Sep,2019.0,,,36,0,13,,0.0,,,,"200,963,599",0.0179,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,9.0,
+NGA19-9-9-1,9 Sep,2019.0,,,21,0,,,0.0,,,,"200,963,599",0.0104,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,9.0,
+NGA19-9-15-1,15 Sep,2019.0,Adamawa,,757,4,222,,0.528,1.3F:1M,Children <4 most affected ,,"200,963,599",0.3767,0.002,,,,,,Sanitation & hygiene ,,,Overcrowding,,,,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7,2019.0,9.0,Adamawa
+NGA19-9-16-1,16 Sep,2019.0,,,32,0,11,,0.0,,,,"200,963,599",0.0159,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,9.0,
+NGA19-9-23-1,23 Sep,2019.0,,,31,0,2,,0.0,,,,"200,963,599",0.0154,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,9.0,
+NGA19-9-30-1,30 Sep,2019.0,,,24,0,,,0.0,,,,"200,963,599",0.0119,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,9.0,
+NGA19-10-7-1,7 Oct,2019.0,,,15,0,7,,0.0,,,,"200,963,599",0.0075,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,10.0,
+NGA19-10-14-1,14 Oct,2019.0,,,23,0,10,,0.0,,,,"200,963,599",0.0114,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,10.0,
+NGA19-10-21-1,21 Oct,2019.0,,,25,0,7,,0.0,,,,"200,963,599",0.0124,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,10.0,
+NGA19-10-26-1,26 Oct,2019.0,Adamawa,,787,4,,,0.508,,,,"200,963,599",0.3916,0.002,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2019.0,10.0,Adamawa
+NGA19-10-26-2,26 Oct,2019.0,Borno,,11,,,,,,,,"200,963,599",0.0055,,,,,,,,,,,,,,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv,2019.0,10.0,Borno
+NGA19-10-28-1,28 Oct,2019.0,Adamawa,,5,0,3,,0.0,,,,"200,963,599",0.0025,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,10.0,Adamawa
+NGA19-11-4-1,4 Nov,2019.0,,,33,0,11,,0.0,,,,"200,963,599",0.0164,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,11.0,
+NGA19-11-11-1,11 Nov,2019.0,,,34,0,8,,0.0,,,,"200,963,599",0.0169,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,11.0,
+NGA19-11-18-1,18 Nov,2019.0,,,4,0,2,,0.0,,,,"200,963,599",0.002,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,11.0,
+NGA19-11-25-1,25 Nov,2019.0,,,14,1,5,,7.143,,,,"200,963,599",0.007,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,11.0,
+NGA19-12-2-1,2 Dec,2019.0,,,60,11,3,,18.333,,,,"200,963,599",0.0299,0.0055,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,12.0,
+NGA19-12-9-1,9 Dec,2019.0,Ogun,Abeokuta North,5,0,0,,0.0,,,,"200,963,599",0.0025,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,12.0,Ogun
+NGA19-12-23-1,23 Dec,2019.0,,,9,0,0,,0.0,,,,"200,963,599",0.0045,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,12.0,
+NGA19-12-30-1,30 Dec,2019.0,,,33,2,0,,6.061,,,,"200,963,599",0.0164,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2019.0,12.0,
+NGA20-1-6-1,6 Jan,2020.0,,,19,4,0,,21.053,,,,"206,139,589",0.0092,0.0019,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,1.0,
+NGA20-1-13-1,13 Jan,2020.0,,,20,0,0,,0.0,,,,"206,139,589",0.0097,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,1.0,
+NGA20-1-20-1,20 Jan,2020.0,,,74,4,0,,5.405,,,,"206,139,589",0.0359,0.0019,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,1.0,
+NGA20-1-27-1,27 Jan,2020.0,Ebonyi,,198,8,0,,4.04,,,,"206,139,589",0.0961,0.0039,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,1.0,Ebonyi
+NGA20-2-3-1,3 Feb,2020.0,Ebonyi,,257,4,0,,1.556,,,,"206,139,589",0.1247,0.0019,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,2.0,Ebonyi
+NGA20-2-17-1,17 Feb,2020.0,Anambra,,1,0,,,0.0,,,,"206,139,589",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,2.0,Anambra
+NGA20-3-9-1,9 Mar,2020.0,Abia,Isiala-Ngwa North,7,0,0,,0.0,,,,"206,139,589",0.0034,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,3.0,Abia
+NGA20-3-13-1,13 Mar,2020.0,,,6,0,0,,0.0,,,,"206,139,589",0.0029,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,3.0,
+NGA20-3-30-1,30 Mar,2020.0,Katsina,Katsina,7,0,0,,0.0,,,,"206,139,589",0.0034,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,3.0,Katsina
+NGA20-4-20-1,20 Apr,2020.0,,,97,14,0,,14.433,,,,"206,139,589",0.0471,0.0068,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,4.0,
+NGA20-4-26-1,26 Apr,2020.0,Ebonyi,,68,1,,,1.471,Death: 1 F,,,"206,139,589",0.033,0.0005,,,,,,,,Caring for sick ,,,,,https://promedmail.org/promed-posts/,2020.0,4.0,Ebonyi
+NGA20-5-4-1,4 May,2020.0,Kebbi,Augie,1,0,,,0.0,,,,"206,139,589",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,5.0,Kebbi
+NGA20-5-18-1,18 May,2020.0,Kaduna,,1,0,,,0.0,,,,"206,139,589",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,5.0,Kaduna
+NGA20-6-21-1,21 Jun,2020.0,Bayelsa,,,5,,,,,,,"206,139,589",0.0,0.0024,,,"Poor water quality, fish",,,,,,,,,,https://promedmail.org/promed-posts/,2020.0,6.0,Bayelsa
+NGA20-6-22-1,22 Jun,2020.0,,,9,0,,,0.0,,,,"206,139,589",0.0044,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,6.0,
+NGA20-6-29-1,29 Jun,2020.0,Bauchi,Zaki,10,0,0,,0.0,,,,"206,139,589",0.0049,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,6.0,Bauchi
+NGA20-7-6-1,6 Jul,2020.0,,,2,0,0,,0.0,,,,"206,139,589",0.001,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,7.0,
+NGA20-7-13-1,13 Jul,2020.0,,,22,0,0, ,0.0,,,,"206,139,589",0.0107,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,7.0,
+NGA20-7-20-1,20 Jul,2020.0,,,38,3,0,,7.895,,,,"206,139,589",0.0184,0.0015,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,7.0,
+NGA20-7-27-1,27 Jul,2020.0,,,12,1,0,,8.333,,,,"206,139,589",0.0058,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,7.0,
+NGA20-8-3-1,3 Aug,2020.0,,,21,0,0,,0.0,,,,"206,139,589",0.0102,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,8.0,
+NGA20-8-10-1,10 Aug,2020.0,,,10,0,0,,0.0,,,,"206,139,589",0.0049,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,8.0,
+NGA20-8-17-1,17 Aug,2020.0,,,5,0,0,,0.0,,,,"206,139,589",0.0024,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,8.0,
+NGA20-8-24-1,24 Aug,2020.0,,,9,0,0,,0.0,,,,"206,139,589",0.0044,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,8.0,
+NGA20-8-31-1,31 Aug,2020.0,,,20,2,0,,10.0,,,,"206,139,589",0.0097,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,8.0,
+NGA20-9-7-1,7 Sep,2020.0,Kano,Madobi,3,1,0,,33.333,,,,"206,139,589",0.0015,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,9.0,Kano
+NGA20-9-14-1,14 Sep,2020.0,Kebi,,21,1,0,,4.762,,,,"206,139,589",0.0102,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,9.0,Kebbi
+NGA20-9-21-1,21 Sep,2020.0,Katsina,Bakori,1,0,,,0.0,,,,"206,139,589",0.0005,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,9.0,Katsina
+NGA20-10-12-1,12 Oct,2020.0,,,103,11,0,,10.68,,,,"206,139,589",0.05,0.0053,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,10.0,
+NGA20-10-19-1,19 Oct,2020.0,,,48,0,,,0.0,,,,"206,139,589",0.0233,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,10.0,
+NGA20-11-9-1,9 Nov,2020.0,Oyo,Lagelu,,6,,5,,,,,"206,139,589",,0.0029,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2020.0,11.0,Oyo
+NGA20-11-16-1,16 Nov,2020.0,,,19,0,,,0.0,,,,"206,139,589",0.0092,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,11.0,
+NGA20-11-30-1,30 Nov,2020.0,Bayelsa,Southern Ijaw,21,2,0,,9.524,,,,"206,139,589",0.0102,0.001,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,11.0,Bayelsa
+NGA20-12-7-1,7 Dec,2020.0,Bayelsa,Southern Ijaw,4,0,0,,0.0,,,,"206,139,589",0.0019,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,12.0,Bayelsa
+NGA20-12-14-1,14 Dec,2020.0,Ekiti,Ado Ekiti,2,0,0,,0.0,,,,"206,139,589",0.001,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,12.0,Ekiti
+NGA20-12-28-1,28 Dec,2020.0,,,7,1,0,,14.286,,,,"206,139,589",0.0034,0.0005,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2020.0,12.0,
+NGA21-1-11-1,11 Jan,2021.0,Benue,Guma,30,3,,,10.0,,Children,,"206,139,589",0.0146,0.0015,,,,,,,,,,,,,https://promedmail.org/promed-posts/,2021.0,1.0,Benue
+NGA21-14-1-1,14 Jan,2021.0,Benue,,171,35,5,,20.468,Males to females is even,6-14yrs,,"206,139,589",0.083,0.017,,,Untreated water,,,,,,,,,,"https://promedmail.org/promed-posts/
+https://apps.who.int/iris/bitstream/handle/10665/338891/OEW04-1824012021.pdf",2021.0,1.0,Benue
+NGA21-1-18-1,18 Jan,2021.0,,,11,,,,,,,,"206,139,589",0.0053,,,,,,,,,,,,,,https://ncdc.gov.ng/reports/238/2019-december-week-52,2021.0,1.0,
+NGA21-20-1-1,20 Jan,2021.0,Delta,,200,20,,,10.0,59%M:41%F,>5yrs 51%,,"206,139,589",0.097,0.0097,,,Untreated water,,,,,,,,Enhanced education of healthcare workers and community. Encourage people to report,,https://promedmail.org/promed-posts/,2021.0,1.0,Delta

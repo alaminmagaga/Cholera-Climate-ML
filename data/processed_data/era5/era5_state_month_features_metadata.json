@@ -1,0 +1,15 @@
+{
+  "monthly_temperature_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\Raw data\\era5\\monthly_means\\era5_monthly_nigeria_2m_temperature_2015_2025.nc",
+  "monthly_dewpoint_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\Raw data\\era5\\monthly_means\\era5_monthly_nigeria_2m_dewpoint_temperature_2015_2025.nc",
+  "monthly_pressure_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\Raw data\\era5\\monthly_means\\era5_monthly_nigeria_surface_pressure_2015_2025.nc",
+  "daily_max_directory": "C:\\Users\\USER\\Cholera Climate ML\\data\\Raw data\\era5\\daily_max",
+  "state_count": 37,
+  "grid_cell_min": 5,
+  "grid_cell_max": 95,
+  "temp_mean_units": "C",
+  "temp_max_units": "C",
+  "humidity_proxy_units": "g/kg",
+  "humidity_proxy_definition": "Specific humidity derived from monthly dewpoint temperature and surface pressure, then averaged to ADM1 with cosine-latitude weights",
+  "temp_max_definition": "Monthly maximum of state-mean daily maximum 2m temperature",
+  "spatial_aggregation": "Cosine-latitude weighted mean across ERA5 grid cells whose centers fall inside each ADM1 polygon"
+}

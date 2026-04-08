@@ -1,0 +1,23 @@
+{
+  "best_model_by_recall": "random_forest_balanced",
+  "best_test_metrics": {
+    "threshold": 0.06564308988231446,
+    "recall": 1.0,
+    "precision": 0.3716216216216216,
+    "f1": 0.541871921182266,
+    "roc_auc": 0.673900293255132,
+    "average_precision": 0.5878747076617974,
+    "confusion_matrix": {
+      "tn": 0,
+      "fp": 186,
+      "fn": 0,
+      "tp": 110
+    },
+    "predicted_positive_count": 296,
+    "actual_positive_count": 110
+  },
+  "watch_threshold": 0.03282154494115723,
+  "warning_threshold": 0.06564308988231446,
+  "output_dir": "C:\\Users\\USER\\Cholera Climate ML\\docs\\research_outputs\\primary_2021_2025_advanced",
+  "viz_dir": "C:\\Users\\USER\\Cholera Climate ML\\visualizations\\primary_2021_2025_advanced"
+}
