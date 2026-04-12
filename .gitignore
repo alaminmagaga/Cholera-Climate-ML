@@ -9,5 +9,3 @@
 # Keep only oversized data out of GitHub git storage
 /data/Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif
 
-# Local tooling stays out of Git
-/tools/
