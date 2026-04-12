@@ -6,10 +6,8 @@
 .python_deps/
 **/__pycache__/
 
-# Raw and external data stay out of Git
-/data/Raw data/
-/data/climate/
-/data/ncdc/cholera_sitreps/
-/data/external/
+# Keep only oversized data out of GitHub git storage
+/data/Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif
+
+# Local tooling stays out of Git
 /tools/
-/data/boundaries/
