@@ -23,8 +23,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, RobustScaler
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset_primary_2021_2025_temporal_features.csv'
-DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'modeling' / 'primary_2021_2025_optimized'
+DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset_primary_2018_2025_temporal_features.csv'
+DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'modeling' / 'primary_2018_2025_optimized'
 DEFAULT_MODELS_DIR = PROJECT_ROOT / 'Models'
 TARGET_COLUMN = 'outbreak_binary_t_plus_1'
 RANDOM_STATE = 42
@@ -64,8 +64,10 @@ NUMERIC_FEATURES = [
     'humidity_x_surface_water',
     'temp_x_rainfall',
     'poor_wash_index',
+    'lag1_cases_per_100k_log1p',
+    'lag1_consecutive_outbreak_months',
 ]
-CATEGORICAL_FEATURES = ['state']
+CATEGORICAL_FEATURES = ['region']
 FEATURE_COLUMNS = NUMERIC_FEATURES + CATEGORICAL_FEATURES
 
 
@@ -340,7 +342,15 @@ def extract_importance(pipeline: Pipeline) -> pd.DataFrame:
     if hasattr(estimator, 'coef_'):
         values = estimator.coef_[0]
     else:
-        values = estimator.feature_importances_
+        if hasattr(estimator, 'feature_importances_'):
+            values = estimator.feature_importances_
+            # Safely handles Logistic Regression if it wins
+        elif hasattr(estimator, 'coef_'):
+            values = np.abs(estimator.coef_[0])
+             # Safely handles HistGradientBoosting if it wins
+        else:
+            print(f"\n[WARNING] {type(estimator).__name__} lacks native feature importances. Outputting zeros for the chart.")
+            values = np.zeros(estimator.n_features_in_)
     return pd.DataFrame({'feature': feature_names, 'importance': values, 'absolute_importance': np.abs(values)}).sort_values('absolute_importance', ascending=False).reset_index(drop=True)
 
 

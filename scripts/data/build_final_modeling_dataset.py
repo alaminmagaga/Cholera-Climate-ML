@@ -49,7 +49,7 @@ def prepare_worldpop(worldpop: pd.DataFrame) -> pd.DataFrame:
         'boundary_code': 'state_code',
         'boundary_id': 'state_id',
     })
-    return adm1[['state', 'state_code', 'state_id', 'population_total', 'population_density']]
+    return adm1[['state', 'state_code', 'state_id', 'population_year','population_total', 'population_density']]
 
 
 def ensure_unique(df: pd.DataFrame, keys: list[str], label: str) -> None:
@@ -79,7 +79,7 @@ def build_dataset(
     ensure_unique(chirps, ['state', 'year', 'month'], 'CHIRPS')
     ensure_unique(era5, ['state', 'year', 'month'], 'ERA5')
     ensure_unique(jmp, ['state'], 'JMP')
-    ensure_unique(worldpop, ['state'], 'WorldPop')
+    ensure_unique(worldpop, ['state', 'population_year'], 'WorldPop')
     ensure_unique(poverty, ['state'], 'Poverty')
     ensure_unique(jrc, ['state'], 'JRC')
 
@@ -102,11 +102,12 @@ def build_dataset(
         validate='many_to_one',
     )
     merged = merged.merge(
-        worldpop[['state', 'population_total', 'population_density']],
-        on='state',
+        worldpop[['state','population_year', 'population_total', 'population_density']],
+        left_on=['state', 'year'],                        
+        right_on=['state', 'population_year'],
         how='left',
         validate='many_to_one',
-    )
+    ).drop(columns=['population_year'])
     merged = merged.merge(
         poverty[['state', 'poverty_rate']],
         on='state',

@@ -1,5 +1,5 @@
 {
-  "source_dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_forecast_ready.csv",
+  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_forecast_ready.csv",
   "target_column": "outbreak_binary_t_plus_1",
   "feature_columns": [
     "rainfall_total",
@@ -21,11 +21,14 @@
     "month_cos",
     "state"
   ],
-  "train_row_count": 1036,
+  "train_row_count": 1258,
   "test_row_count": 296,
-  "train_positive_count": 264,
-  "test_positive_count": 110,
+  "train_positive_count": 291,
+  "test_positive_count": 129,
   "train_periods": [
+    "2018-07",
+    "2018-09",
+    "2018-10",
     "2021-06",
     "2021-07",
     "2021-08",
@@ -34,6 +37,7 @@
     "2021-11",
     "2021-12",
     "2022-01",
+    "2022-02",
     "2022-04",
     "2022-05",
     "2022-06",
@@ -51,103 +55,105 @@
     "2023-06",
     "2023-07",
     "2023-08",
+    "2023-09",
     "2023-11",
     "2023-12",
-    "2024-01"
+    "2024-01",
+    "2024-02"
   ],
   "test_periods": [
-    "2024-02",
     "2024-03",
     "2024-04",
     "2024-05",
     "2024-06",
     "2024-07",
     "2024-08",
+    "2024-09",
     "2025-02"
   ],
   "test_period_count": 8,
   "results": [
     {
       "model_name": "logistic_regression",
-      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\logistic_regression_primary_2021_2025.joblib",
+      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\logistic_regression_primary_2021_2025.joblib",
       "threshold_selection": "train_set_f2_maximization",
       "train_metrics": {
-        "threshold": 0.37784735799437785,
-        "recall": 0.8560606060606061,
-        "precision": 0.45109780439121755,
-        "f1": 0.5908496732026144,
-        "roc_auc": 0.8233827916470404,
-        "average_precision": 0.6036410776399124,
+        "threshold": 0.3853596029040118,
+        "recall": 0.872852233676976,
+        "precision": 0.42474916387959866,
+        "f1": 0.5714285714285714,
+        "roc_auc": 0.8209540258069561,
+        "average_precision": 0.5550961030861233,
         "confusion_matrix": {
-          "tn": 497,
-          "fp": 275,
-          "fn": 38,
-          "tp": 226
+          "tn": 623,
+          "fp": 344,
+          "fn": 37,
+          "tp": 254
         },
-        "predicted_positive_count": 501,
-        "actual_positive_count": 264
+        "predicted_positive_count": 598,
+        "actual_positive_count": 291
       },
       "test_metrics": {
-        "threshold": 0.37784735799437785,
-        "recall": 0.5363636363636364,
-        "precision": 0.4306569343065693,
-        "f1": 0.4777327935222672,
-        "roc_auc": 0.5994134897360703,
-        "average_precision": 0.5397076964478129,
+        "threshold": 0.3853596029040118,
+        "recall": 0.5426356589147286,
+        "precision": 0.445859872611465,
+        "f1": 0.48951048951048953,
+        "roc_auc": 0.5477881446409507,
+        "average_precision": 0.558383759032343,
         "confusion_matrix": {
-          "tn": 108,
-          "fp": 78,
-          "fn": 51,
-          "tp": 59
+          "tn": 80,
+          "fp": 87,
+          "fn": 59,
+          "tp": 70
         },
-        "predicted_positive_count": 137,
-        "actual_positive_count": 110
+        "predicted_positive_count": 157,
+        "actual_positive_count": 129
       },
-      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\logistic_regression_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\logistic_regression_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\logistic_regression_feature_importance.png"
+      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\logistic_regression_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\logistic_regression_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\logistic_regression_feature_importance.png"
     },
     {
       "model_name": "random_forest",
-      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\random_forest_primary_2021_2025.joblib",
+      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\random_forest_primary_2021_2025.joblib",
       "threshold_selection": "train_set_f2_maximization",
       "train_metrics": {
-        "threshold": 0.469237449734143,
-        "recall": 0.9962121212121212,
-        "precision": 0.8737541528239202,
-        "f1": 0.9309734513274336,
-        "roc_auc": 0.99462238970011,
-        "average_precision": 0.9842870473958505,
+        "threshold": 0.4786602009443479,
+        "recall": 1.0,
+        "precision": 0.9037267080745341,
+        "f1": 0.9494290375203915,
+        "roc_auc": 0.9975515019705256,
+        "average_precision": 0.991628115022627,
         "confusion_matrix": {
-          "tn": 734,
-          "fp": 38,
-          "fn": 1,
-          "tp": 263
+          "tn": 936,
+          "fp": 31,
+          "fn": 0,
+          "tp": 291
         },
-        "predicted_positive_count": 301,
-        "actual_positive_count": 264
+        "predicted_positive_count": 322,
+        "actual_positive_count": 291
       },
       "test_metrics": {
-        "threshold": 0.469237449734143,
-        "recall": 0.35454545454545455,
-        "precision": 0.609375,
-        "f1": 0.4482758620689655,
-        "roc_auc": 0.6187683284457478,
-        "average_precision": 0.5236678770563019,
+        "threshold": 0.4786602009443479,
+        "recall": 0.32558139534883723,
+        "precision": 0.6666666666666666,
+        "f1": 0.4375,
+        "roc_auc": 0.5871512788376735,
+        "average_precision": 0.565754745281895,
         "confusion_matrix": {
-          "tn": 161,
-          "fp": 25,
-          "fn": 71,
-          "tp": 39
+          "tn": 146,
+          "fp": 21,
+          "fn": 87,
+          "tp": 42
         },
-        "predicted_positive_count": 64,
-        "actual_positive_count": 110
+        "predicted_positive_count": 63,
+        "actual_positive_count": 129
       },
-      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\random_forest_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\random_forest_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\random_forest_feature_importance.png"
+      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\random_forest_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\random_forest_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\random_forest_feature_importance.png"
     }
   ],
-  "comparison_table": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025\\baseline_model_comparison.csv",
+  "comparison_table": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025\\baseline_model_comparison.csv",
   "best_model_by_recall": "logistic_regression"
 }
