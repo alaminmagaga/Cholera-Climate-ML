@@ -1,0 +1,140 @@
+state,year,month,alt_source_row_count,cholera_cases_alt_sum,cholera_deaths_alt_sum,references
+Kaduna,1971,3.0,1,131.0,3.0,"Hunponu-Wusu, O.O., 1973. Epidemiological aspects of an El Tor cholera outbreak in Kaduna, Nigeria. Tropical and geographical medicine, 25(3), pp.277-81."
+Katsina,1982,4.0,1,662.0,51.0,"Umoh, J.U., Adesiyun, A.A., Adekeye, J.O. and Nadarajah, M., 1983. Epidemiological features of an outbreak of gastroenteritis/cholera in Katsina, Northern Nigeria. Epidemiology & Infection, 91(1), pp.101-111."
+Oyo,1996,1.0,1,1384.0,92.0,"Lawoyin, T.O., Ogunbodede, N.A., Olumide, E.A.A. and Onadeko, M.O., 1999. Outbreak of cholera in Ibadan, Nigeria. European journal of epidemiology, 15(4), pp.365-368."
+Kano,1996,3.0,1,5600.0,340.0,"Hutin, Y., Luby, S. and Paquet, C., 2003. A large cholera outbreak in Kano City, Nigeria: the importance of hand washing with soap and the danger of street-vended water. Journal of water and health, 1(1), pp.45-52."
+Adamawa,1999,5.0,1,76.0,18.0,https://www.who.int/csr/don/archive/disease/cholera/en/
+Edo,1999,5.0,1,49.0,24.0,https://www.who.int/csr/don/archive/disease/cholera/en/
+Kano,1999,5.0,1,815.0,28.0,https://www.who.int/csr/don/archive/disease/cholera/en/
+Enugu,1999,7.0,1,119.0,25.0,https://public.emdat.be
+Kano,2000,5.0,1,1215.0,27.0,https://public.emdat.be
+Jigawa,2001,12.0,1,120.0,0.0,https://www.who.int/csr/don/archive/disease/cholera/en/
+Kano,2001,12.0,1,2050.0,80.0,https://www.who.int/csr/don/archive/disease/cholera/en/
+Kano,2002,11.0,1,164.0,12.0,https://public.emdat.be
+Edo,2004,11.0,1,300.0,50.0,https://public.emdat.be
+Borno,2005,5.0,1,98.0,12.0,https://public.emdat.be
+Kaduna,2008,7.0,1,30.0,6.0,https://promedmail.org/promed-posts/
+Zamfara,2008,9.0,1,100.0,18.0,https://promedmail.org/promed-posts/
+Jigawa,2009,9.0,1,400.0,88.0,https://promedmail.org/promed-posts/
+Borno,2009,10.0,2,1359.0,153.0,https://promedmail.org/promed-posts/
+Adamawa,2009,11.0,1,200.0,20.0,https://promedmail.org/promed-posts/
+Abuja Federal Capital Territory,2010,5.0,1,118.0,6.0,https://promedmail.org/promed-posts/
+Adamawa,2010,6.0,1,86.0,21.0,https://promedmail.org/promed-posts/
+Rivers,2010,6.0,1,78.0,6.0,https://promedmail.org/promed-posts/
+Bauchi,2010,7.0,2,3460.0,6.0,https://promedmail.org/promed-posts/
+Adamawa,2010,8.0,2,1339.0,115.0,https://promedmail.org/promed-posts/
+Bauchi,2010,8.0,2,2477.0,98.0,https://promedmail.org/promed-posts/
+Borno,2010,8.0,2,140.0,90.0,https://promedmail.org/promed-posts/
+Abuja Federal Capital Territory,2010,9.0,1,137.0,2.0,https://promedmail.org/promed-posts/
+Gombe,2010,9.0,1,735.0,233.0,https://promedmail.org/promed-posts/
+Jigawa,2010,9.0,3,367.0,68.0,"Gidado, S., Awosanya, E., Haladu, S., Ayanleke, H.B., Idris, S., Mamuda, I., Mohammed, A., Michael, C.A., Waziri, N.E. and Nguku, P., 2018. Cholera outbreak in a naïve rural community in Northern Nigeria: the importance of hand washing with soap, September 2010. The Pan African Medical Journal, 30. | https://promedmail.org/promed-posts/"
+Yobe,2010,9.0,1,793.0,80.0,https://promedmail.org/promed-posts/
+Zamfara,2010,9.0,1,54.0,7.0,https://promedmail.org/promed-posts/
+Sokoto,2010,10.0,1,1185.0,0.0,https://promedmail.org/promed-posts/
+Bauchi,2010,11.0,1,11220.0,100.0,https://promedmail.org/promed-posts/
+Niger,2011,1.0,1,22.0,13.0,https://promedmail.org/promed-posts/
+Kano,2011,2.0,1,30.0,0.0,https://promedmail.org/promed-posts/
+Taraba,2011,4.0,1,60.0,24.0,https://promedmail.org/promed-posts/
+Adamawa,2011,6.0,1,200.0,30.0,https://promedmail.org/promed-posts/
+Niger,2011,6.0,1,457.0,13.0,https://promedmail.org/promed-posts/
+Plateau,2011,6.0,1,300.0,10.0,https://promedmail.org/promed-posts/
+Osun,2011,8.0,1,148.0,8.0,"Fatiregun, A., Olowookere, S., Isere, E. and Ayede, A., 2012. Epidemiology of an outbreak of cholera in a south-west state of Nigeria. Southern African Journal of Epidemiology and Infection, 27(4), pp.201-204."
+Oyo,2011,8.0,1,16.0,4.0,https://promedmail.org/promed-posts/
+Sokoto,2011,8.0,2,140.0,4.0,https://promedmail.org/promed-posts/
+Yobe,2011,8.0,2,771.0,41.0,https://promedmail.org/promed-posts/
+Bauchi,2011,9.0,1,30.0,10.0,https://promedmail.org/promed-posts/
+Osun,2011,9.0,1,80.0,0.0,https://promedmail.org/promed-posts/
+Oyo,2011,9.0,1,947.0,30.0,https://promedmail.org/promed-posts/
+Adamawa,2011,10.0,1,55.0,5.0,https://promedmail.org/promed-posts/
+Osun,2012,11.0,1,42.0,3.0,https://promedmail.org/promed-posts/
+Lagos,2013,7.0,1,39.0,0.0,"Fatiregun, A.A., Ajayi, I.O. and Isere, E.E., 2013. Cholera outbreak in a southwest community of Nigeria: investigation of risk factors and evaluation of a district surveillance system. West African journal of medicine, 32(3), p.173."
+Ogun,2013,7.0,1,103.0,3.0,https://promedmail.org/promed-posts/
+Nasarawa,2013,9.0,1,118.0,2.0,"Akyala Ishaku, A., Shadrack, B.E., Ajumobi, O., Olayinka, A. and Nguku, P., 2014. Investigation of cholera outbreak in an urban north central Nigerian community: the Akwanga experience. Public Health Res, 4, pp.7-12."
+Oyo,2013,9.0,1,10.0,8.0,https://promedmail.org/promed-posts/
+Lagos,2013,10.0,1,13.0,3.0,https://promedmail.org/promed-posts/
+Plateau,2013,10.0,2,157.0,17.0,https://promedmail.org/promed-posts/
+Sokoto,2013,10.0,1,11.0,5.0,https://promedmail.org/promed-posts/
+Benue,2013,11.0,1,80.0,12.0,https://promedmail.org/promed-posts/
+Jigawa,2014,1.0,1,153.0,11.0,https://promedmail.org/promed-posts/
+Kaduna,2014,1.0,1,1468.0,54.0,"Sule, I.B., Yahaya, M., Aisha, A.A., Zainab, A.D., Ummulkhulthum, B. and Nguku, P., 2017. Descriptive epidemiology of a cholera outbreak in Kaduna State, Northwest Nigeria, 2014. The Pan African medical journal, 27."
+Kano,2014,1.0,2,4321.0,71.0,https://promedmail.org/promed-posts/
+Benue,2014,2.0,1,240.0,30.0,https://promedmail.org/promed-posts/
+Bauchi,2014,3.0,1,61.0,10.0,https://promedmail.org/promed-posts/
+Bauchi,2014,4.0,1,35996.0,755.0,https://public.emdat.be
+Bauchi,2014,7.0,1,15500.0,83.0,https://promedmail.org/promed-posts/
+Kano,2014,7.0,1,701.0,16.0,https://promedmail.org/promed-posts/
+Borno,2014,8.0,1,2924.0,27.0,https://promedmail.org/promed-posts/
+Sokoto,2014,9.0,1,40.0,16.0,https://promedmail.org/promed-posts/
+Abuja Federal Capital Territory,2014,10.0,1,48.0,6.0,"Dan-Nwafor, C.C., Ogbonna, U., Onyiah, P., Gidado, S., Adebobola, B., Nguku, P. and Nsubuga, P., 2019. A cholera outbreak in a rural north central Nigerian community: An unmatched case-control study. BMC public health, 19(1), p.112."
+Kano,2015,1.0,1,216.0,2.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Rivers,2015,1.0,1,170.0,20.0,https://promedmail.org/promed-posts/
+Rivers,2015,3.0,1,10903.0,3.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Kaduna,2015,8.0,1,40.0,10.0,"Sule, I.B., Yahaya, M., Aisha, A.A., Zainab, A.D., Ummulkhulthum, B. and Nguku, P., 2017. Descriptive epidemiology of a cholera outbreak in Kaduna State, Northwest Nigeria, 2014. The Pan African medical journal, 27."
+Borno,2015,9.0,3,759.0,29.0,"Abubakar, A.T., Dalhat, M. and Nguku, P., 2016. Cholera outbreak-IDP camps in Maiduguri, northern Nigeria, September 2015. International Journal of Infectious Diseases, 45, p.132. | http://plateformecholera.info/index.php/cholera-in-wca/regional-updates | https://promedmail.org/promed-posts/"
+Jigawa,2015,9.0,1,50.0,1.0,"Nnaji, R.N., Ajumobi, O., Oladimeji, A., Sarki, M., Buba, M., Sale, F. and Nguku, P., 2016. Cholera outbreak investigation, Gajala community, Birnin kudu local government area (LGA), Jigawa state, Nigeria, September 2015. International Journal of Infectious Diseases, 45, pp.144-145."
+Borno,2015,11.0,1,961.0,0.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Jigawa,2016,3.0,2,29.0,0.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Kano,2016,6.0,1,53.0,2.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Borno,2016,8.0,1,19.0,8.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Lagos,2016,9.0,2,59.0,7.0,https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://promedmail.org/promed-posts/
+Oyo,2016,10.0,1,6.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Gombe,2016,11.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Lagos,2016,11.0,1,2.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Abuja Federal Capital Territory,2017,2.0,1,5.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Gombe,2017,2.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Gombe,2017,3.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Zamfara,2017,4.0,1,7.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Cross River,2017,5.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Kwara,2017,6.0,3,1767.0,13.0,https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://public.emdat.be
+Kwara,2017,7.0,5,6421.0,67.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates | https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://promedmail.org/promed-posts/ | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=9
+Borno,2017,8.0,3,10894.0,43.0,"Denue, B.A., Akawu, C.B., Kwayabura, S.A. and Kida, I., 2018. Low case fatality during 2017 cholera outbreak in Borno State, North Eastern Nigeria. Annals of African medicine, 17(4), p.203. | Ngwa, M.C., Wondimagegnehu, A., Okudo, I., Owili, C., Ugochukwu, U., Clement, P., Devaux, I., Pezzoli, L., Ihekweazu, C., Jimme, M.A. and Winch, P., 2020. The multi-sectorial emergency response to a cholera outbreak in Internally Displaced Persons camps in Borno State, Nigeria, 2017. BMJ global health, 5(1). | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=9"
+Kwara,2017,8.0,1,23.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Borno,2017,9.0,7,10114.0,222.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates | https://promedmail.org/promed-posts/ | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Kebbi,2017,9.0,1,216.0,18.0,https://promedmail.org/promed-posts/
+Borno,2017,10.0,2,4776.0,60.0,https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Borno,2017,11.0,2,10617.0,122.0,https://promedmail.org/promed-posts/ | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Kano,2017,12.0,1,121.0,9.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Borno,2018,2.0,1,502.0,1.0,http://plateformecholera.info/index.php/cholera-in-wca/regional-updates
+Borno,2018,3.0,1,608.0,3.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Adamawa,2018,5.0,2,1982.0,38.0,https://promedmail.org/promed-posts/ | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Yobe,2018,5.0,1,404.0,15.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Adamawa,2018,6.0,2,2639.0,45.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Borno,2018,6.0,1,808.0,3.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Plateau,2018,6.0,1,93.0,3.0,https://promedmail.org/promed-posts/
+Adamawa,2018,9.0,1,2105.0,34.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Borno,2018,9.0,1,1102.0,21.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Yobe,2018,9.0,1,932.0,61.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Yobe,2018,10.0,1,1319.0,61.0,https://promedmail.org/promed-posts/
+Bauchi,2019,1.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bayelsa,2019,2.0,1,75.0,6.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Kano,2019,2.0,1,14.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bayelsa,2019,3.0,2,25.0,1.0,http://www.plateformecholera.info/index.php/cholera-in-wca/regional-updates/268-2019-bulletins/807-cholera-outbreaks-in-central-and-west-africa-2019-regional-update-week-13 | https://ncdc.gov.ng/reports/238/2019-december-week-52
+Taraba,2019,3.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bayelsa,2019,4.0,1,6.0,0.0,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv
+Adamawa,2019,6.0,3,131.0,1.0,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv | https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Bayelsa,2019,6.0,2,18.0,0.0,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv | https://ncdc.gov.ng/reports/238/2019-december-week-52
+Oyo,2019,6.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Adamawa,2019,7.0,1,83.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Adamawa,2019,8.0,3,786.0,4.0,https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://public.emdat.be
+Adamawa,2019,9.0,1,757.0,4.0,https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates?page=7
+Adamawa,2019,10.0,2,792.0,4.0,https://ncdc.gov.ng/reports/238/2019-december-week-52 | https://promedmail.org/promed-posts/
+Borno,2019,10.0,1,11.0,0.0,http://www.plateformecholera.info/index.php/ressources/tools-and-guidelines/ocv-vaccine/874-monitoring-ocv
+Ogun,2019,12.0,1,5.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Ebonyi,2020,1.0,1,198.0,8.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Anambra,2020,2.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Ebonyi,2020,2.0,1,257.0,4.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Abia,2020,3.0,1,7.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Katsina,2020,3.0,1,7.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Ebonyi,2020,4.0,1,68.0,1.0,https://promedmail.org/promed-posts/
+Kaduna,2020,5.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Kebbi,2020,5.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bauchi,2020,6.0,1,10.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Kano,2020,9.0,1,3.0,1.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Katsina,2020,9.0,1,1.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Kebbi,2020,9.0,1,21.0,1.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bayelsa,2020,11.0,1,21.0,2.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Bayelsa,2020,12.0,1,4.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Ekiti,2020,12.0,1,2.0,0.0,https://ncdc.gov.ng/reports/238/2019-december-week-52
+Benue,2021,1.0,2,201.0,38.0,"https://promedmail.org/promed-posts/ | https://promedmail.org/promed-posts/
+https://apps.who.int/iris/bitstream/handle/10665/338891/OEW04-1824012021.pdf"
+Delta,2021,1.0,1,200.0,20.0,https://promedmail.org/promed-posts/

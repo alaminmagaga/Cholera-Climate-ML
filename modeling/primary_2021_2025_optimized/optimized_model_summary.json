@@ -1,0 +1,52 @@
+{
+  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_temporal_features.csv",
+  "search_periods": [
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07"
+  ],
+  "calibration_periods": [
+    "2023-08",
+    "2023-11",
+    "2023-12",
+    "2024-01"
+  ],
+  "test_periods": [
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2025-02"
+  ],
+  "cv_fold_count": 4,
+  "best_candidate_by_cv_average_precision": "logistic_c2_0_l10_6",
+  "calibration_method": "isotonic",
+  "calibration_brier": 0.15924986570147864,
+  "candidate_summary_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025_optimized\\optimized_candidate_summary.csv",
+  "threshold_policy_test_metrics_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025_optimized\\optimized_threshold_policy_test_metrics.csv",
+  "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\logistic_c2_0_l10_6_primary_2021_2025_optimized.joblib"
+}

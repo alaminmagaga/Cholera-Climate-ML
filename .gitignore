@@ -1,0 +1,11 @@
+# Local/editor artifacts
+.claude/
+.tmp_*.html
+.vendor/
+.venv/
+.python_deps/
+**/__pycache__/
+
+# Keep only oversized data out of GitHub git storage
+/data/Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif
+

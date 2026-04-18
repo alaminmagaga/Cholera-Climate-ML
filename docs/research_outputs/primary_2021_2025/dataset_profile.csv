@@ -1,0 +1,15 @@
+metric,value
+Primary dataset rows,1480
+Forecast-ready rows,1332
+States covered,37
+Forecast-ready periods,36
+Primary period start,2021-06
+Primary period end,2025-03
+Forecast target start,2021-07
+Forecast target end,2025-03
+Next-month outbreak positive count,374
+Next-month outbreak positive rate,0.2808
+Train rows,1036
+Test rows,296
+Train positive count,264
+Test positive count,110

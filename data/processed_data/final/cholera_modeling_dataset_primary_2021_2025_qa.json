@@ -1,0 +1,49 @@
+{
+  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset_reliable_2021_2025.csv",
+  "row_count": 1480,
+  "year_range": [
+    2021,
+    2025
+  ],
+  "month_period_count": 40,
+  "duplicate_state_year_month_rows": 0,
+  "missing_counts": {
+    "state": 0,
+    "year": 0,
+    "month": 0,
+    "outbreak_binary": 0,
+    "cholera_cases": 0,
+    "rainfall_total": 0,
+    "rainfall_anomaly": 0,
+    "rainfall_lag1": 0,
+    "temp_mean": 0,
+    "temp_max": 0,
+    "humidity_proxy": 0,
+    "improved_water_access": 0,
+    "improved_sanitation_access": 0,
+    "population_total": 0,
+    "population_density": 0,
+    "poverty_rate": 40,
+    "surface_water_occurrence_mean": 0,
+    "seasonal_water_fraction": 0,
+    "maximum_water_extent_fraction": 0,
+    "poverty_rate_missing_flag": 0,
+    "poverty_rate_model": 0,
+    "period_start": 0,
+    "target_period_start": 0,
+    "outbreak_binary_t_plus_1": 148,
+    "cholera_cases_t_plus_1": 148,
+    "target_t_plus_1_available": 0,
+    "forecast_horizon_months": 0,
+    "modeling_cohort": 0,
+    "poverty_imputation_strategy": 0,
+    "poverty_imputation_value": 0
+  },
+  "states_with_original_missing_poverty_rate": [
+    "Borno"
+  ],
+  "target_t_plus_1_available_rows": 1332,
+  "target_t_plus_1_missing_rows": 148,
+  "poverty_imputation_strategy": "national_state_median_with_missingness_flag",
+  "poverty_imputation_value": 37.4747375
+}

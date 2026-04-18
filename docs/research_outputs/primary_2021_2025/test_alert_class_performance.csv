@@ -1,0 +1,4 @@
+alert_class,row_count,predicted_positive_count,actual_positive_count,mean_predicted_probability,actual_outbreak_rate
+No Alert,59,0,20.0,0.12396556849938009,0.3389830508474576
+Watch,100,0,31.0,0.29197590347077873,0.31
+Warning,137,137,59.0,0.6496235623964687,0.4306569343065693

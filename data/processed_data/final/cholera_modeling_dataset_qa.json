@@ -1,0 +1,33 @@
+{
+  "row_count": 1591,
+  "state_month_rows_expected": 1591,
+  "duplicate_state_year_month_rows": 0,
+  "invalid_month_rows": 0,
+  "missing_counts": {
+    "state": 0,
+    "year": 0,
+    "month": 0,
+    "outbreak_binary": 0,
+    "cholera_cases": 0,
+    "rainfall_total": 0,
+    "rainfall_anomaly": 0,
+    "rainfall_lag1": 0,
+    "temp_mean": 0,
+    "temp_max": 0,
+    "humidity_proxy": 0,
+    "improved_water_access": 0,
+    "improved_sanitation_access": 0,
+    "population_total": 0,
+    "population_density": 0,
+    "poverty_rate": 0,
+    "surface_water_occurrence_mean": 0,
+    "seasonal_water_fraction": 0,
+    "maximum_water_extent_fraction": 0
+  },
+  "states_with_missing_poverty_rate": [],
+  "year_range": [
+    2018,
+    2025
+  ],
+  "month_period_count": 43
+}
