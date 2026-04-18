@@ -7,10 +7,10 @@ from pathlib import Path
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset_reliable_2021_2025.csv'
+DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset.csv'
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'data' / 'processed_data' / 'final'
-PRIMARY_TAG = 'primary_2021_2025'
-FORECAST_TAG = 'primary_2021_2025_forecast_ready'
+PRIMARY_TAG = 'primary_2018_2025'
+FORECAST_TAG = 'primary_2018_2025_forecast_ready'
 FEATURE_COLUMNS = [
     'rainfall_total',
     'rainfall_anomaly',

@@ -15,8 +15,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description='Export a year-filtered modeling dataset subset.')
     parser.add_argument('--input', type=Path, default=DEFAULT_INPUT)
     parser.add_argument('--output-dir', type=Path, default=DEFAULT_OUTPUT_DIR)
-    parser.add_argument('--min-year', type=int, required=True)
-    parser.add_argument('--max-year', type=int, required=True)
+    parser.add_argument('--min-year', dest='min_year', type=int, required=True)
+    parser.add_argument('--max-year', dest='max_year', type=int, required=True)
     parser.add_argument('--tag', type=str, required=True)
     return parser
 
