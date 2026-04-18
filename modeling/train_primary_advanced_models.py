@@ -63,8 +63,10 @@ NUMERIC_FEATURES = [
     'humidity_x_surface_water',
     'temp_x_rainfall',
     'poor_wash_index',
+    'lag1_cases_per_100k_log1p',
+    'lag1_consecutive_outbreak_months',
 ]
-CATEGORICAL_FEATURES = ['state']
+CATEGORICAL_FEATURES = ['region']
 FEATURE_COLUMNS = NUMERIC_FEATURES + CATEGORICAL_FEATURES
 
 
