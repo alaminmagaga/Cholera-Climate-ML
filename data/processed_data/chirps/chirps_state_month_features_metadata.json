@@ -1,9 +1,0 @@
-{
-  "input_dir": "C:\\Users\\USER\\Cholera Climate ML\\data\\climate\\chirps",
-  "boundaries_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\boundaries\\geoBoundaries-NGA-ADM1\\geoBoundaries-NGA-ADM1.geojson",
-  "source_file_count": 132,
-  "state_count": 37,
-  "aggregation_method": "Mean monthly precipitation across valid CHIRPS pixels inside each ADM1 polygon",
-  "anomaly_method": "State-specific monthly anomaly relative to the 2015-2025 mean for the same calendar month",
-  "lag_method": "Previous available month rainfall_total within each state time series"
-}

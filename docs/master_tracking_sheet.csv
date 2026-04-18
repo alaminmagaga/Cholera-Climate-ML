@@ -1,9 +1,0 @@
-dataset_name,source,download_date,owner,status,notes_issues
-NCDC cholera reports,NCDC public reports,2026-03-28,,processed,Automated narrative extraction compiled 43 state-month outcome periods from 93 reports; alternate May 2022 filename handled and 3 corrupted 2021 PDFs recovered from equivalent NCDC weekly summaries
-Nigeria state boundaries,Public boundary dataset,2026-03-25,,downloaded,ADM1 and ADM2 geoBoundaries available and ready for zonal aggregation
-CHIRPS rainfall,CHIRPS monthly precipitation,2026-03-25,,processed,2015-01 through 2025-12 aggregated to 4,884 ADM1 state-month rows; repaired corrupted 2024-01 raster during processing
-ERA5 climate variables,ERA5 monthly reanalysis,2026-04-04,,processed,Monthly mean temperature, specific humidity proxy, and monthly max daily-max temperature aggregated to 4,884 ADM1 state-month rows
-JMP WASH indicators,WHO/UNICEF JMP,2026-03-30,,processed,Latest 2018 DHS improved water and sanitation estimates extracted from data_summary and mapped from geopolitical zones to 37 ADM1 states
-WorldPop population,WorldPop Nigeria,2026-03-30,,processed,2025 100m raster downloaded; ADM1 and ADM2 summaries generated
-Nigeria poverty layer,Public poverty dataset,2026-03-30,,processed,State poverty indicators extracted to 37 ADM1 rows; Borno remains missing because the source workbook has no value
-JRC Global Surface Water,JRC GSW tiles,2026-03-30,,processed,Original JRC tiles were wrong geography; corrected Nigeria tiles downloaded and summarized to 37 ADM1 rows with occurrence seasonality and extent features
