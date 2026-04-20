@@ -1,5 +1,5 @@
 {
-  "source_dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_temporal_features.csv",
+  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_temporal_features.csv",
   "search_periods": [
     "2021-06",
     "2021-07",
@@ -45,10 +45,10 @@
   "selection_policy": "best calibration accuracy",
   "best_model_name": "extra_depth8_leaf2",
   "best_model_threshold": 0.38,
-  "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\extra_depth8_leaf2_primary_2021_2025_accuracy_optimized.joblib",
-  "comparison_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_model_comparison.csv",
-  "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_test_predictions.csv",
-  "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_feature_importance.csv",
+  "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\extra_depth8_leaf2_primary_2021_2025_accuracy_optimized.joblib",
+  "comparison_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_model_comparison.csv",
+  "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_test_predictions.csv",
+  "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2021_2025_accuracy_optimized\\accuracy_optimized_feature_importance.csv",
   "best_model_test_metrics": {
     "model_name": "extra_depth8_leaf2",
     "family": "tree",

@@ -8,10 +8,10 @@ import numpy as np
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset_primary_2021_2025.csv'
+DEFAULT_INPUT = PROJECT_ROOT / 'data' / 'processed_data' / 'final' / 'cholera_modeling_dataset_primary_2018_2025.csv'
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'data' / 'processed_data' / 'final'
-OUTPUT_NAME = 'cholera_modeling_dataset_primary_2021_2025_temporal_features.csv'
-QA_NAME = 'cholera_modeling_dataset_primary_2021_2025_temporal_features_qa.json'
+OUTPUT_NAME = 'cholera_modeling_dataset_primary_2018_2025_temporal_features.csv'
+QA_NAME = 'cholera_modeling_dataset_primary_2018_2025_temporal_features_qa.json'
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -40,6 +40,29 @@ def add_temporal_features(df: pd.DataFrame) -> pd.DataFrame:
     output['lag1_cases_log1p'] = np.log1p(output['lag1_cases'])
     output['lag2_cases_log1p'] = np.log1p(output['lag2_cases'])
     output['lag3_cases_log1p'] = np.log1p(output['lag3_cases'])
+
+    # --- NEW EXPERT FEATURES ---
+    # Population Normalized Case Rate
+    output['lag1_cases_per_100k'] = (output['lag1_cases'] / output['population_total']) * 100000.0
+    output['lag1_cases_per_100k_log1p'] = np.log1p(output['lag1_cases_per_100k'])
+
+    # Consecutive Outbreak Streak (Lagged to prevent leakage)
+    m = output['outbreak_binary'].astype(int)
+    blocks = m.groupby((m != m.shift()).cumsum())
+    current_streak = (blocks.cumcount() + 1) * m
+    output['lag1_consecutive_outbreak_months'] = current_streak.groupby(output['state']).shift(1).fillna(0)
+
+    # Regional Groupings
+    regional_map = {
+        'North-West': ['Sokoto', 'Zamfara', 'Katsina', 'Kaduna', 'Kano', 'Jigawa', 'Kebbi'],
+        'North-East': ['Borno', 'Yobe', 'Adamawa', 'Bauchi', 'Gombe', 'Taraba'],
+        'North-Central': ['Niger', 'Kwara', 'Kogi', 'Abuja Federal Capital Territory', 'Plateau', 'Nasarawa', 'Benue'],
+        'South-West': ['Oyo', 'Ogun', 'Osun', 'Ondo', 'Ekiti', 'Lagos'],
+        'South-East': ['Enugu', 'Anambra', 'Ebonyi', 'Imo', 'Abia'],
+        'South-South': ['Edo', 'Delta', 'Bayelsa', 'Rivers', 'Akwa Ibom', 'Cross River']
+    }
+    state_to_region = {state: region for region, states in regional_map.items() for state in states}
+    output['region'] = output['state'].map(state_to_region)
 
     output['rolling_3m_cases_sum'] = (
         state_group['cholera_cases']
@@ -126,6 +149,10 @@ def main() -> None:
         'poor_wash_index',
         'month_sin',
         'month_cos',
+        'lag1_cases_per_100k',
+        'lag1_cases_per_100k_log1p',
+        'lag1_consecutive_outbreak_months',
+        'region',
     ]
     qa = {
         'source_dataset': str(args.input),
