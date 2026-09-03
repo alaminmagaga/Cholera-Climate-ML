@@ -1,0 +1,51 @@
+{
+  "source_dataset": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_enhanced_temporal_features.csv",
+  "results_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\primary_2021_2025_enhanced\\ablation_study_results.csv",
+  "best_feature_set_by_test_f1": "history_only",
+  "results": [
+    {
+      "feature_set": "history_only",
+      "feature_count": 19,
+      "mean_cv_average_precision": 0.4725695590880227,
+      "calibration_f1": 0.3076923076923077,
+      "test_f1": 0.509090909090909,
+      "test_recall": 0.509090909090909,
+      "test_precision": 0.509090909090909,
+      "test_roc_auc": 0.6757575757575757,
+      "test_average_precision": 0.5801927856553575
+    },
+    {
+      "feature_set": "full",
+      "feature_count": 56,
+      "mean_cv_average_precision": 0.42996036166992047,
+      "calibration_f1": 0.2807017543859649,
+      "test_f1": 0.5053763440860215,
+      "test_recall": 0.42727272727272725,
+      "test_precision": 0.618421052631579,
+      "test_roc_auc": 0.6763929618768328,
+      "test_average_precision": 0.5949440829662169
+    },
+    {
+      "feature_set": "climate_structural",
+      "feature_count": 36,
+      "mean_cv_average_precision": 0.4578567538126362,
+      "calibration_f1": 0.3,
+      "test_f1": 0.4482758620689655,
+      "test_recall": 0.35454545454545455,
+      "test_precision": 0.609375,
+      "test_roc_auc": 0.6054740957966764,
+      "test_average_precision": 0.532115833372436
+    },
+    {
+      "feature_set": "climate_only",
+      "feature_count": 40,
+      "mean_cv_average_precision": 0.4697816650941651,
+      "calibration_f1": 0.3157894736842105,
+      "test_f1": 0.4327485380116959,
+      "test_recall": 0.33636363636363636,
+      "test_precision": 0.6065573770491803,
+      "test_roc_auc": 0.6125610948191594,
+      "test_average_precision": 0.5402751679528675
+    }
+  ]
+}

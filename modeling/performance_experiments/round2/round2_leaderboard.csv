@@ -1,0 +1,6 @@
+experiment,status,best_model,feature_set,target_column,f1,roc_auc,recall,precision,beats_baseline_f1,beats_baseline_roc_auc,beats_current_best_f1,beats_current_best_roc_auc
+history_spatial_climate,ok,weighted_blend,history_spatial_climate,outbreak_binary_t_plus_1,0.5827338129496403,0.675464320625611,0.7363636363636363,0.48214285714285715,True,True,True,False
+history_spatial_region_cal,failed,,,,,,,,,,,
+history_spatial_deep_tune,ok,weighted_blend,history_spatial,outbreak_binary_t_plus_1,0.5782312925170068,0.6861681329423266,0.7727272727272727,0.46195652173913043,True,True,True,False
+surge_target_history_spatial,failed,,,,,,,,,,,
+extended_history_spatial,ok,extra_depth8_leaf2,history_spatial,outbreak_binary_t_plus_1,0.5572916666666666,0.68069403714565,0.9727272727272728,0.3905109489051095,True,True,False,False

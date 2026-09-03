@@ -1,0 +1,67 @@
+{
+  "baseline_reference": {
+    "f1": 0.555,
+    "roc_auc": 0.668
+  },
+  "current_best_reference": {
+    "f1": 0.583,
+    "roc_auc": 0.686
+  },
+  "leaderboard_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\performance_experiments\\round3\\round3_leaderboard.csv",
+  "best_step": {
+    "step": "hybrid_deployment",
+    "status": "ok",
+    "f1": 0.5915492957746479,
+    "roc_auc": 0.675464320625611,
+    "recall": 0.7636363636363637,
+    "precision": 0.4827586206896552,
+    "strategy": "precision_only"
+  },
+  "results": [
+    {
+      "step": "region_calibration",
+      "status": "ok",
+      "f1": 0.5745454545454546,
+      "roc_auc": 0.6798142717497556,
+      "recall": 0.7181818181818181,
+      "precision": 0.47878787878787876
+    },
+    {
+      "step": "surge_target",
+      "status": "failed"
+    },
+    {
+      "step": "count_regression",
+      "status": "ok",
+      "f1": 0.4093567251461988,
+      "roc_auc": 0.6626588465298142,
+      "recall": 0.3181818181818182,
+      "precision": 0.5737704918032787
+    },
+    {
+      "step": "hybrid_deployment",
+      "status": "ok",
+      "f1": 0.5915492957746479,
+      "roc_auc": 0.675464320625611,
+      "recall": 0.7636363636363637,
+      "precision": 0.4827586206896552,
+      "strategy": "precision_only"
+    },
+    {
+      "step": "two_stage_warning",
+      "status": "ok",
+      "f1": 0.5740740740740741,
+      "roc_auc": 0.5974584555229716,
+      "recall": 0.8454545454545455,
+      "precision": 0.43457943925233644
+    },
+    {
+      "step": "two_stage_watch",
+      "status": "ok",
+      "f1": 0.5723076923076923,
+      "roc_auc": 0.5947702834799609,
+      "recall": 0.8454545454545455,
+      "precision": 0.4325581395348837
+    }
+  ]
+}

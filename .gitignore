@@ -9,3 +9,9 @@
 # Keep only oversized data out of GitHub git storage
 /data/Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif
 
+# Trained model binaries (regenerate via modeling scripts)
+Models/*.joblib
+
+# Large intermediate CV outputs (summaries kept)
+**/research_oof_predictions.csv
+

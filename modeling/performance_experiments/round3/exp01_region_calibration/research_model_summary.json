@@ -1,0 +1,49 @@
+{
+  "research_basis": [
+    "PLOS ONE 2026 Nigeria LGA XGBoost-TDA: temporal hold-out, balanced weights, surge thresholds",
+    "Nest Africa state-month: CatBoost/XGBoost/LightGBM + weighted blending",
+    "Panel XGBoost: single tuned panel model"
+  ],
+  "source_dataset": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_enhanced_temporal_features.csv",
+  "target_column": "outbreak_binary_t_plus_1",
+  "best_model": "catboost_panel_tuned",
+  "blend_weights": {
+    "xgboost_panel_tuned": 0.15162792303910075,
+    "xgboost_panel": 0.15029724923172705,
+    "catboost_panel": 0.14629325186468978,
+    "catboost_panel_tuned": 0.14452617977521837,
+    "extra_depth8_leaf2": 0.1375897198839285,
+    "lightgbm_panel_tuned": 0.13526831089825447,
+    "lightgbm_panel": 0.13439736530708105
+  },
+  "blend_cv_average_precision": 0.27975043158318325,
+  "blend_cv_roc_auc": 0.4633253605856346,
+  "best_test_metrics": {
+    "model_name": "catboost_panel_tuned",
+    "threshold_policy": "fbeta",
+    "threshold": 0.175,
+    "accuracy": 0.6047297297297297,
+    "balanced_accuracy": 0.6279081133919844,
+    "recall": 0.7181818181818181,
+    "precision": 0.47878787878787876,
+    "f1": 0.5745454545454546,
+    "roc_auc": 0.6798142717497556,
+    "average_precision": 0.521496410065096,
+    "tn": 100,
+    "fp": 86,
+    "fn": 31,
+    "tp": 79
+  },
+  "previous_baseline_reference": {
+    "f1": 0.555,
+    "roc_auc": 0.668,
+    "model": "extra_depth8_leaf2"
+  },
+  "improved_over_baseline": {
+    "f1": true,
+    "roc_auc": true
+  },
+  "feature_set": "history_spatial",
+  "region_calibration": true,
+  "model_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\Models\\research_best_primary_2021_2025.joblib"
+}

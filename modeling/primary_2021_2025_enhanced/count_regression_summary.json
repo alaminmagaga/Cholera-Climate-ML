@@ -1,0 +1,36 @@
+{
+  "source_dataset": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2021_2025_enhanced_temporal_features.csv",
+  "model_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\Models\\count_regressor_primary_2021_2025_enhanced.joblib",
+  "calibration_classification_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.777027027027027,
+    "balanced_accuracy": 0.5324110671936759,
+    "recall": 0.09090909090909091,
+    "precision": 0.5,
+    "f1": 0.15384615384615385,
+    "roc_auc": 0.5480895915678524,
+    "average_precision": 0.3266727861978203,
+    "tn": 112,
+    "fp": 3,
+    "fn": 30,
+    "tp": 3
+  },
+  "test_classification_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.6655405405405406,
+    "balanced_accuracy": 0.55,
+    "recall": 0.1,
+    "precision": 1.0,
+    "f1": 0.18181818181818182,
+    "roc_auc": 0.6212609970674486,
+    "average_precision": 0.5721875349286312,
+    "tn": 186,
+    "fp": 0,
+    "fn": 99,
+    "tp": 11
+  },
+  "test_regression_metrics": {
+    "mae": 17.02572033218597,
+    "rmse": 98.77973706445893
+  }
+}

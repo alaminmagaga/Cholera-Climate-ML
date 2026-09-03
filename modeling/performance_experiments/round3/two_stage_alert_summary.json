@@ -1,0 +1,67 @@
+{
+  "screener_predictions": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\performance_experiments\\round2\\exp03_history_spatial_deep_tune\\research_best_test_predictions.csv",
+  "confirmer_predictions": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\performance_experiments\\round2\\exp01_history_spatial_climate\\research_best_test_predictions.csv",
+  "screener_threshold": 0.15499999999999997,
+  "confirmer_threshold": 0.135,
+  "alert_counts": {
+    "no_alert": 81,
+    "watch": 1,
+    "warning": 214
+  },
+  "screener_only_metrics": {
+    "threshold": 0.15499999999999997,
+    "accuracy": 0.5304054054054054,
+    "balanced_accuracy": 0.5947702834799609,
+    "recall": 0.8454545454545455,
+    "precision": 0.4325581395348837,
+    "f1": 0.5723076923076923,
+    "roc_auc": 0.6861681329423266,
+    "average_precision": 0.5890583206028317,
+    "tn": 64,
+    "fp": 122,
+    "fn": 17,
+    "tp": 93
+  },
+  "confirmer_only_metrics": {
+    "threshold": 0.135,
+    "accuracy": 0.4155405405405405,
+    "balanced_accuracy": 0.5349462365591398,
+    "recall": 1.0,
+    "precision": 0.38869257950530034,
+    "f1": 0.5597964376590331,
+    "roc_auc": 0.675464320625611,
+    "average_precision": 0.56035091048669,
+    "tn": 13,
+    "fp": 173,
+    "fn": 0,
+    "tp": 110
+  },
+  "watch_stage_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.5304054054054054,
+    "balanced_accuracy": 0.5947702834799609,
+    "recall": 0.8454545454545455,
+    "precision": 0.4325581395348837,
+    "f1": 0.5723076923076923,
+    "roc_auc": 0.5947702834799609,
+    "average_precision": 0.4231406776755614,
+    "tn": 64,
+    "fp": 122,
+    "fn": 17,
+    "tp": 93
+  },
+  "warning_stage_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.5337837837837838,
+    "balanced_accuracy": 0.5974584555229716,
+    "recall": 0.8454545454545455,
+    "precision": 0.43457943925233644,
+    "f1": 0.5740740740740741,
+    "roc_auc": 0.5974584555229716,
+    "average_precision": 0.42484959470940775,
+    "tn": 65,
+    "fp": 121,
+    "fn": 17,
+    "tp": 93
+  }
+}

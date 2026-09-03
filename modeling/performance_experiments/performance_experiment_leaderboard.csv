@@ -1,0 +1,7 @@
+experiment,status,best_model,target_column,f1,roc_auc,recall,precision,beats_baseline_f1,beats_baseline_roc_auc
+full_no_smote,ok,weighted_blend,outbreak_binary_t_plus_1,0.5376344086021505,0.6660312805474096,0.9090909090909091,0.3816793893129771,False,False
+history_spatial_no_smote,ok,weighted_blend,outbreak_binary_t_plus_1,0.5705705705705706,0.6896383186705767,0.8636363636363636,0.4260089686098655,True,True
+history_only_no_smote,ok,weighted_blend,outbreak_binary_t_plus_1,0.5579937304075235,0.6710166177908113,0.8090909090909091,0.4258373205741627,True,True
+surge_target_no_smote,failed,,,,,,,,
+full_fbeta2_no_smote,ok,catboost_panel,outbreak_binary_t_plus_1,0.5463659147869674,0.6600928641251222,0.990909090909091,0.3771626297577855,False,False
+extended_full_no_smote,ok,extra_depth8_leaf2,outbreak_binary_t_plus_1,0.5620437956204379,0.6696236559139785,0.7,0.4695121951219512,True,True
