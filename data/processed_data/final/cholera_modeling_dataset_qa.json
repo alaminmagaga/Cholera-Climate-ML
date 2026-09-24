@@ -19,12 +19,14 @@
     "improved_sanitation_access": 0,
     "population_total": 0,
     "population_density": 0,
-    "poverty_rate": 0,
+    "poverty_rate": 43,
     "surface_water_occurrence_mean": 0,
     "seasonal_water_fraction": 0,
     "maximum_water_extent_fraction": 0
   },
-  "states_with_missing_poverty_rate": [],
+  "states_with_missing_poverty_rate": [
+    "Borno"
+  ],
   "year_range": [
     2018,
     2025

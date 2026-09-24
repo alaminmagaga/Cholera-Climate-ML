@@ -1,0 +1,21 @@
+{
+  "docs_output_dir": "C:\\Users\\USER\\Cholera Climate ML\\docs\\research_outputs\\paper_2018_2025",
+  "viz_output_dir": "C:\\Users\\USER\\Cholera Climate ML\\visualizations\\paper_2018_2025",
+  "test_periods": [
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2025-02"
+  ],
+  "severity_thresholds": {
+    "q50": 11.0,
+    "q75": 46.75
+  },
+  "top_state_by_outbreak_rate": "Katsina",
+  "peak_month_by_outbreak_rate": "Jul",
+  "best_advanced_model_by_f1": "extra_trees_balanced"
+}

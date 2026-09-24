@@ -1,0 +1,16 @@
+state,region,period_label,outbreak_binary_t_plus_1,current_outbreak_flag,probability,predicted
+Abuja Federal Capital Territory,North-Central,2025-02,0,0,0.18226095114644175,1
+Anambra,South-East,2025-02,0,0,0.1410542380906882,0
+Cross River,South-South,2025-02,0,0,0.22935282587222675,1
+Ebonyi,South-East,2025-02,0,0,0.20519319138434716,1
+Edo,South-South,2025-02,0,0,0.2345508708771622,1
+Jigawa,North-West,2025-02,0,0,0.16357111162139673,0
+Kaduna,North-West,2025-02,0,0,0.213025497458428,1
+Kano,North-West,2025-02,0,0,0.23702135296400678,1
+Kogi,North-Central,2025-02,1,0,0.17550385084968248,1
+Kwara,North-Central,2025-02,0,0,0.1459010993213516,0
+Nasarawa,North-Central,2025-02,1,0,0.11637318150895555,0
+Ogun,South-West,2025-02,0,0,0.19572288465728685,1
+Plateau,North-Central,2025-02,0,0,0.096902362753701,0
+Taraba,North-East,2025-02,1,0,0.1511709796702783,0
+Zamfara,North-West,2025-02,0,0,0.13313965214232368,0

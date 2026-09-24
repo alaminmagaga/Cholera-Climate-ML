@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -27,6 +28,7 @@ DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'modeling' / 'primary_2018_2025_advanced'
 DEFAULT_MODELS_DIR = PROJECT_ROOT / 'Models'
 TARGET_COLUMN = 'outbreak_binary_t_plus_1'
 RANDOM_STATE = 42
+N_JOBS = 1 if os.environ.get('NOTEBOOK_SINGLE_THREAD') == '1' else -1
 NUMERIC_FEATURES = [
     'rainfall_total',
     'rainfall_anomaly',
@@ -219,7 +221,7 @@ def make_candidates() -> list[CandidateSpec]:
                 min_samples_leaf=2,
                 class_weight='balanced_subsample',
                 random_state=RANDOM_STATE,
-                n_jobs=-1,
+                n_jobs=N_JOBS,
             ),
         ),
         CandidateSpec(
@@ -230,7 +232,7 @@ def make_candidates() -> list[CandidateSpec]:
                 min_samples_leaf=2,
                 class_weight='balanced_subsample',
                 random_state=RANDOM_STATE,
-                n_jobs=-1,
+                n_jobs=N_JOBS,
             ),
         ),
         CandidateSpec(

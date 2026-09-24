@@ -1,0 +1,7 @@
+split,high_burden,rows
+test,0,139
+test,1,9
+train,0,148
+train,1,54
+validation,0,72
+validation,1,4

@@ -1,0 +1,25 @@
+zone,transition,rows
+North Central,active->active,23
+North Central,active->inactive,29
+North Central,inactive->active,30
+North Central,inactive->inactive,177
+North East,active->active,58
+North East,active->inactive,34
+North East,inactive->active,34
+North East,inactive->inactive,96
+North West,active->active,73
+North West,active->inactive,37
+North West,inactive->active,39
+North West,inactive->inactive,110
+South East,active->active,13
+South East,active->inactive,17
+South East,inactive->active,18
+South East,inactive->inactive,137
+South South,active->active,28
+South South,active->inactive,19
+South South,inactive->active,20
+South South,inactive->inactive,155
+South West,active->active,17
+South West,active->inactive,23
+South West,inactive->active,24
+South West,inactive->inactive,158

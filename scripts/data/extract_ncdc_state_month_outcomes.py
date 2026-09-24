@@ -38,6 +38,23 @@ SUPPLEMENTAL_WEEKLY_REPORTS = {
         "state_alias_counts": {"bauchi": 924, "fct": 76, "kaduna": 117, "kano": 49, "kebbi": 253, "plateau": 135},
     },
 }
+MANUAL_WEEKLY_STATE_OVERRIDES = {
+    "An update of Cholera outbreak in Nigeria_100918_37.pdf": {
+        "state_counts": {
+            "Zamfara": 588,
+            "Katsina": 377,
+            "Borno": 280,
+            "Adamawa": 55,
+            "Kano": 6,
+        },
+        "reason": (
+            "The week-36 narrative lists Borno as 388, which makes the state "
+            "sum 1,414, while Table 1 lists Borno as 280 and totals 1,306. "
+            "The table value is used because it reconciles exactly to the "
+            "declared national weekly total of 1,306."
+        ),
+    },
+}
 
 STATE_ALIASES = {
     "abia": "Abia",
@@ -237,11 +254,16 @@ def parse_grouped_each_reporting(segment: str) -> dict[str, int]:
 def parse_direct_state_counts(segment: str) -> dict[str, int]:
     results: dict[str, int] = {}
     for alias, state in sorted(STATE_ALIASES.items(), key=lambda item: len(item[0]), reverse=True):
-        pattern = re.compile(rf"{re.escape(alias)}\((\d[\d,]*)\)")
+        # Some NCDC narratives contain a missing closing parenthesis before the
+        # next comma (for example, "Lagos (355, Katsina ...").
+        pattern = re.compile(
+            rf"{re.escape(alias)}\((\d{{1,3}}(?:,\d{{3}})*)(?:\)|,)"
+        )
         for match in pattern.finditer(segment):
             start = match.start()
-            prefix = segment[max(0, start - 4):start]
-            if start == 0 or not segment[start - 1].isalpha() or prefix.endswith("and") or prefix.endswith("with"):
+            prefix = segment[max(0, start - 12):start]
+            accepted_prefixes = ("and", "with", "state", "states", "-")
+            if start == 0 or not segment[start - 1].isalpha() or prefix.endswith(accepted_prefixes):
                 results[state] = int(match.group(1).replace(",", ""))
     return results
 
@@ -250,6 +272,16 @@ def parse_state_counts(segment: str) -> dict[str, int]:
     counts = parse_direct_state_counts(segment)
     for state, value in parse_grouped_each_reporting(segment).items():
         counts[state] = value
+    # Some reports use prose such as "Taraba state reported 79 suspected
+    # cases" rather than parenthesized state totals.
+    for alias, state in sorted(STATE_ALIASES.items(), key=lambda item: len(item[0]), reverse=True):
+        match = re.search(
+            rf"{re.escape(alias)}(?:state)?reported(\d{{1,3}}(?:,\d{{3}})*)"
+            rf"(?:new)?suspectedcases",
+            segment,
+        )
+        if match:
+            counts[state] = int(match.group(1).replace(",", ""))
     return counts
 
 
@@ -261,12 +293,89 @@ def extract_monthly_counts(report: ReportRecord) -> dict[str, int]:
 
 
 def extract_weekly_counts(report: ReportRecord) -> dict[str, int]:
-    segment = extract_segment(report.compact_text, "inthereportingweek", STOP_MARKERS_WEEKLY)
+    override = MANUAL_WEEKLY_STATE_OVERRIDES.get(report.path.name)
+    if override:
+        return dict(override["state_counts"])
+    document_week = extract_document_epi_week(report)
+    candidates = [
+        extract_segment(report.compact_text, "inthereportingweek", STOP_MARKERS_WEEKLY),
+        extract_segment(report.compact_text, f"inweek{document_week}", STOP_MARKERS_WEEKLY),
+        # Newer monthly-format sitreps place state counts in a "Week X
+        # Highlight" block and end that block at "In the reporting month".
+        extract_segment(
+            report.compact_text,
+            "highlight",
+            ["inthereportingmonth", "cumulativeepi-summary", "cumulativeepisummary"],
+            window=1800,
+        ),
+    ]
+    for segment in candidates:
+        # Older reports continue into laboratory, cumulative, and table text.
+        # Restrict parsing to the incident-case state list so later values do
+        # not overwrite the current-week values for the same state.
+        old_style = re.search(
+            r"new(?:suspected)?caseswerereportedfrom[^;§]{0,80}?states[-;:]?"
+            r"(.+?)(?:including|with(?:\d+|one|two|three|four|five)[a-z]*new?deaths?|§)",
+            segment,
+        )
+        if old_style:
+            counts = parse_state_counts(old_style.group(1))
+            if counts:
+                return counts
+        if "sampleswerecollected" in segment or "samplesweretested" in segment:
+            # This is a laboratory-testing bullet, not the incident-case list.
+            continue
+        counts = parse_state_counts(segment) if segment else {}
+        if counts:
+            return counts
+    return {}
+
+
+def extract_document_epi_week(report: ReportRecord) -> int:
+    """Prefer the epidemiological week printed in the document header."""
+    match = re.search(r"epi-?week:?(\d{1,2})", report.compact_text[:1200])
+    if not match:
+        match = re.search(r"epidemiologicalweek(\d{1,2})", report.compact_text[:1600])
+    return int(match.group(1)) if match else report.epi_week
+
+
+def extract_declared_weekly_total(report: ReportRecord) -> int | None:
+    """Extract the national incident-case total from the weekly highlight."""
+    segment = extract_segment(
+        report.compact_text,
+        "highlight",
+        ["inthereportingmonth", "cumulativeepi-summary", "cumulativeepisummary"],
+        window=1800,
+    )
     if not segment:
-        segment = extract_segment(report.compact_text, f"inweek{report.epi_week}", STOP_MARKERS_WEEKLY)
-    if not segment:
-        return {}
-    return parse_state_counts(segment)
+        segment = extract_segment(report.compact_text, "epi-summary", ["cumulativeepi"], window=1500)
+    patterns = [
+        r"(\d[\d,]*)new(?:suspected)?caseswerereported",
+        r"inweek\d+[^;]{0,100}?(\d[\d,]*)new(?:suspected)?cases",
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, segment)
+        if match:
+            return int(match.group(1).replace(",", ""))
+    return None
+
+
+def has_explicit_zero_week(report: ReportRecord) -> bool:
+    """Detect an explicit statement that the current week had no cases."""
+    segment = extract_segment(
+        report.compact_text,
+        "highlight",
+        ["inthereportingmonth", "cumulativeepi-summary", "cumulativeepisummary"],
+        window=1200,
+    )
+    zero_phrases = (
+        "noreportedcaseofcholera",
+        "nonewcaseofcholera",
+        "nonewcasesofcholera",
+        "0newcaseswerereported",
+        "0newsuspectedcaseswerereported",
+    )
+    return any(phrase in segment for phrase in zero_phrases)
 
 
 def build_monthly_state_table(reports: list[ReportRecord], boundaries: pd.DataFrame, skipped_files: list[dict[str, str]], recovered_files: list[dict[str, str]]) -> tuple[pd.DataFrame, dict[str, object]]:

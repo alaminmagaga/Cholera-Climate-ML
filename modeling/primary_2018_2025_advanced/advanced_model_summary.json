@@ -1,5 +1,5 @@
 {
-  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2018_2025_temporal_features.csv",
+  "source_dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2018_2025_temporal_features.csv",
   "target_column": "outbreak_binary_t_plus_1",
   "feature_columns": [
     "rainfall_total",
@@ -37,7 +37,9 @@
     "humidity_x_surface_water",
     "temp_x_rainfall",
     "poor_wash_index",
-    "state"
+    "lag1_cases_per_100k_log1p",
+    "lag1_consecutive_outbreak_months",
+    "region"
   ],
   "train_row_count": 1073,
   "test_row_count": 296,
@@ -86,32 +88,32 @@
   ],
   "cv_fold_count": 5,
   "target_recall": 0.8,
-  "cv_summary_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\advanced_model_cv_summary.csv",
-  "comparison_table": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\advanced_model_comparison.csv",
+  "cv_summary_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\advanced_model_cv_summary.csv",
+  "comparison_table": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\advanced_model_comparison.csv",
   "candidate_summaries": [
     {
       "model_name": "logistic_regression_elasticnet",
-      "mean_recall": 0.9273809523809524,
-      "mean_precision": 0.33694583405209594,
-      "mean_f1": 0.47773211996122217,
-      "mean_roc_auc": 0.7213635233074707,
-      "mean_average_precision": 0.4339915388211118,
-      "oof_threshold": 0.17180143410600807,
+      "mean_recall": 0.9666666666666668,
+      "mean_precision": 0.351797385620915,
+      "mean_f1": 0.49994560994561,
+      "mean_roc_auc": 0.7145291102528614,
+      "mean_average_precision": 0.4156104789807353,
+      "oof_threshold": 0.1393180842077483,
       "oof_threshold_strategy": "target_recall_0.80",
       "oof_metrics": {
-        "threshold": 0.17180143410600807,
-        "recall": 0.8205128205128205,
-        "precision": 0.24242424242424243,
-        "f1": 0.3742690058479532,
-        "roc_auc": 0.6426062521952933,
-        "average_precision": 0.3751246448758835,
+        "threshold": 0.1393180842077483,
+        "recall": 0.8974358974358975,
+        "precision": 0.23333333333333334,
+        "f1": 0.37037037037037035,
+        "roc_auc": 0.642781875658588,
+        "average_precision": 0.3766764136766018,
         "confusion_matrix": {
-          "tn": 46,
-          "fp": 100,
-          "fn": 7,
-          "tp": 32
+          "tn": 31,
+          "fp": 115,
+          "fn": 4,
+          "tp": 35
         },
-        "predicted_positive_count": 132,
+        "predicted_positive_count": 150,
         "actual_positive_count": 39
       },
       "fold_results": [
@@ -121,13 +123,13 @@
           "validation_period": "2023-07",
           "row_count": 37,
           "positive_count": 6,
-          "threshold": 0.6333364239298043,
+          "threshold": 0.6315469487613523,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.8333333333333334,
-          "precision": 0.45454545454545453,
-          "f1": 0.5882352941176471,
-          "roc_auc": 0.8494623655913979,
-          "average_precision": 0.5345811051693404
+          "precision": 0.4166666666666667,
+          "f1": 0.5555555555555556,
+          "roc_auc": 0.8440860215053764,
+          "average_precision": 0.43611111111111106
         },
         {
           "model_name": "logistic_regression_elasticnet",
@@ -135,13 +137,13 @@
           "validation_period": "2023-08",
           "row_count": 37,
           "positive_count": 9,
-          "threshold": 0.22574504529355938,
+          "threshold": 0.24201977026919735,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
           "precision": 0.375,
           "f1": 0.5454545454545454,
-          "roc_auc": 0.8095238095238095,
-          "average_precision": 0.6261183261183261
+          "roc_auc": 0.8134920634920635,
+          "average_precision": 0.6453017996496258
         },
         {
           "model_name": "logistic_regression_elasticnet",
@@ -149,13 +151,13 @@
           "validation_period": "2023-11",
           "row_count": 37,
           "positive_count": 8,
-          "threshold": 0.3362915484411798,
+          "threshold": 0.4293242758499066,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 0.875,
-          "precision": 0.3181818181818182,
-          "f1": 0.4666666666666667,
-          "roc_auc": 0.6422413793103449,
-          "average_precision": 0.29407810326927974
+          "recall": 1.0,
+          "precision": 0.4444444444444444,
+          "f1": 0.6153846153846154,
+          "roc_auc": 0.7672413793103448,
+          "average_precision": 0.3850942460317461
         },
         {
           "model_name": "logistic_regression_elasticnet",
@@ -163,13 +165,13 @@
           "validation_period": "2023-12",
           "row_count": 37,
           "positive_count": 2,
-          "threshold": 0.24963661938109458,
+          "threshold": 0.2080371972046986,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
-          "precision": 0.11764705882352941,
-          "f1": 0.21052631578947367,
-          "roc_auc": 0.7,
-          "average_precision": 0.13025210084033612
+          "precision": 0.1111111111111111,
+          "f1": 0.2,
+          "roc_auc": 0.5857142857142857,
+          "average_precision": 0.09126984126984126
         },
         {
           "model_name": "logistic_regression_elasticnet",
@@ -177,39 +179,39 @@
           "validation_period": "2024-01",
           "row_count": 37,
           "positive_count": 14,
-          "threshold": 0.06738806879862883,
+          "threshold": 0.060179631484934944,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 0.9285714285714286,
-          "precision": 0.41935483870967744,
-          "f1": 0.5777777777777777,
-          "roc_auc": 0.6055900621118013,
-          "average_precision": 0.5849280587082768
+          "recall": 1.0,
+          "precision": 0.4117647058823529,
+          "f1": 0.5833333333333334,
+          "roc_auc": 0.5621118012422361,
+          "average_precision": 0.5202753968413522
         }
       ]
     },
     {
       "model_name": "random_forest_balanced",
       "mean_recall": 0.9130952380952382,
-      "mean_precision": 0.2972256794609736,
-      "mean_f1": 0.43061144296842235,
-      "mean_roc_auc": 0.7065729155391582,
-      "mean_average_precision": 0.42209544953511247,
-      "oof_threshold": 0.056777997983298606,
+      "mean_precision": 0.28950163398692813,
+      "mean_f1": 0.4202895450007132,
+      "mean_roc_auc": 0.6984077776779812,
+      "mean_average_precision": 0.42180766741734876,
+      "oof_threshold": 0.06102062022486072,
       "oof_threshold_strategy": "target_recall_0.80",
       "oof_metrics": {
-        "threshold": 0.056777997983298606,
-        "recall": 1.0,
-        "precision": 0.21311475409836064,
-        "f1": 0.35135135135135137,
-        "roc_auc": 0.6152089919213207,
-        "average_precision": 0.33898519412758815,
+        "threshold": 0.06102062022486072,
+        "recall": 0.9487179487179487,
+        "precision": 0.21264367816091953,
+        "f1": 0.3474178403755869,
+        "roc_auc": 0.6111696522655427,
+        "average_precision": 0.3432844002820491,
         "confusion_matrix": {
-          "tn": 2,
-          "fp": 144,
-          "fn": 0,
-          "tp": 39
+          "tn": 9,
+          "fp": 137,
+          "fn": 2,
+          "tp": 37
         },
-        "predicted_positive_count": 183,
+        "predicted_positive_count": 174,
         "actual_positive_count": 39
       },
       "fold_results": [
@@ -219,13 +221,13 @@
           "validation_period": "2023-07",
           "row_count": 37,
           "positive_count": 6,
-          "threshold": 0.4999188174641445,
+          "threshold": 0.4581948575376917,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.8333333333333334,
           "precision": 0.4166666666666667,
           "f1": 0.5555555555555556,
-          "roc_auc": 0.8548387096774195,
-          "average_precision": 0.44166666666666665
+          "roc_auc": 0.8655913978494625,
+          "average_precision": 0.48611111111111105
         },
         {
           "model_name": "random_forest_balanced",
@@ -233,13 +235,13 @@
           "validation_period": "2023-08",
           "row_count": 37,
           "positive_count": 9,
-          "threshold": 0.06886949534466355,
+          "threshold": 0.06540650954317677,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
-          "precision": 0.24324324324324326,
-          "f1": 0.391304347826087,
-          "roc_auc": 0.6825396825396826,
-          "average_precision": 0.47775654442321114
+          "precision": 0.25,
+          "f1": 0.4,
+          "roc_auc": 0.6904761904761904,
+          "average_precision": 0.4693777174169331
         },
         {
           "model_name": "random_forest_balanced",
@@ -247,13 +249,13 @@
           "validation_period": "2023-11",
           "row_count": 37,
           "positive_count": 8,
-          "threshold": 0.19307578738072673,
+          "threshold": 0.13479762434563525,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.875,
-          "precision": 0.28,
-          "f1": 0.42424242424242425,
-          "roc_auc": 0.5905172413793104,
-          "average_precision": 0.2807924836601307
+          "precision": 0.21875,
+          "f1": 0.35,
+          "roc_auc": 0.5775862068965517,
+          "average_precision": 0.28946276836901835
         },
         {
           "model_name": "random_forest_balanced",
@@ -261,7 +263,7 @@
           "validation_period": "2023-12",
           "row_count": 37,
           "positive_count": 2,
-          "threshold": 0.21468734493914712,
+          "threshold": 0.20876573693376405,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
           "precision": 0.11764705882352941,
@@ -275,39 +277,39 @@
           "validation_period": "2024-01",
           "row_count": 37,
           "positive_count": 14,
-          "threshold": 0.07028376222215486,
+          "threshold": 0.06102062022486072,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.8571428571428571,
-          "precision": 0.42857142857142855,
-          "f1": 0.5714285714285714,
-          "roc_auc": 0.6335403726708074,
-          "average_precision": 0.6014380235137893
+          "precision": 0.4444444444444444,
+          "f1": 0.5853658536585366,
+          "roc_auc": 0.5869565217391304,
+          "average_precision": 0.5552632107779166
         }
       ]
     },
     {
       "model_name": "extra_trees_balanced",
-      "mean_recall": 0.9464285714285714,
-      "mean_precision": 0.2955840756769894,
-      "mean_f1": 0.436352367404999,
-      "mean_roc_auc": 0.6927785416047737,
-      "mean_average_precision": 0.41799298787256134,
-      "oof_threshold": 0.14175630543420853,
+      "mean_recall": 0.9492063492063492,
+      "mean_precision": 0.2952754435107376,
+      "mean_f1": 0.43436923931296556,
+      "mean_roc_auc": 0.7022006047667411,
+      "mean_average_precision": 0.4027047020074816,
+      "oof_threshold": 0.14015772504546012,
       "oof_threshold_strategy": "target_recall_0.80",
       "oof_metrics": {
-        "threshold": 0.14175630543420853,
-        "recall": 0.9487179487179487,
-        "precision": 0.22289156626506024,
-        "f1": 0.36097560975609755,
-        "roc_auc": 0.6301369863013699,
-        "average_precision": 0.3524829746884422,
+        "threshold": 0.14015772504546012,
+        "recall": 0.8461538461538461,
+        "precision": 0.23076923076923078,
+        "f1": 0.3626373626373626,
+        "roc_auc": 0.6368106779065684,
+        "average_precision": 0.3413689864952284,
         "confusion_matrix": {
-          "tn": 17,
-          "fp": 129,
-          "fn": 2,
-          "tp": 37
+          "tn": 36,
+          "fp": 110,
+          "fn": 6,
+          "tp": 33
         },
-        "predicted_positive_count": 166,
+        "predicted_positive_count": 143,
         "actual_positive_count": 39
       },
       "fold_results": [
@@ -317,13 +319,13 @@
           "validation_period": "2023-07",
           "row_count": 37,
           "positive_count": 6,
-          "threshold": 0.4754624066385793,
+          "threshold": 0.3655570548904452,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
           "precision": 0.4,
           "f1": 0.5714285714285714,
-          "roc_auc": 0.8709677419354839,
-          "average_precision": 0.6123015873015872
+          "roc_auc": 0.8494623655913979,
+          "average_precision": 0.5062409812409813
         },
         {
           "model_name": "extra_trees_balanced",
@@ -331,13 +333,13 @@
           "validation_period": "2023-08",
           "row_count": 37,
           "positive_count": 9,
-          "threshold": 0.16408893201171842,
+          "threshold": 0.16363277199957424,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 1.0,
-          "precision": 0.2903225806451613,
-          "f1": 0.45,
-          "roc_auc": 0.738095238095238,
-          "average_precision": 0.5029446788809043
+          "recall": 0.8888888888888888,
+          "precision": 0.2857142857142857,
+          "f1": 0.43243243243243246,
+          "roc_auc": 0.7261904761904763,
+          "average_precision": 0.472279341029341
         },
         {
           "model_name": "extra_trees_balanced",
@@ -345,13 +347,13 @@
           "validation_period": "2023-11",
           "row_count": 37,
           "positive_count": 8,
-          "threshold": 0.21024555656977276,
+          "threshold": 0.12675592657213175,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 0.875,
-          "precision": 0.2413793103448276,
-          "f1": 0.3783783783783784,
-          "roc_auc": 0.5517241379310346,
-          "average_precision": 0.2677865010946907
+          "recall": 1.0,
+          "precision": 0.22857142857142856,
+          "f1": 0.37209302325581395,
+          "roc_auc": 0.5775862068965517,
+          "average_precision": 0.2837452869710934
         },
         {
           "model_name": "extra_trees_balanced",
@@ -359,13 +361,13 @@
           "validation_period": "2023-12",
           "row_count": 37,
           "positive_count": 2,
-          "threshold": 0.2988386865857861,
+          "threshold": 0.2791089736336476,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
           "precision": 0.11764705882352941,
           "f1": 0.21052631578947367,
-          "roc_auc": 0.7285714285714285,
-          "average_precision": 0.1588235294117647
+          "roc_auc": 0.7428571428571429,
+          "average_precision": 0.18382352941176472
         },
         {
           "model_name": "extra_trees_balanced",
@@ -373,39 +375,39 @@
           "validation_period": "2024-01",
           "row_count": 37,
           "positive_count": 14,
-          "threshold": 0.14175630543420853,
+          "threshold": 0.1032052084804804,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.8571428571428571,
-          "precision": 0.42857142857142855,
-          "f1": 0.5714285714285714,
-          "roc_auc": 0.5745341614906833,
-          "average_precision": 0.5481086426738601
+          "precision": 0.4444444444444444,
+          "f1": 0.5853658536585366,
+          "roc_auc": 0.6149068322981366,
+          "average_precision": 0.5674343713842276
         }
       ]
     },
     {
       "model_name": "hist_gradient_boosting",
-      "mean_recall": 0.8908730158730158,
-      "mean_precision": 0.31282299110185163,
-      "mean_f1": 0.44038186017092507,
-      "mean_roc_auc": 0.6478834392327646,
-      "mean_average_precision": 0.3645645997538127,
-      "oof_threshold": 0.000680809013413153,
+      "mean_recall": 0.9464285714285714,
+      "mean_precision": 0.3174466338259442,
+      "mean_f1": 0.45386474908200736,
+      "mean_roc_auc": 0.6482813470376947,
+      "mean_average_precision": 0.37279156724945994,
+      "oof_threshold": 0.004990021246805131,
       "oof_threshold_strategy": "target_recall_0.80",
       "oof_metrics": {
-        "threshold": 0.000680809013413153,
-        "recall": 1.0,
-        "precision": 0.21428571428571427,
-        "f1": 0.35294117647058826,
+        "threshold": 0.004990021246805131,
+        "recall": 0.8205128205128205,
+        "precision": 0.21621621621621623,
+        "f1": 0.3422459893048128,
         "roc_auc": 0.5978222690551458,
-        "average_precision": 0.320290491218621,
+        "average_precision": 0.31085775235632146,
         "confusion_matrix": {
-          "tn": 3,
-          "fp": 143,
-          "fn": 0,
-          "tp": 39
+          "tn": 30,
+          "fp": 116,
+          "fn": 7,
+          "tp": 32
         },
-        "predicted_positive_count": 182,
+        "predicted_positive_count": 148,
         "actual_positive_count": 39
       },
       "fold_results": [
@@ -415,13 +417,13 @@
           "validation_period": "2023-07",
           "row_count": 37,
           "positive_count": 6,
-          "threshold": 0.2570737006994539,
+          "threshold": 0.19487703227436354,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 0.8333333333333334,
-          "precision": 0.45454545454545453,
-          "f1": 0.5882352941176471,
-          "roc_auc": 0.8333333333333334,
-          "average_precision": 0.3815776815776816
+          "recall": 1.0,
+          "precision": 0.5,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.8548387096774193,
+          "average_precision": 0.4157046657046657
         },
         {
           "model_name": "hist_gradient_boosting",
@@ -429,13 +431,13 @@
           "validation_period": "2023-08",
           "row_count": 37,
           "positive_count": 9,
-          "threshold": 0.0069143042109592046,
+          "threshold": 0.004990021246805131,
           "threshold_strategy": "target_recall_0.80",
-          "recall": 0.8888888888888888,
-          "precision": 0.32,
-          "f1": 0.47058823529411764,
-          "roc_auc": 0.7579365079365079,
-          "average_precision": 0.5273761030929816
+          "recall": 1.0,
+          "precision": 0.3103448275862069,
+          "f1": 0.47368421052631576,
+          "roc_auc": 0.7301587301587301,
+          "average_precision": 0.4950888192267503
         },
         {
           "model_name": "hist_gradient_boosting",
@@ -443,13 +445,13 @@
           "validation_period": "2023-11",
           "row_count": 37,
           "positive_count": 8,
-          "threshold": 0.04717595028399835,
+          "threshold": 0.03128762297670765,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.875,
-          "precision": 0.30434782608695654,
-          "f1": 0.45161290322580644,
-          "roc_auc": 0.5344827586206896,
-          "average_precision": 0.23518249515795095
+          "precision": 0.2916666666666667,
+          "f1": 0.4375,
+          "roc_auc": 0.5129310344827587,
+          "average_precision": 0.22920688912536738
         },
         {
           "model_name": "hist_gradient_boosting",
@@ -457,13 +459,13 @@
           "validation_period": "2023-12",
           "row_count": 37,
           "positive_count": 2,
-          "threshold": 0.010350509533464372,
+          "threshold": 0.007667642704778427,
           "threshold_strategy": "target_recall_0.80",
           "recall": 1.0,
           "precision": 0.07142857142857142,
           "f1": 0.13333333333333333,
-          "roc_auc": 0.5857142857142856,
-          "average_precision": 0.1607142857142857
+          "roc_auc": 0.6,
+          "average_precision": 0.20238095238095238
         },
         {
           "model_name": "hist_gradient_boosting",
@@ -471,125 +473,45 @@
           "validation_period": "2024-01",
           "row_count": 37,
           "positive_count": 14,
-          "threshold": 0.0017685690704832876,
+          "threshold": 0.0015673251648259834,
           "threshold_strategy": "target_recall_0.80",
           "recall": 0.8571428571428571,
           "precision": 0.41379310344827586,
           "f1": 0.5581395348837209,
-          "roc_auc": 0.5279503105590062,
-          "average_precision": 0.5179724332261639
+          "roc_auc": 0.5434782608695652,
+          "average_precision": 0.5215765098095639
         }
       ]
     }
   ],
   "final_results": [
     {
-      "model_name": "hist_gradient_boosting",
-      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\hist_gradient_boosting_primary_2021_2025_advanced.joblib",
-      "threshold": 0.000680809013413153,
-      "train_metrics": {
-        "threshold": 0.000680809013413153,
-        "recall": 1.0,
-        "precision": 0.25260170293282874,
-        "f1": 0.4033232628398791,
-        "roc_auc": 1.0,
-        "average_precision": 1.0,
-        "confusion_matrix": {
-          "tn": 16,
-          "fp": 790,
-          "fn": 0,
-          "tp": 267
-        },
-        "predicted_positive_count": 1057,
-        "actual_positive_count": 267
-      },
-      "test_metrics": {
-        "threshold": 0.000680809013413153,
-        "recall": 1.0,
-        "precision": 0.3728813559322034,
-        "f1": 0.5432098765432098,
-        "roc_auc": 0.6240957966764419,
-        "average_precision": 0.5461325616718833,
-        "confusion_matrix": {
-          "tn": 1,
-          "fp": 185,
-          "fn": 0,
-          "tp": 110
-        },
-        "predicted_positive_count": 295,
-        "actual_positive_count": 110
-      },
-      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_feature_importance.png"
-    },
-    {
-      "model_name": "logistic_regression_elasticnet",
-      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\logistic_regression_elasticnet_primary_2021_2025_advanced.joblib",
-      "threshold": 0.17180143410600807,
-      "train_metrics": {
-        "threshold": 0.17180143410600807,
-        "recall": 0.9850187265917603,
-        "precision": 0.3168674698795181,
-        "f1": 0.479489516864175,
-        "roc_auc": 0.8655542234737594,
-        "average_precision": 0.6980407544675665,
-        "confusion_matrix": {
-          "tn": 239,
-          "fp": 567,
-          "fn": 4,
-          "tp": 263
-        },
-        "predicted_positive_count": 830,
-        "actual_positive_count": 267
-      },
-      "test_metrics": {
-        "threshold": 0.17180143410600807,
-        "recall": 0.8818181818181818,
-        "precision": 0.383399209486166,
-        "f1": 0.5344352617079889,
-        "roc_auc": 0.6319648093841642,
-        "average_precision": 0.5984190277440555,
-        "confusion_matrix": {
-          "tn": 30,
-          "fp": 156,
-          "fn": 13,
-          "tp": 97
-        },
-        "predicted_positive_count": 253,
-        "actual_positive_count": 110
-      },
-      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_feature_importance.png"
-    },
-    {
       "model_name": "random_forest_balanced",
-      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\random_forest_balanced_primary_2021_2025_advanced.joblib",
-      "threshold": 0.056777997983298606,
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\random_forest_balanced_primary_2021_2025_advanced.joblib",
+      "threshold": 0.06102062022486072,
       "train_metrics": {
-        "threshold": 0.056777997983298606,
+        "threshold": 0.06102062022486072,
         "recall": 1.0,
-        "precision": 0.25046904315197,
-        "f1": 0.4006001500375094,
-        "roc_auc": 0.9756647243055362,
-        "average_precision": 0.9327555931179725,
+        "precision": 0.2535612535612536,
+        "f1": 0.40454545454545454,
+        "roc_auc": 0.9804834527560153,
+        "average_precision": 0.9457442331173141,
         "confusion_matrix": {
-          "tn": 7,
-          "fp": 799,
+          "tn": 20,
+          "fp": 786,
           "fn": 0,
           "tp": 267
         },
-        "predicted_positive_count": 1066,
+        "predicted_positive_count": 1053,
         "actual_positive_count": 267
       },
       "test_metrics": {
-        "threshold": 0.056777997983298606,
+        "threshold": 0.06102062022486072,
         "recall": 1.0,
         "precision": 0.3716216216216216,
         "f1": 0.541871921182266,
-        "roc_auc": 0.6630009775171065,
-        "average_precision": 0.5842981701678934,
+        "roc_auc": 0.6711632453567937,
+        "average_precision": 0.5885738367561151,
         "confusion_matrix": {
           "tn": 0,
           "fp": 186,
@@ -599,50 +521,130 @@
         "predicted_positive_count": 296,
         "actual_positive_count": 110
       },
-      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_feature_importance.png"
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\random_forest_balanced_feature_importance.png"
     },
     {
-      "model_name": "extra_trees_balanced",
-      "model_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\Models\\extra_trees_balanced_primary_2021_2025_advanced.joblib",
-      "threshold": 0.14175630543420853,
+      "model_name": "logistic_regression_elasticnet",
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\logistic_regression_elasticnet_primary_2021_2025_advanced.joblib",
+      "threshold": 0.1393180842077483,
       "train_metrics": {
-        "threshold": 0.14175630543420853,
-        "recall": 1.0,
-        "precision": 0.2755417956656347,
-        "f1": 0.4320388349514563,
-        "roc_auc": 0.9682298491649706,
-        "average_precision": 0.9265430136131166,
+        "threshold": 0.1393180842077483,
+        "recall": 0.9887640449438202,
+        "precision": 0.27789473684210525,
+        "f1": 0.43385373870172556,
+        "roc_auc": 0.8351269969609948,
+        "average_precision": 0.6728569835119128,
         "confusion_matrix": {
-          "tn": 104,
-          "fp": 702,
-          "fn": 0,
-          "tp": 267
+          "tn": 120,
+          "fp": 686,
+          "fn": 3,
+          "tp": 264
         },
-        "predicted_positive_count": 969,
+        "predicted_positive_count": 950,
         "actual_positive_count": 267
       },
       "test_metrics": {
-        "threshold": 0.14175630543420853,
-        "recall": 0.9454545454545454,
-        "precision": 0.3795620437956204,
-        "f1": 0.5416666666666666,
-        "roc_auc": 0.6715542521994134,
-        "average_precision": 0.5897435155502503,
+        "threshold": 0.1393180842077483,
+        "recall": 0.9545454545454546,
+        "precision": 0.3776978417266187,
+        "f1": 0.5412371134020618,
+        "roc_auc": 0.6345063538611926,
+        "average_precision": 0.5950429806404489,
         "confusion_matrix": {
-          "tn": 16,
-          "fp": 170,
-          "fn": 6,
-          "tp": 104
+          "tn": 13,
+          "fp": 173,
+          "fn": 5,
+          "tp": 105
         },
-        "predicted_positive_count": 274,
+        "predicted_positive_count": 278,
         "actual_positive_count": 110
       },
-      "predictions_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_test_predictions.csv",
-      "feature_importance_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_feature_importance.csv",
-      "feature_importance_plot_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_feature_importance.png"
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\logistic_regression_elasticnet_feature_importance.png"
+    },
+    {
+      "model_name": "extra_trees_balanced",
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\extra_trees_balanced_primary_2021_2025_advanced.joblib",
+      "threshold": 0.14015772504546012,
+      "train_metrics": {
+        "threshold": 0.14015772504546012,
+        "recall": 1.0,
+        "precision": 0.30974477958236657,
+        "f1": 0.47298494242692646,
+        "roc_auc": 0.9810131876097805,
+        "average_precision": 0.9536866595287311,
+        "confusion_matrix": {
+          "tn": 211,
+          "fp": 595,
+          "fn": 0,
+          "tp": 267
+        },
+        "predicted_positive_count": 862,
+        "actual_positive_count": 267
+      },
+      "test_metrics": {
+        "threshold": 0.14015772504546012,
+        "recall": 0.9090909090909091,
+        "precision": 0.38910505836575876,
+        "f1": 0.5449591280653951,
+        "roc_auc": 0.6706256109481915,
+        "average_precision": 0.5770861337424866,
+        "confusion_matrix": {
+          "tn": 29,
+          "fp": 157,
+          "fn": 10,
+          "tp": 100
+        },
+        "predicted_positive_count": 257,
+        "actual_positive_count": 110
+      },
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\extra_trees_balanced_feature_importance.png"
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\hist_gradient_boosting_primary_2021_2025_advanced.joblib",
+      "threshold": 0.004990021246805131,
+      "train_metrics": {
+        "threshold": 0.004990021246805131,
+        "recall": 1.0,
+        "precision": 0.2934065934065934,
+        "f1": 0.453695836873407,
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "confusion_matrix": {
+          "tn": 163,
+          "fp": 643,
+          "fn": 0,
+          "tp": 267
+        },
+        "predicted_positive_count": 910,
+        "actual_positive_count": 267
+      },
+      "test_metrics": {
+        "threshold": 0.004990021246805131,
+        "recall": 0.8909090909090909,
+        "precision": 0.3783783783783784,
+        "f1": 0.5311653116531165,
+        "roc_auc": 0.6296676441837732,
+        "average_precision": 0.5283500814597637,
+        "confusion_matrix": {
+          "tn": 25,
+          "fp": 161,
+          "fn": 12,
+          "tp": 98
+        },
+        "predicted_positive_count": 259,
+        "actual_positive_count": 110
+      },
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_test_predictions.csv",
+      "feature_importance_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_feature_importance.csv",
+      "feature_importance_plot_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_advanced\\hist_gradient_boosting_feature_importance.png"
     }
   ],
-  "best_model_by_recall": "hist_gradient_boosting"
+  "best_model_by_recall": "random_forest_balanced"
 }

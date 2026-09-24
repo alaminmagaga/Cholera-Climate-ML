@@ -1,0 +1,5 @@
+transition,rows
+active->active,212
+active->inactive,159
+inactive->active,165
+inactive->inactive,833

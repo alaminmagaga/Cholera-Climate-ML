@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script>tailwind={config:{corePlugins:{preflight:false},theme:{extend:{fontFamily:{sans:['Inter','sans-serif']}}}}};</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/css/dashboard.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<meta name="description" content="Nigeria cholera forecast reports and distribution" />
+<title>Reports | Nigeria Cholera Risk Forecast</title>
+</head>
+<body>
+<div class="app-shell" id="appShell">
+<aside class="app-sidebar d-none d-lg-flex" aria-label="Main navigation">
+<div class="brand-block">
+  <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 72"><path d="M32 4 55 12v19c0 18-9.8 30.4-23 36C18.8 61.4 9 49 9 31V12L32 4Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 19c8.5 10 11 14.5 11 20a11 11 0 1 1-22 0c0-5.5 2.5-10 11-20Z" fill="#1597d4"/><path d="M25 39c2 4.5 5 6.7 9 6.7 3.2 0 5.7-1.4 7.5-4.2" fill="none" stroke="#102866" stroke-width="2" stroke-linecap="round"/><path d="M16 53h32M19 58h26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <div class="brand-copy"><strong>Nigeria<br>Cholera Risk<br>Forecast</strong><span>Early Warning.<br>Saves Lives.</span></div>
+</div>
+<nav class="sidebar-nav"><a class="sidebar-link" href="index.html"><span class="nav-symbol"><i class="bi bi-speedometer2"></i></span><span>Dashboard</span></a><a class="sidebar-link" href="risk-map.html"><span class="nav-symbol"><i class="bi bi-map"></i></span><span>Risk Map</span></a><a class="sidebar-link" href="state-profile.html"><span class="nav-symbol"><i class="bi bi-bank"></i></span><span>State Profile</span></a><a class="sidebar-link" href="alerts.html"><span class="nav-symbol"><i class="bi bi-bell"></i></span><span>Alerts</span><span class="nav-badge">8</span></a><a class="sidebar-link" href="preparedness.html"><span class="nav-symbol"><i class="bi bi-clipboard2-check"></i></span><span>Preparedness</span></a><a class="sidebar-link active" href="reports.html"><span class="nav-symbol"><i class="bi bi-bar-chart-line"></i></span><span>Reports</span></a><a class="sidebar-link" href="#data"><span class="nav-symbol"><i class="bi bi-database"></i></span><span>Data</span></a><a class="sidebar-link" href="#models"><span class="nav-symbol"><i class="bi bi-graph-up-arrow"></i></span><span>Models</span></a><a class="sidebar-link" href="#settings"><span class="nav-symbol"><i class="bi bi-gear"></i></span><span>Settings</span></a></nav>
+<div class="sidebar-meta mt-auto">
+  <div class="status-section"><span class="status-kicker"><i class="bi bi-calendar3"></i>&nbsp; Last Updated</span><strong>May 21, 2025 08:30 WAT</strong></div>
+  <div class="status-section"><span class="status-kicker"><i class="bi bi-arrow-repeat"></i>&nbsp; Data Sync Status</span><strong class="status-operational"><i></i> All Systems Operational</strong></div>
+</div>
+<button class="sidebar-collapse" id="collapseSidebar" type="button"><span class="collapse-text">Collapse</span><span class="collapse-circle">‹</span></button>
+</aside>
+<div class="offcanvas offcanvas-start mobile-offcanvas" tabindex="-1" id="mobileNav">
+<div class="offcanvas-header"><div class="brand-copy"><strong>Nigeria Cholera Risk Forecast</strong><span>Early Warning. Saves Lives.</span></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+<div class="offcanvas-body"><nav class="sidebar-nav"><a class="sidebar-link" href="index.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-speedometer2"></i></span><span>Dashboard</span></a><a class="sidebar-link" href="risk-map.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-map"></i></span><span>Risk Map</span></a><a class="sidebar-link" href="state-profile.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bank"></i></span><span>State Profile</span></a><a class="sidebar-link" href="alerts.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bell"></i></span><span>Alerts</span><span class="nav-badge">8</span></a><a class="sidebar-link" href="preparedness.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-clipboard2-check"></i></span><span>Preparedness</span></a><a class="sidebar-link active" href="reports.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bar-chart-line"></i></span><span>Reports</span></a><a class="sidebar-link" href="#data" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-database"></i></span><span>Data</span></a><a class="sidebar-link" href="#models" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-graph-up-arrow"></i></span><span>Models</span></a><a class="sidebar-link" href="#settings" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-gear"></i></span><span>Settings</span></a></nav></div></div>
+<main class="app-main"><div class="page-container">
+<header class="page-header">
+<div class="header-copy"><button class="mobile-menu d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-label="Open navigation"><i class="bi bi-list"></i></button><div><h1>Reports</h1><p>Generate, review, and distribute cholera forecast reports</p></div></div>
+<div class="header-actions">
+  <button class="sidebar-theme-toggle" type="button" data-sidebar-theme-toggle aria-pressed="false"><span class="theme-swatches"><i class="theme-swatch light"></i><i class="theme-swatch blue"></i></span><span data-theme-label>Light sidebar</span></button>
+  <label class="forecast-select sh-control"><span class="control-symbol"><i class="bi bi-calendar3"></i></span><select data-forecast-month aria-label="Forecast month"><option value="2025-05" selected>May 2025 (Forecast)</option><option value="2025-04">April 2025</option><option value="2025-03">March 2025</option></select><span class="select-chevron">⌄</span></label>
+  <button class="header-icon-button notification-button" type="button" aria-label="Notifications"><span><i class="bi bi-bell"></i></span><b>12</b></button>
+  <div class="dropdown"><button class="profile-button" data-bs-toggle="dropdown"><span class="avatar">AM</span><span class="select-chevron">⌄</span></button><ul class="dropdown-menu dropdown-menu-end sh-dropdown"><li><span class="dropdown-item-text fw-semibold">Analyst account</span></li><li><a class="dropdown-item" href="#settings">Settings</a></li></ul></div>
+</div>
+</header>
+
+<section class="report-hero">
+  <div class="report-hero-main">
+    <div class="report-hero-icon"><i class="bi bi-file-earmark-bar-graph"></i></div>
+    <div><span class="hero-kicker">Report Center</span><h2>Forecast Reporting and Distribution</h2><p>Reports summarize forecast risk, alerts, recommended actions, data quality, and model context for timely decision-making and accountability.</p></div>
+  </div>
+  <div class="explorer-divider"></div>
+  <div class="explorer-takeaway"><div class="takeaway-shield">✓</div><div><h4>Key Takeaway</h4><p>Every report must move through Draft, Reviewed, and Approved status before it can be distributed to external stakeholders.</p></div></div>
+</section>
+
+<section class="report-kpis">
+  <article class="sh-card compact-kpi"><div class="metric-icon blue"><i class="bi bi-file-earmark-text"></i></div><div><span class="metric-label">Total Reports</span><strong>48</strong><small>This month</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon orange"><i class="bi bi-pencil-square"></i></div><div><span class="metric-label">Draft</span><strong>12</strong><small>25% of total</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon blue"><i class="bi bi-people"></i></div><div><span class="metric-label">Reviewed</span><strong>18</strong><small>37% of total</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon green"><i class="bi bi-check-circle"></i></div><div><span class="metric-label">Approved</span><strong>14</strong><small>29% of total</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon blue"><i class="bi bi-files"></i></div><div><span class="metric-label">Templates Available</span><strong>5</strong><small>Active templates</small></div></article>
+</section>
+
+<section class="page-panel mt-3">
+  <div class="page-panel-header"><div><h3>Report Templates</h3><p>Select the reporting format that fits the audience and decision need</p></div><button class="info-button">i</button></div>
+  <div class="table-responsive"><table class="table report-template-table"><thead><tr><th>#</th><th>Template Name</th><th>Description</th><th>Intended Audience</th><th>Status Counts</th><th>Action</th></tr></thead><tbody id="templateRows"></tbody></table></div>
+</section>
+
+<section class="report-builder">
+  <article class="page-panel">
+    <div class="page-panel-header"><div><h3>Generate / Selected Report Details</h3><p id="selectedTemplateSubtitle">National Monthly Forecast Bulletin</p></div><button class="text-link" id="previewReport">Preview</button></div>
+    <div class="report-detail-grid">
+      <div><div class="selected-id mb-2" id="selectedTemplateName">National Monthly Forecast Bulletin</div><div class="report-meta-list" id="reportMeta"></div></div>
+      <div><h4 class="control-label">Included Content</h4><div class="report-content-list" id="reportContent"></div></div>
+    </div>
+  </article>
+  <aside class="page-panel report-approval-panel">
+    <div class="selected-alert-head"><div><h3 class="m-0">Approval & Distribution</h3><div class="micro-copy mt-1">Current report workflow state</div></div><span class="badge-soft orange" id="reportStatusBadge">Draft</span></div>
+    <div class="state-overview-list">
+      <div class="state-overview-row"><span>Analyst</span><strong>Aminu Bello</strong></div>
+      <div class="state-overview-row"><span>Reviewer</span><strong>Fatima Abubakar</strong></div>
+      <div class="state-overview-row"><span>Approver</span><strong>Dr. Chinedu Okafor</strong></div>
+      <div class="state-overview-row"><span>Target Month</span><strong>June 2025</strong></div>
+      <div class="state-overview-row"><span>Model Version</span><strong>CRF v2.1.0</strong></div>
+      <div class="state-overview-row"><span>Data Cutoff</span><strong>May 19, 2025</strong></div>
+    </div>
+    <div class="approval-actions">
+      <button class="outline-button" id="saveDraft"><i class="bi bi-save"></i>&nbsp; Save Draft</button>
+      <button class="primary-button" id="sendReview"><i class="bi bi-send"></i>&nbsp; Send for Review</button>
+      <button class="primary-button approve-button" id="approveReport"><i class="bi bi-check-circle"></i>&nbsp; Approve Report</button>
+    </div>
+    <div class="summary-callout"><i class="bi bi-shield-check"></i><span>Distribution remains disabled until the report is approved. All workflow changes are written to the audit log.</span></div>
+  </aside>
+</section>
+
+<section class="page-panel mt-3">
+  <div class="page-panel-header"><div><h3>Generated Reports List</h3><p>Recent report outputs and their approval status</p></div><div class="d-flex gap-2"><div class="control-group"><select id="reportTemplateFilter"><option value="all">All Templates</option><option>National monthly forecast bulletin</option><option>State risk brief</option><option>Geopolitical-zone summary</option></select></div><div class="control-group"><select id="reportStatusFilter"><option value="all">All Statuses</option><option>Draft</option><option>Reviewed</option><option>Approved</option></select></div></div></div>
+  <div class="table-responsive"><table class="table generated-report-table"><thead><tr><th>Report ID</th><th>Template</th><th>Geographic Scope</th><th>Target Month</th><th>Issue Date</th><th>Model Version</th><th>Approval Status</th><th>Analyst</th><th>Last Updated</th></tr></thead><tbody id="generatedReportsBody"></tbody></table></div>
+</section>
+
+<section class="page-panel mt-3">
+  <div class="page-panel-header"><div><h3>Report Content Summary</h3><p>What the selected report will communicate</p></div><button class="info-button">i</button></div>
+  <div class="report-content-summary">
+    <div class="summary-card"><div class="summary-card-head"><i class="bi bi-bar-chart-line"></i><div><h4>Risk Probabilities</h4><p>State-level risk categories and probability ranges.</p></div></div><div class="summary-badges"><span class="badge-soft red">High 5</span><span class="badge-soft orange">Elevated 11</span><span class="badge-soft amber">Watch 14</span><span class="badge-soft green">Low 6</span></div></div>
+    <div class="summary-card"><div class="summary-card-head"><i class="bi bi-bell"></i><div><h4>Alerts</h4><p>Active alerts with severity, type and affected areas.</p></div></div><div class="summary-badges"><span class="badge-soft red">Critical 2</span><span class="badge-soft orange">Elevated 11</span><span class="badge-soft amber">Watch 4</span></div></div>
+    <div class="summary-card"><div class="summary-card-head"><i class="bi bi-clipboard2-check"></i><div><h4>Recommended Actions</h4><p>Priority preparedness actions linked to verified alerts.</p></div></div><div class="summary-badges"><span class="badge-soft blue">WASH 3</span><span class="badge-soft blue">Surveillance 4</span><span class="badge-soft green">RCCE 3</span><span class="badge-soft gray">Logistics 2</span></div></div>
+    <div class="summary-card"><div class="summary-card-head"><i class="bi bi-person-check"></i><div><h4>Analyst Approval Status</h4><p>Overall governance status of the selected report.</p></div></div><div class="summary-badges"><span class="badge-soft orange">Draft 4</span><span class="badge-soft purple">Reviewed 3</span><span class="badge-soft green">Approved 9</span></div></div>
+  </div>
+</section>
+
+<section class="page-panel mt-3">
+  <div class="page-panel-header"><div><h3>Approval and Distribution Workflow</h3><p>Clear governance before external sharing</p></div><button class="info-button">i</button></div>
+  <div class="report-workflow">
+    <div class="report-workflow-track">
+      <div class="report-workflow-step step-draft"><i>1</i><strong>Draft</strong><span>Created by analyst</span></div>
+      <div class="report-workflow-step step-review"><i>2</i><strong>Reviewed</strong><span>Technical review</span></div>
+      <div class="report-workflow-step step-approve"><i>3</i><strong>Approved</strong><span>Final approval</span></div>
+      <div class="report-workflow-step step-distribute"><i>4</i><strong>Distributed</strong><span>Shared with stakeholders</span></div>
+    </div>
+    <div class="role-list"><div class="role-line"><span>Analyst</span><strong>Aminu Bello</strong></div><div class="role-line"><span>Reviewer</span><strong>Fatima Abubakar</strong></div><div class="role-line"><span>Approver</span><strong>Dr. Chinedu Okafor</strong></div><div class="role-line"><span>Current Status</span><strong id="workflowCurrentStatus"><span class="badge-soft orange">Draft</span></strong></div></div>
+  </div>
+  <div class="summary-callout"><i class="bi bi-info-circle"></i><span>Only approved reports should be distributed to external stakeholders. Distribution must preserve the report version and approval record.</span></div>
+</section>
+
+<section class="page-panel mt-3">
+  <div class="page-panel-header"><div><h3>Recent Distribution / Audit Log</h3><p>Immutable report lifecycle events</p></div><a href="#" class="text-link">View full audit log →</a></div>
+  <div class="table-responsive"><table class="table audit-table"><thead><tr><th>Timestamp</th><th>Report ID</th><th>Action</th><th>User</th><th>Detail</th></tr></thead><tbody id="reportAuditBody">
+    <tr><td>May 20, 2025 14:30</td><td>RPT-2025-0050</td><td>Created</td><td>Aminu Bello</td><td>Draft report created for June 2025 forecast.</td></tr>
+    <tr><td>May 20, 2025 14:45</td><td>RPT-2025-0050</td><td>Sent for Review</td><td>Aminu Bello</td><td>Sent to technical reviewer for assessment.</td></tr>
+    <tr><td>May 20, 2025 16:10</td><td>RPT-2025-0049</td><td>Reviewed</td><td>Fatima Abubakar</td><td>Technical review completed; feedback provided.</td></tr>
+    <tr><td>May 20, 2025 17:00</td><td>RPT-2025-0049</td><td>Approved</td><td>Dr. Chinedu Okafor</td><td>Approved and ready for distribution.</td></tr>
+  </tbody></table></div>
+</section>
+
+<footer class="page-footer-note"><span>Report center</span><span>|</span><span>Versioned, reviewable, and distribution-controlled</span></footer>
+</div></main></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/reports.js"></script>
+</body></html>

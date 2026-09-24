@@ -1,0 +1,19 @@
+{
+  "threshold_cases": 75,
+  "positive_rate_train": 0.3118811881188119,
+  "positive_rate_validation": 0.06578947368421052,
+  "positive_rate_test": 0.0945945945945946,
+  "best_validation_model": "xgb_oversampled",
+  "selected_threshold": 0.2965777516365051,
+  "validation_average_precision": 0.41964285714285715,
+  "validation_balanced_accuracy": 0.8436619718309859,
+  "validation_f1": 0.47058823529411764,
+  "test_threshold": 0.2965777516365051,
+  "test_accuracy": 0.8918918918918919,
+  "test_balanced_accuracy": 0.6204690831556503,
+  "test_precision": 0.4,
+  "test_recall": 0.2857142857142857,
+  "test_f1": 0.3333333333333333,
+  "test_average_precision": 0.39486011053511133,
+  "test_roc_auc": 0.6721748400852878
+}

@@ -1,0 +1,61 @@
+{
+  "input_directory": "C:\\Users\\USER\\Cholera Climate ML\\data\\ncdc\\cholera_sitreps",
+  "boundary_file": "C:\\Users\\USER\\Cholera Climate ML\\data\\boundaries\\geoBoundaries-NGA-ADM1\\geoBoundaries-NGA-ADM1.geojson",
+  "report_file_count": 93,
+  "unique_epi_week_count": 91,
+  "usable_parsed_week_count": 83,
+  "canonical_state_week_row_count": 3071,
+  "state_count": 37,
+  "year_range": [
+    2017,
+    2025
+  ],
+  "skipped_files": [],
+  "recovered_files": [
+    {
+      "file": "C:\\Users\\USER\\Cholera Climate ML\\data\\ncdc\\cholera_sitreps\\An update of Cholera outbreak in Nigeria_090721_28.pdf",
+      "recovery_type": "weekly_report_summary",
+      "source_url": "https://ncdc.gov.ng/reports/weekly/2021/7/28",
+      "original_error_type": "PdfminerException",
+      "original_message": "Unexpected EOF"
+    },
+    {
+      "file": "C:\\Users\\USER\\Cholera Climate ML\\data\\ncdc\\cholera_sitreps\\An update of Cholera outbreak in Nigeria_250621_26.pdf",
+      "recovery_type": "weekly_report_summary",
+      "source_url": "https://ncdc.gov.ng/reports/weekly/2021/6/23",
+      "original_error_type": "PdfminerException",
+      "original_message": "Unexpected EOF"
+    },
+    {
+      "file": "C:\\Users\\USER\\Cholera Climate ML\\data\\ncdc\\cholera_sitreps\\An update of Cholera outbreak in Nigeria_300721_31.pdf",
+      "recovery_type": "weekly_report_summary",
+      "source_url": "https://ncdc.gov.ng/reports/weekly/2021/7/29",
+      "original_error_type": "PdfminerException",
+      "original_message": "Unexpected EOF"
+    }
+  ],
+  "manual_weekly_state_overrides": {
+    "An update of Cholera outbreak in Nigeria_100918_37.pdf": {
+      "state_counts": {
+        "Zamfara": 588,
+        "Katsina": 377,
+        "Borno": 280,
+        "Adamawa": 55,
+        "Kano": 6
+      },
+      "reason": "The week-36 narrative lists Borno as 388, which makes the state sum 1,414, while Table 1 lists Borno as 280 and totals 1,306. The table value is used because it reconciles exactly to the declared national weekly total of 1,306."
+    }
+  },
+  "important_limitations": [
+    "The narrative parser extracts incident state counts from the reporting-week bullet; all values require spot-checking before publication use.",
+    "A state absent from a successfully parsed state list is retained as an assumed zero and is explicitly flagged, because absence may reflect reporting or narrative-selection practices.",
+    "Reports with no parsable weekly state counts are excluded from the canonical state-week target rather than converted to zero-incidence weeks.",
+    "Reports whose parsed state counts disagree with an explicitly declared national weekly total are excluded from the canonical table pending adjudication.",
+    "A discrepancy is classified as minor and retained only when it is no more than five cases and no more than one percent of the declared national total; the status remains exposed for sensitivity analysis.",
+    "A report that explicitly states that no cholera case was reported is retained as an explicit-zero week even though its state-count dictionary is empty.",
+    "The epidemiological week printed in the PDF header takes precedence over the filename suffix; disagreements are recorded in the audit.",
+    "When multiple files represent the same epidemiological week, the latest report date is selected and every version remains documented in the report audit.",
+    "The report-to-ISO-week-end offset is a calendar diagnostic, not a reporting-delay measure; NCDC week definitions and event/report dates require manual verification.",
+    "Deaths and affected-LGA counts are not yet extracted and must not be inferred from the case table."
+  ]
+}

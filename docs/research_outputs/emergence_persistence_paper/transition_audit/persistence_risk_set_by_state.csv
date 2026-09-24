@@ -1,0 +1,38 @@
+state,zone,persistence_risk_set_rows,persistence_events,persistence_event_rate
+Zamfara,North West,20,16,0.8
+Borno,North East,18,15,0.8333
+Bayelsa,South South,21,15,0.7143
+Katsina,North West,24,15,0.625
+Kano,North West,20,13,0.65
+Bauchi,North East,19,12,0.6316
+Gombe,North East,18,11,0.6111
+Kaduna,North West,13,9,0.6923
+Yobe,North East,13,9,0.6923
+Adamawa,North East,14,9,0.6429
+Niger,North Central,15,8,0.5333
+Jigawa,North West,11,7,0.6364
+Sokoto,North West,12,7,0.5833
+Kebbi,North West,10,6,0.6
+Cross River,South South,9,5,0.5556
+Plateau,North Central,9,5,0.5556
+Abia,South East,12,5,0.4167
+Lagos,South West,5,4,0.8
+Ebonyi,South East,7,4,0.5714
+Ogun,South West,8,4,0.5
+Rivers,South South,5,3,0.6
+Imo,South East,6,3,0.5
+Oyo,South West,6,3,0.5
+Benue,North Central,8,3,0.375
+Abuja Federal Capital Territory,North Central,4,2,0.5
+Akwa Ibom,South South,5,2,0.4
+Delta,South South,5,2,0.4
+Nasarawa,North Central,5,2,0.4
+Ekiti,South West,6,2,0.3333
+Osun,South West,6,2,0.3333
+Kwara,North Central,7,2,0.2857
+Ondo,South West,9,2,0.2222
+Taraba,North East,10,2,0.2
+Edo,South South,2,1,0.5
+Anambra,South East,3,1,0.3333
+Kogi,North Central,4,1,0.25
+Enugu,South East,2,0,0.0

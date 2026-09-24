@@ -1,0 +1,4 @@
+split,rows,period_min,period_max
+train,202,2018-07-01,2022-12-01
+validation,76,2023-01-01,2023-12-01
+test,148,2024-01-01,2025-03-01

@@ -1,5 +1,5 @@
 {
-  "source_dataset": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\processed_data\\final\\cholera_modeling_dataset.csv",
+  "source_dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_modeling_dataset.csv",
   "row_count": 1591,
   "year_range": [
     2018,
@@ -23,7 +23,7 @@
     "improved_sanitation_access": 0,
     "population_total": 0,
     "population_density": 0,
-    "poverty_rate": 0,
+    "poverty_rate": 43,
     "surface_water_occurrence_mean": 0,
     "seasonal_water_fraction": 0,
     "maximum_water_extent_fraction": 0,
@@ -39,9 +39,11 @@
     "poverty_imputation_strategy": 0,
     "poverty_imputation_value": 0
   },
-  "states_with_original_missing_poverty_rate": [],
+  "states_with_original_missing_poverty_rate": [
+    "Borno"
+  ],
   "target_t_plus_1_available_rows": 1369,
   "target_t_plus_1_missing_rows": 222,
   "poverty_imputation_strategy": "national_state_median_with_missingness_flag",
-  "poverty_imputation_value": 38.655584
+  "poverty_imputation_value": 37.4747375
 }

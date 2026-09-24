@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -28,6 +29,7 @@ DEFAULT_OUTPUT_DIR = PROJECT_ROOT / 'modeling' / 'primary_2018_2025_optimized'
 DEFAULT_MODELS_DIR = PROJECT_ROOT / 'Models'
 TARGET_COLUMN = 'outbreak_binary_t_plus_1'
 RANDOM_STATE = 42
+N_JOBS = 1 if os.environ.get('NOTEBOOK_SINGLE_THREAD') == '1' else -1
 NUMERIC_FEATURES = [
     'rainfall_total',
     'rainfall_anomaly',
@@ -187,12 +189,12 @@ def make_candidates() -> list[CandidateSpec]:
         CandidateSpec('logistic_c0_5_l10_2', 'linear', LogisticRegression(max_iter=8000, solver='saga', penalty='elasticnet', l1_ratio=0.2, C=0.5, class_weight='balanced', random_state=RANDOM_STATE)),
         CandidateSpec('logistic_c1_0_l10_4', 'linear', LogisticRegression(max_iter=8000, solver='saga', penalty='elasticnet', l1_ratio=0.4, C=1.0, class_weight='balanced', random_state=RANDOM_STATE)),
         CandidateSpec('logistic_c2_0_l10_6', 'linear', LogisticRegression(max_iter=8000, solver='saga', penalty='elasticnet', l1_ratio=0.6, C=2.0, class_weight='balanced', random_state=RANDOM_STATE)),
-        CandidateSpec('rf_depth8_leaf2', 'tree', RandomForestClassifier(n_estimators=500, max_depth=8, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
-        CandidateSpec('rf_depth12_leaf1', 'tree', RandomForestClassifier(n_estimators=700, max_depth=12, min_samples_leaf=1, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
-        CandidateSpec('rf_depthNone_leaf2', 'tree', RandomForestClassifier(n_estimators=700, max_depth=None, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
-        CandidateSpec('extra_depth8_leaf2', 'tree', ExtraTreesClassifier(n_estimators=500, max_depth=8, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
-        CandidateSpec('extra_depth12_leaf1', 'tree', ExtraTreesClassifier(n_estimators=700, max_depth=12, min_samples_leaf=1, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
-        CandidateSpec('extra_depthNone_leaf2', 'tree', ExtraTreesClassifier(n_estimators=700, max_depth=None, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=-1)),
+        CandidateSpec('rf_depth8_leaf2', 'tree', RandomForestClassifier(n_estimators=500, max_depth=8, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
+        CandidateSpec('rf_depth12_leaf1', 'tree', RandomForestClassifier(n_estimators=700, max_depth=12, min_samples_leaf=1, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
+        CandidateSpec('rf_depthNone_leaf2', 'tree', RandomForestClassifier(n_estimators=700, max_depth=None, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
+        CandidateSpec('extra_depth8_leaf2', 'tree', ExtraTreesClassifier(n_estimators=500, max_depth=8, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
+        CandidateSpec('extra_depth12_leaf1', 'tree', ExtraTreesClassifier(n_estimators=700, max_depth=12, min_samples_leaf=1, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
+        CandidateSpec('extra_depthNone_leaf2', 'tree', ExtraTreesClassifier(n_estimators=700, max_depth=None, min_samples_leaf=2, class_weight='balanced_subsample', random_state=RANDOM_STATE, n_jobs=N_JOBS)),
         CandidateSpec('hgb_lr0_03_depth4', 'tree', HistGradientBoostingClassifier(learning_rate=0.03, max_depth=4, max_iter=500, min_samples_leaf=20, l2_regularization=0.1, random_state=RANDOM_STATE)),
         CandidateSpec('hgb_lr0_05_depth6', 'tree', HistGradientBoostingClassifier(learning_rate=0.05, max_depth=6, max_iter=350, min_samples_leaf=15, l2_regularization=0.2, random_state=RANDOM_STATE)),
         CandidateSpec('hgb_lr0_08_depth8', 'tree', HistGradientBoostingClassifier(learning_rate=0.08, max_depth=8, max_iter=250, min_samples_leaf=10, l2_regularization=0.3, random_state=RANDOM_STATE)),

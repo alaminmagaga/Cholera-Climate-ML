@@ -1,0 +1,4 @@
+risk_level,state_count,mean_probability,max_probability
+CRITICAL,30,0.27962962962962956,0.5
+ELEVATED,6,0.125,0.125
+LOW,1,0.0272784376507333,0.0272784376507333
