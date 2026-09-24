@@ -1,7 +1,7 @@
 {
-  "raster_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\Raw data\\worldpop\\nga_pop_2025_CN_1km_R2024B_UA_v1.tif",
-  "state_boundaries_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\boundaries\\geoBoundaries-NGA-ADM1\\geoBoundaries-NGA-ADM1.geojson",
-  "lga_boundaries_path": "C:\\Users\\Prince E\\Cholera-Climate-ML\\data\\boundaries\\geoBoundaries-NGA-ADM2\\geoBoundaries-NGA-ADM2.geojson",
+  "raster_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\Raw data\\worldpop\\nga_pop_2025_CN_1km_R2024B_UA_v1.tif",
+  "state_boundaries_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\boundaries\\geoBoundaries-NGA-ADM1\\geoBoundaries-NGA-ADM1.geojson",
+  "lga_boundaries_path": "C:\\Users\\USER\\Cholera Climate ML\\data\\boundaries\\geoBoundaries-NGA-ADM2\\geoBoundaries-NGA-ADM2.geojson",
   "state_feature_count": 37,
   "lga_feature_count": 774,
   "baseline_year": 2025,

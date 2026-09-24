@@ -1,0 +1,307 @@
+{
+  "source_dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_modeling_dataset_primary_2018_2025_temporal_features.csv",
+  "engineered_numeric_features": [
+    "rainfall_total",
+    "rainfall_anomaly",
+    "rainfall_lag1",
+    "temp_mean",
+    "temp_max",
+    "humidity_proxy",
+    "improved_water_access",
+    "improved_sanitation_access",
+    "population_total",
+    "population_density",
+    "poverty_rate_model",
+    "poverty_rate_missing_flag",
+    "surface_water_occurrence_mean",
+    "seasonal_water_fraction",
+    "maximum_water_extent_fraction",
+    "month_sin",
+    "month_cos",
+    "current_cases_log1p",
+    "current_outbreak_flag",
+    "lag1_outbreak",
+    "lag2_outbreak",
+    "lag3_outbreak",
+    "lag1_cases_log1p",
+    "lag2_cases_log1p",
+    "lag3_cases_log1p",
+    "rolling_3m_cases_log1p",
+    "rolling_6m_cases_log1p",
+    "rolling_3m_outbreak_sum",
+    "rolling_6m_outbreak_sum",
+    "state_prior_outbreak_rate",
+    "state_prior_cases_log1p",
+    "rainfall_x_poverty",
+    "humidity_x_surface_water",
+    "temp_x_rainfall",
+    "poor_wash_index",
+    "lag1_cases_per_100k_log1p",
+    "lag1_consecutive_outbreak_months",
+    "current_cases_per_100k",
+    "current_cases_per_100k_log1p",
+    "temp_range",
+    "rainfall_anomaly_abs",
+    "wash_poverty_interaction",
+    "rainfall_surface_interaction",
+    "heat_humidity_interaction",
+    "recent_outbreak_pressure",
+    "recent_case_pressure",
+    "lag_case_momentum",
+    "seasonal_surface_interaction"
+  ],
+  "categorical_features": [
+    "region",
+    "state"
+  ],
+  "search_periods": [
+    "2018-09",
+    "2021-06",
+    "2021-07",
+    "2021-08",
+    "2021-09",
+    "2021-10",
+    "2021-11",
+    "2021-12",
+    "2022-01",
+    "2022-04",
+    "2022-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2022-09",
+    "2022-10",
+    "2022-11",
+    "2022-12",
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07"
+  ],
+  "calibration_periods": [
+    "2023-08",
+    "2023-11",
+    "2023-12",
+    "2024-01"
+  ],
+  "test_periods": [
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2025-02"
+  ],
+  "cv_fold_count": 4,
+  "threshold_beta": 1.5,
+  "candidate_cv_scores_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\ensemble_candidate_cv_scores.csv",
+  "best_config_summary_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\ensemble_best_config_summary.csv",
+  "comparison_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\ensemble_model_comparison.csv",
+  "family_best_models": [
+    {
+      "family": "lightgbm",
+      "model_name": "lgbm_depth6_lr0_05_us",
+      "use_undersampling": true,
+      "threshold": 0.000318351139404361,
+      "calibration_metrics": {
+        "accuracy": 0.22972972972972974,
+        "balanced_accuracy": 0.5043478260869565,
+        "recall": 1.0,
+        "precision": 0.22448979591836735,
+        "f1": 0.36666666666666664,
+        "roc_auc": 0.5362318840579711,
+        "average_precision": 0.31411841063786144,
+        "f_beta": 0.4847457627118644
+      },
+      "test_metrics": {
+        "accuracy": 0.3918918918918919,
+        "balanced_accuracy": 0.5142717497556207,
+        "recall": 0.990909090909091,
+        "precision": 0.3784722222222222,
+        "f1": 0.5477386934673367,
+        "roc_auc": 0.6460899315738026,
+        "average_precision": 0.5262693662699397
+      },
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\lgbm_depth6_lr0_05_us_primary_2018_2025_ensemble.joblib",
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\lgbm_depth6_lr0_05_us_test_predictions.csv"
+    },
+    {
+      "family": "xgboost",
+      "model_name": "xgb_depth5_lr0_08",
+      "use_undersampling": false,
+      "threshold": 0.000675311079248786,
+      "calibration_metrics": {
+        "accuracy": 0.22972972972972974,
+        "balanced_accuracy": 0.5043478260869565,
+        "recall": 1.0,
+        "precision": 0.22448979591836735,
+        "f1": 0.36666666666666664,
+        "roc_auc": 0.5198945981554677,
+        "average_precision": 0.2970624275198856,
+        "f_beta": 0.4847457627118644
+      },
+      "test_metrics": {
+        "accuracy": 0.3885135135135135,
+        "balanced_accuracy": 0.5134408602150538,
+        "recall": 1.0,
+        "precision": 0.37800687285223367,
+        "f1": 0.5486284289276808,
+        "roc_auc": 0.6518572825024438,
+        "average_precision": 0.5272796103100448
+      },
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\xgb_depth5_lr0_08_primary_2018_2025_ensemble.joblib",
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\xgb_depth5_lr0_08_test_predictions.csv"
+    },
+    {
+      "family": "catboost",
+      "model_name": "cat_depth8_lr0_03",
+      "use_undersampling": false,
+      "threshold": 0.006293436226688722,
+      "calibration_metrics": {
+        "accuracy": 0.27702702702702703,
+        "balanced_accuracy": 0.5239789196310936,
+        "recall": 0.9696969696969697,
+        "precision": 0.2318840579710145,
+        "f1": 0.3742690058479532,
+        "roc_auc": 0.5670619235836627,
+        "average_precision": 0.34656455072305486,
+        "f_beta": 0.4899882214369847
+      },
+      "test_metrics": {
+        "accuracy": 0.41216216216216217,
+        "balanced_accuracy": 0.5304007820136852,
+        "recall": 0.990909090909091,
+        "precision": 0.38652482269503546,
+        "f1": 0.5561224489795918,
+        "roc_auc": 0.667546432062561,
+        "average_precision": 0.5456640436722057
+      },
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\cat_depth8_lr0_03_primary_2018_2025_ensemble.joblib",
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\cat_depth8_lr0_03_test_predictions.csv"
+    },
+    {
+      "family": "random_forest",
+      "model_name": "rf_depth12_leaf1",
+      "use_undersampling": false,
+      "threshold": 0.014190638172709125,
+      "calibration_metrics": {
+        "accuracy": 0.22972972972972974,
+        "balanced_accuracy": 0.5043478260869565,
+        "recall": 1.0,
+        "precision": 0.22448979591836735,
+        "f1": 0.36666666666666664,
+        "roc_auc": 0.586034255599473,
+        "average_precision": 0.3643125062377288,
+        "f_beta": 0.4847457627118644
+      },
+      "test_metrics": {
+        "accuracy": 0.3716216216216216,
+        "balanced_accuracy": 0.5,
+        "recall": 1.0,
+        "precision": 0.3716216216216216,
+        "f1": 0.541871921182266,
+        "roc_auc": 0.6769794721407625,
+        "average_precision": 0.5670420580230402
+      },
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\rf_depth12_leaf1_primary_2018_2025_ensemble.joblib",
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\rf_depth12_leaf1_test_predictions.csv"
+    },
+    {
+      "family": "logistic_regression",
+      "model_name": "logit_c0_6_l1_0_2",
+      "use_undersampling": false,
+      "threshold": 0.20499999999999996,
+      "calibration_metrics": {
+        "accuracy": 0.41216216216216217,
+        "balanced_accuracy": 0.5785243741765481,
+        "recall": 0.8787878787878788,
+        "precision": 0.25892857142857145,
+        "f1": 0.4,
+        "roc_auc": 0.6081686429512517,
+        "average_precision": 0.3717558881755904,
+        "f_beta": 0.506040268456376
+      },
+      "test_metrics": {
+        "accuracy": 0.40202702702702703,
+        "balanced_accuracy": 0.5149071358748778,
+        "recall": 0.9545454545454546,
+        "precision": 0.37906137184115524,
+        "f1": 0.5426356589147286,
+        "roc_auc": 0.6553763440860215,
+        "average_precision": 0.6109149485470634
+      },
+      "model_path": "C:\\Users\\USER\\Cholera Climate ML\\Models\\logit_c0_6_l1_0_2_primary_2018_2025_ensemble.joblib",
+      "predictions_path": "C:\\Users\\USER\\Cholera Climate ML\\modeling\\primary_2018_2025_ensemble\\logit_c0_6_l1_0_2_test_predictions.csv"
+    }
+  ],
+  "ensemble_results": [
+    {
+      "family": "blend",
+      "model_name": "weighted_probability_blend",
+      "threshold": 0.03809469695347811,
+      "calibration_metrics": {
+        "accuracy": 0.23648648648648649,
+        "balanced_accuracy": 0.508695652173913,
+        "recall": 1.0,
+        "precision": 0.22602739726027396,
+        "f1": 0.3687150837988827,
+        "roc_auc": 0.5841897233201581,
+        "average_precision": 0.35162885330031335,
+        "f_beta": 0.4869466515323496
+      },
+      "test_metrics": {
+        "accuracy": 0.375,
+        "balanced_accuracy": 0.5026881720430108,
+        "recall": 1.0,
+        "precision": 0.3728813559322034,
+        "f1": 0.5432098765432098,
+        "roc_auc": 0.6516617790811339,
+        "average_precision": 0.5524041482095334
+      },
+      "weights": {
+        "lightgbm": 0.1854503805176065,
+        "xgboost": 0.17538080658557398,
+        "catboost": 0.20460605182292102,
+        "random_forest": 0.21508415495900354,
+        "logistic_regression": 0.21947860611489492
+      }
+    },
+    {
+      "family": "stacking",
+      "model_name": "logistic_meta_stack",
+      "threshold": 0.40824016727525625,
+      "calibration_metrics": {
+        "accuracy": 0.23648648648648649,
+        "balanced_accuracy": 0.508695652173913,
+        "recall": 1.0,
+        "precision": 0.22602739726027396,
+        "f1": 0.3687150837988827,
+        "roc_auc": 0.6097496706192358,
+        "average_precision": 0.3903990783425846,
+        "f_beta": 0.4869466515323496
+      },
+      "test_metrics": {
+        "accuracy": 0.375,
+        "balanced_accuracy": 0.5026881720430108,
+        "recall": 1.0,
+        "precision": 0.3728813559322034,
+        "f1": 0.5432098765432098,
+        "roc_auc": 0.6588465298142717,
+        "average_precision": 0.5879272908861318
+      },
+      "meta_features": [
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "random_forest",
+        "logistic_regression"
+      ]
+    }
+  ],
+  "best_overall_model": "cat_depth8_lr0_03"
+}

@@ -1,0 +1,19 @@
+{
+  "main_task": "enhanced high-burden severity detection among active state-months",
+  "high_burden_threshold_cases": 100,
+  "positive_weight_train": 2.740741,
+  "train_rows": 202,
+  "validation_rows": 76,
+  "test_rows": 148,
+  "feature_count": 60,
+  "best_validation_model": "catboost_deeper",
+  "selected_threshold": 0.220061,
+  "validation_average_precision": 0.433007,
+  "test_accuracy": 0.939189,
+  "test_balanced_accuracy": 0.655875,
+  "test_precision": 0.5,
+  "test_recall": 0.333333,
+  "test_f1": 0.4,
+  "test_average_precision": 0.310713,
+  "test_roc_auc": 0.649081
+}

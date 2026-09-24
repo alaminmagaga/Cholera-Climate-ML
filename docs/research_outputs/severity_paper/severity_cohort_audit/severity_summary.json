@@ -1,0 +1,16 @@
+{
+  "all_rows": 1591,
+  "active_rows": 426,
+  "active_rate": 0.2678,
+  "active_states": 37,
+  "active_periods": 43,
+  "min_period": "2018-07-01",
+  "max_period": "2025-03-01",
+  "median_cases_active": 11.0,
+  "mean_cases_active": 98.3521,
+  "p90_cases_active": 183.5,
+  "p95_cases_active": 316.25,
+  "p99_cases_active": 1931.5,
+  "median_incidence_per_100k": 0.1896,
+  "p95_incidence_per_100k": 6.2868
+}

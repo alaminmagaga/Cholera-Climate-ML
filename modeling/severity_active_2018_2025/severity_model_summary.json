@@ -1,0 +1,19 @@
+{
+  "target": "log1p_cases",
+  "main_cohort": "active state-months only",
+  "train_rows": 202,
+  "validation_rows": 76,
+  "test_rows": 148,
+  "feature_count": 50,
+  "best_validation_model": "lightgbm",
+  "best_validation_mae_log": 1.074705,
+  "best_validation_rmse_log": 1.339727,
+  "test_mae_log": 1.165853,
+  "test_rmse_log": 1.488979,
+  "test_mae_cases": 39.217069,
+  "test_rmse_cases": 143.355164,
+  "test_r2_log": -0.08603,
+  "test_spearman_cases": 0.103154,
+  "test_top_decile_capture": 0.466667,
+  "test_severe_underprediction_rate": 0.888889
+}

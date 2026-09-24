@@ -1,0 +1,5 @@
+task,model,split,rows,events,threshold,recall,precision,f2,roc_auc,average_precision,brier_score,alerts,alerts_per_month,tp,fp,tn,fn
+emergence,weighted_logistic,locked_audit,15,3,0.17,0.6666666666666666,0.2,0.45454545454545453,0.25,0.17500000000000002,0.18181999856113135,10,10.0,2,8,4,1
+emergence,balanced_random_forest,locked_audit,15,3,0.17,0.3333333333333333,0.125,0.25,0.27777777777777773,0.1797619047619048,0.17326417961017423,8,8.0,1,7,5,2
+emergence,weighted_hist_gradient,locked_audit,15,3,0.17,0.0,0.0,0.0,0.22222222222222224,0.1690716690716691,0.1899357622924413,7,7.0,0,7,5,3
+emergence,balanced_catboost,locked_audit,15,3,0.17,0.0,0.0,0.0,0.16666666666666663,0.1627816627816628,0.18109299138731458,6,6.0,0,6,6,3

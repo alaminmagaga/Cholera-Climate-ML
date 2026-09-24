@@ -1,0 +1,290 @@
+{
+  "evaluation": "paired_nested_rolling_origin_exploratory",
+  "external_data_added": false,
+  "outer_initial_training_weeks": 12,
+  "outer_fold_count": 4,
+  "threshold_rule": "Inner-validation maximum F1 subject to recall >= 0.75 when feasible.",
+  "warning": "This analysis uses all available years in rolling folds and does not create a new untouched external test set.",
+  "tasks": {
+    "emergence": {
+      "v5": {
+        "predictor_count": 38,
+        "metrics": {
+          "n": 1058,
+          "positives": 114,
+          "prevalence": 0.10775047258979206,
+          "accuracy": 0.5482041587901701,
+          "balanced_accuracy": 0.6079950936663694,
+          "precision": 0.15,
+          "recall": 0.6842105263157895,
+          "specificity": 0.5317796610169492,
+          "f1": 0.24605678233438485,
+          "roc_auc": 0.6510230820695808,
+          "average_precision": 0.18085050883289536,
+          "brier_score": 0.14252456078805767,
+          "alert_rate": 0.4914933837429111,
+          "false_alert_rate": 0.4682203389830508,
+          "true_negative": 502,
+          "false_positive": 442,
+          "false_negative": 36,
+          "true_positive": 78
+        },
+        "fold_selections": [
+          {
+            "fold": 1,
+            "selected_model": "balanced_extra_trees",
+            "selected_threshold": 0.32,
+            "inner_average_precision": 0.8260112085769982,
+            "outer_train_rows": 363,
+            "outer_test_rows": 227,
+            "outer_test_start": "2021-08-23",
+            "outer_test_end": "2021-10-18"
+          },
+          {
+            "fold": 2,
+            "selected_model": "balanced_extra_trees",
+            "selected_threshold": 0.34,
+            "inner_average_precision": 0.3920677830370591,
+            "outer_train_rows": 590,
+            "outer_test_rows": 259,
+            "outer_test_start": "2021-10-25",
+            "outer_test_end": "2021-12-20"
+          },
+          {
+            "fold": 3,
+            "selected_model": "balanced_extra_trees",
+            "selected_threshold": 0.16,
+            "inner_average_precision": 0.22583646367464194,
+            "outer_train_rows": 849,
+            "outer_test_rows": 297,
+            "outer_test_start": "2021-12-27",
+            "outer_test_end": "2024-07-22"
+          },
+          {
+            "fold": 4,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.09,
+            "inner_average_precision": 0.10253347806268556,
+            "outer_train_rows": 1146,
+            "outer_test_rows": 275,
+            "outer_test_start": "2024-07-29",
+            "outer_test_end": "2024-09-23"
+          }
+        ]
+      },
+      "v6_existing": {
+        "predictor_count": 63,
+        "metrics": {
+          "n": 1058,
+          "positives": 114,
+          "prevalence": 0.10775047258979206,
+          "accuracy": 0.5680529300567108,
+          "balanced_accuracy": 0.5766986321736545,
+          "precision": 0.14046121593291405,
+          "recall": 0.5877192982456141,
+          "specificity": 0.565677966101695,
+          "f1": 0.22673434856175972,
+          "roc_auc": 0.6628243012191495,
+          "average_precision": 0.1997040692871542,
+          "brier_score": 0.13504379940451447,
+          "alert_rate": 0.45085066162570886,
+          "false_alert_rate": 0.4343220338983051,
+          "true_negative": 534,
+          "false_positive": 410,
+          "false_negative": 47,
+          "true_positive": 67
+        },
+        "fold_selections": [
+          {
+            "fold": 1,
+            "selected_model": "balanced_extra_trees",
+            "selected_threshold": 0.44,
+            "inner_average_precision": 0.8499550157444894,
+            "outer_train_rows": 363,
+            "outer_test_rows": 227,
+            "outer_test_start": "2021-08-23",
+            "outer_test_end": "2021-10-18"
+          },
+          {
+            "fold": 2,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.33,
+            "inner_average_precision": 0.47144248010975953,
+            "outer_train_rows": 590,
+            "outer_test_rows": 259,
+            "outer_test_start": "2021-10-25",
+            "outer_test_end": "2021-12-20"
+          },
+          {
+            "fold": 3,
+            "selected_model": "balanced_extra_trees",
+            "selected_threshold": 0.23,
+            "inner_average_precision": 0.2868810842925017,
+            "outer_train_rows": 849,
+            "outer_test_rows": 297,
+            "outer_test_start": "2021-12-27",
+            "outer_test_end": "2024-07-22"
+          },
+          {
+            "fold": 4,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.09,
+            "inner_average_precision": 0.15300407393376397,
+            "outer_train_rows": 1146,
+            "outer_test_rows": 275,
+            "outer_test_start": "2024-07-29",
+            "outer_test_end": "2024-09-23"
+          }
+        ]
+      },
+      "prospective_candidate": {
+        "model": "balanced_extra_trees",
+        "dataset_version": "v6_existing",
+        "threshold": 0.28,
+        "training_rows": 1421,
+        "artifact": "C:\\Users\\USER\\Cholera Climate ML\\Models\\weekly_best_existing_emergence_prospective.joblib",
+        "status": "prospective_candidate_not_independently_validated"
+      }
+    },
+    "persistence": {
+      "v5": {
+        "predictor_count": 38,
+        "metrics": {
+          "n": 274,
+          "positives": 157,
+          "prevalence": 0.572992700729927,
+          "accuracy": 0.5766423357664233,
+          "balanced_accuracy": 0.5434699765909957,
+          "precision": 0.6019900497512438,
+          "recall": 0.7707006369426752,
+          "specificity": 0.3162393162393162,
+          "f1": 0.6759776536312849,
+          "roc_auc": 0.6932059447983014,
+          "average_precision": 0.77497570077041,
+          "brier_score": 0.22112232785683758,
+          "alert_rate": 0.7335766423357665,
+          "false_alert_rate": 0.6837606837606838,
+          "true_negative": 37,
+          "false_positive": 80,
+          "false_negative": 36,
+          "true_positive": 121
+        },
+        "fold_selections": [
+          {
+            "fold": 1,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.42,
+            "inner_average_precision": 0.8118541443724512,
+            "outer_train_rows": 81,
+            "outer_test_rows": 106,
+            "outer_test_start": "2021-08-23",
+            "outer_test_end": "2021-10-18"
+          },
+          {
+            "fold": 2,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.55,
+            "inner_average_precision": 0.8565744279766174,
+            "outer_train_rows": 187,
+            "outer_test_rows": 74,
+            "outer_test_start": "2021-10-25",
+            "outer_test_end": "2021-12-20"
+          },
+          {
+            "fold": 3,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.17,
+            "inner_average_precision": 0.5957192185804046,
+            "outer_train_rows": 261,
+            "outer_test_rows": 36,
+            "outer_test_start": "2021-12-27",
+            "outer_test_end": "2024-07-15"
+          },
+          {
+            "fold": 4,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.27,
+            "inner_average_precision": 0.5335014904951899,
+            "outer_train_rows": 297,
+            "outer_test_rows": 58,
+            "outer_test_start": "2024-07-29",
+            "outer_test_end": "2024-09-23"
+          }
+        ]
+      },
+      "v6_existing": {
+        "predictor_count": 63,
+        "metrics": {
+          "n": 274,
+          "positives": 157,
+          "prevalence": 0.572992700729927,
+          "accuracy": 0.5656934306569343,
+          "balanced_accuracy": 0.5415373727475639,
+          "precision": 0.6032608695652174,
+          "recall": 0.7070063694267515,
+          "specificity": 0.37606837606837606,
+          "f1": 0.6510263929618768,
+          "roc_auc": 0.6203386139691873,
+          "average_precision": 0.6412234168076549,
+          "brier_score": 0.2598288457572939,
+          "alert_rate": 0.6715328467153284,
+          "false_alert_rate": 0.6239316239316239,
+          "true_negative": 44,
+          "false_positive": 73,
+          "false_negative": 46,
+          "true_positive": 111
+        },
+        "fold_selections": [
+          {
+            "fold": 1,
+            "selected_model": "weighted_logistic",
+            "selected_threshold": 0.49,
+            "inner_average_precision": 0.836622259893629,
+            "outer_train_rows": 81,
+            "outer_test_rows": 106,
+            "outer_test_start": "2021-08-23",
+            "outer_test_end": "2021-10-18"
+          },
+          {
+            "fold": 2,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.58,
+            "inner_average_precision": 0.8365970041271502,
+            "outer_train_rows": 187,
+            "outer_test_rows": 74,
+            "outer_test_start": "2021-10-25",
+            "outer_test_end": "2021-12-20"
+          },
+          {
+            "fold": 3,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.14,
+            "inner_average_precision": 0.6255255455768591,
+            "outer_train_rows": 261,
+            "outer_test_rows": 36,
+            "outer_test_start": "2021-12-27",
+            "outer_test_end": "2024-07-15"
+          },
+          {
+            "fold": 4,
+            "selected_model": "balanced_random_forest",
+            "selected_threshold": 0.29,
+            "inner_average_precision": 0.552075810632815,
+            "outer_train_rows": 297,
+            "outer_test_rows": 58,
+            "outer_test_start": "2024-07-29",
+            "outer_test_end": "2024-09-23"
+          }
+        ]
+      },
+      "prospective_candidate": {
+        "model": "balanced_random_forest",
+        "dataset_version": "v5",
+        "threshold": 0.345,
+        "training_rows": 355,
+        "artifact": "C:\\Users\\USER\\Cholera Climate ML\\Models\\weekly_best_existing_persistence_prospective.joblib",
+        "status": "prospective_candidate_not_independently_validated"
+      }
+    }
+  }
+}

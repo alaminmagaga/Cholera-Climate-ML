@@ -1,10 +1,41 @@
-# Local/editor artifacts
+# Local AI-assistant and editor artifacts
+.agents/
+.codex/
 .claude/
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.roo/
+.superdesign/
+.vscode/
+.idea/
+.github/copilot-instructions.md
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Local environments, caches, and scratch outputs
 .tmp_*.html
 .vendor/
 .venv/
+.nbvenv/
 .python_deps/
+.pytest_cache/
+.superpowers/
 **/__pycache__/
+tmp_*.txt
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
 
 # Keep only oversized data out of GitHub git storage
 /data/Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif

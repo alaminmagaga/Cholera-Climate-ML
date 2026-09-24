@@ -1,0 +1,2 @@
+model_name,stage,accuracy,balanced_accuracy,macro_f1,weighted_f1
+xgboost,test,0.5202702702702703,0.4408793820558527,0.4679116090880797,0.5176533676533677

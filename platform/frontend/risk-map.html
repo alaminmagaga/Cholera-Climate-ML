@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script>tailwind={config:{corePlugins:{preflight:false},theme:{extend:{fontFamily:{sans:['Inter','sans-serif']}}}}};</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="assets/css/dashboard.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<meta name="description" content="Nigeria cholera risk map explorer" />
+<title>Risk Map | Nigeria Cholera Risk Forecast</title>
+</head>
+<body>
+<div class="app-shell" id="appShell">
+<aside class="app-sidebar d-none d-lg-flex" aria-label="Main navigation">
+<div class="brand-block">
+  <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 72"><path d="M32 4 55 12v19c0 18-9.8 30.4-23 36C18.8 61.4 9 49 9 31V12L32 4Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 19c8.5 10 11 14.5 11 20a11 11 0 1 1-22 0c0-5.5 2.5-10 11-20Z" fill="#1597d4"/><path d="M25 39c2 4.5 5 6.7 9 6.7 3.2 0 5.7-1.4 7.5-4.2" fill="none" stroke="#102866" stroke-width="2" stroke-linecap="round"/><path d="M16 53h32M19 58h26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <div class="brand-copy"><strong>Nigeria<br>Cholera Risk<br>Forecast</strong><span>Early Warning.<br>Saves Lives.</span></div>
+</div>
+<nav class="sidebar-nav"><a class="sidebar-link" href="index.html"><span class="nav-symbol"><i class="bi bi-speedometer2"></i></span><span>Dashboard</span></a><a class="sidebar-link active" href="risk-map.html"><span class="nav-symbol"><i class="bi bi-map"></i></span><span>Risk Map</span></a><a class="sidebar-link" href="state-profile.html"><span class="nav-symbol"><i class="bi bi-bank"></i></span><span>State Profile</span></a><a class="sidebar-link" href="alerts.html"><span class="nav-symbol"><i class="bi bi-bell"></i></span><span>Alerts</span><span class="nav-badge">8</span></a><a class="sidebar-link" href="preparedness.html"><span class="nav-symbol"><i class="bi bi-clipboard2-check"></i></span><span>Preparedness</span></a><a class="sidebar-link" href="reports.html"><span class="nav-symbol"><i class="bi bi-bar-chart-line"></i></span><span>Reports</span></a><a class="sidebar-link" href="#data"><span class="nav-symbol"><i class="bi bi-database"></i></span><span>Data</span></a><a class="sidebar-link" href="#models"><span class="nav-symbol"><i class="bi bi-graph-up-arrow"></i></span><span>Models</span></a><a class="sidebar-link" href="#settings"><span class="nav-symbol"><i class="bi bi-gear"></i></span><span>Settings</span></a></nav>
+<div class="sidebar-meta mt-auto">
+  <div class="status-section"><span class="status-kicker"><i class="bi bi-calendar3"></i>&nbsp; Last Updated</span><strong>May 21, 2025 08:30 WAT</strong></div>
+  <div class="status-section"><span class="status-kicker"><i class="bi bi-arrow-repeat"></i>&nbsp; Data Sync Status</span><strong class="status-operational"><i></i> All Systems Operational</strong></div>
+</div>
+<button class="sidebar-collapse" id="collapseSidebar" type="button"><span class="collapse-text">Collapse</span><span class="collapse-circle">‹</span></button>
+</aside>
+<div class="offcanvas offcanvas-start mobile-offcanvas" tabindex="-1" id="mobileNav">
+<div class="offcanvas-header"><div class="brand-copy"><strong>Nigeria Cholera Risk Forecast</strong><span>Early Warning. Saves Lives.</span></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+<div class="offcanvas-body"><nav class="sidebar-nav"><a class="sidebar-link" href="index.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-speedometer2"></i></span><span>Dashboard</span></a><a class="sidebar-link active" href="risk-map.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-map"></i></span><span>Risk Map</span></a><a class="sidebar-link" href="state-profile.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bank"></i></span><span>State Profile</span></a><a class="sidebar-link" href="alerts.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bell"></i></span><span>Alerts</span><span class="nav-badge">8</span></a><a class="sidebar-link" href="preparedness.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-clipboard2-check"></i></span><span>Preparedness</span></a><a class="sidebar-link" href="reports.html" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-bar-chart-line"></i></span><span>Reports</span></a><a class="sidebar-link" href="#data" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-database"></i></span><span>Data</span></a><a class="sidebar-link" href="#models" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-graph-up-arrow"></i></span><span>Models</span></a><a class="sidebar-link" href="#settings" data-bs-dismiss="offcanvas"><span class="nav-symbol"><i class="bi bi-gear"></i></span><span>Settings</span></a></nav></div></div>
+<main class="app-main"><div class="page-container">
+<header class="page-header">
+<div class="header-copy"><button class="mobile-menu d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-label="Open navigation"><i class="bi bi-list"></i></button><div><h1>Risk Map</h1><p>Nigeria Cholera Risk Forecast Explorer</p></div></div>
+<div class="header-actions">
+  <button class="sidebar-theme-toggle" type="button" data-sidebar-theme-toggle aria-pressed="false"><span class="theme-swatches"><i class="theme-swatch light"></i><i class="theme-swatch blue"></i></span><span data-theme-label>Light sidebar</span></button>
+  <label class="forecast-select sh-control"><span class="control-symbol"><i class="bi bi-calendar3"></i></span><select data-forecast-month aria-label="Forecast month"><option value="2025-05" selected>May 2025 (Forecast)</option><option value="2025-04">April 2025</option><option value="2025-03">March 2025</option></select><span class="select-chevron">⌄</span></label>
+  <button class="header-icon-button notification-button" type="button" aria-label="Notifications"><span><i class="bi bi-bell"></i></span><b>12</b></button>
+  <div class="dropdown"><button class="profile-button" data-bs-toggle="dropdown"><span class="avatar">AM</span><span class="select-chevron">⌄</span></button><ul class="dropdown-menu dropdown-menu-end sh-dropdown"><li><span class="dropdown-item-text fw-semibold">Analyst account</span></li><li><a class="dropdown-item" href="#settings">Settings</a></li></ul></div>
+</div>
+</header>
+
+<section class="explorer-hero">
+  <div class="explorer-hero-main">
+    <div class="explorer-hero-icon"><i class="bi bi-layers"></i></div>
+    <div><span class="hero-kicker">Risk Map Explorer</span><h2>Forecast and Layer Analysis</h2><p>Explore forecast risk across Nigeria by state using one primary forecast layer and one contextual overlay at a time.</p></div>
+  </div>
+  <div class="explorer-divider"></div>
+  <div class="explorer-takeaway"><div class="takeaway-shield">✓</div><div><h4>Key Takeaway</h4><p>Keep the map interpretable: one primary forecast layer plus one contextual overlay. Click any state to inspect the underlying forecast record.</p></div></div>
+</section>
+
+<section class="page-panel explorer-controls">
+  <div class="control-grid">
+    <div class="control-group"><label>Forecast Month</label><select id="mapMonth"><option>May 2025</option><option>April 2025</option><option>March 2025</option></select></div>
+    <div><span class="control-label">Forecast Horizon</span><div class="horizon-toggle" id="horizonToggle"><button class="active" data-horizon="1">1 month</button><button data-horizon="2">2 months</button><button data-horizon="3">3 months</button></div></div>
+    <div class="control-group"><label>State Search</label><input id="stateSearch" list="stateOptions" placeholder="Search state..." /><datalist id="stateOptions"></datalist></div>
+    <div><span class="control-label">Risk Level</span><div class="checkbox-stack" id="riskChecks"><label class="check-chip"><input type="checkbox" value="critical" checked> Critical</label><label class="check-chip"><input type="checkbox" value="elevated" checked> Elevated</label><label class="check-chip"><input type="checkbox" value="watch" checked> Watch</label><label class="check-chip"><input type="checkbox" value="low" checked> Low</label></div></div>
+    <div><span class="control-label">Alert Type</span><div class="checkbox-stack"><label class="check-chip"><input type="checkbox" checked> Emergence</label><label class="check-chip"><input type="checkbox" checked> Persistence</label><label class="check-chip"><input type="checkbox" checked> High burden</label></div></div>
+  </div>
+  <div class="control-grid secondary">
+    <div class="control-group"><label>Geopolitical Zone</label><select id="zoneFilter"><option value="all">All Zones</option><option>North West</option><option>North East</option><option>North Central</option><option>South West</option><option>South East</option><option>South South</option></select></div>
+    <div class="control-group"><label>Map Layer (Primary)</label><select id="primaryLayer"><option value="risk">Forecast risk probability</option><option value="activity">Current reported activity</option><option value="wash">WASH vulnerability</option><option value="population">Population density</option><option value="surface">Surface-water indicators</option></select></div>
+    <div class="control-group"><label>Contextual Overlay</label><select id="contextOverlay"><option value="rainfall">Rainfall anomaly</option><option value="neighbours">Active neighbouring states</option><option value="none">None</option></select></div>
+    <div class="control-actions"><button class="outline-button" id="exportMap"><i class="bi bi-download"></i>&nbsp; Export Map</button></div>
+    <div class="control-actions"><button class="outline-button" id="resetMapControls"><i class="bi bi-arrow-counterclockwise"></i>&nbsp; Reset Controls</button></div>
+  </div>
+</section>
+
+<section class="map-workspace">
+  <article class="page-panel explorer-map-panel">
+    <div class="map-title-row"><div><h3>Nigeria Risk Map by State</h3><p class="micro-copy mb-0" id="mapStatus">Loading Nigeria state boundaries…</p></div><div class="layer-badges"><span class="layer-badge" id="primaryBadge">Primary: Forecast risk probability</span><span class="layer-badge overlay" id="overlayBadge">Overlay: Rainfall anomaly</span></div></div>
+    <div class="explorer-map-wrap">
+      <div id="mapEmpty" class="map-empty-state">Loading Nigeria-only state map…</div>
+      <div id="riskExplorerMap" aria-label="Interactive Nigeria state cholera risk map"></div>
+      <div class="map-floating-legend" id="mapLegend"><h4>Risk Level</h4><div class="map-legend-line"><i style="background:#ef2e2e"></i>Critical</div><div class="map-legend-line"><i style="background:#f97316"></i>Elevated</div><div class="map-legend-line"><i style="background:#f4ba22"></i>Watch</div><div class="map-legend-line"><i style="background:#22a447"></i>Low</div></div>
+    </div>
+  </article>
+
+  <aside class="page-panel selected-state-panel">
+    <div class="selected-state-head"><div><div class="page-panel-header mb-0"><div><h3>Selected State Overview</h3><p>Click a state on the map</p></div></div><h2 id="selectedStateName">Kano</h2></div><div id="stateSparkline" class="sparkline"></div></div>
+    <div class="state-overview-list" id="selectedStateRows"></div>
+    <button class="state-profile-button" id="openStateProfile">Open State Profile <i class="bi bi-box-arrow-up-right"></i></button>
+  </aside>
+</section>
+
+<section class="layers-summary-grid">
+  <article class="page-panel">
+    <div class="page-panel-header"><div><h3>Available Map Layers</h3><p>Choose one primary layer and one overlay</p></div><button class="info-button">i</button></div>
+    <div class="layer-options">
+      <div class="layer-option-group"><h4>Primary Forecast Layers</h4><div class="layer-radio-list" id="primaryRadios">
+        <label class="layer-radio"><input type="radio" name="primaryRadio" value="risk" checked> Forecast risk probability</label>
+        <label class="layer-radio"><input type="radio" name="primaryRadio" value="activity"> Current reported activity</label>
+        <label class="layer-radio"><input type="radio" name="primaryRadio" value="wash"> WASH vulnerability</label>
+        <label class="layer-radio"><input type="radio" name="primaryRadio" value="population"> Population density</label>
+        <label class="layer-radio"><input type="radio" name="primaryRadio" value="surface"> Surface-water indicators</label>
+      </div></div>
+      <div class="layer-option-group"><h4>Contextual Overlays</h4><div class="layer-radio-list" id="overlayRadios">
+        <label class="layer-radio"><input type="radio" name="overlayRadio" value="rainfall" checked> Rainfall anomaly</label>
+        <label class="layer-radio"><input type="radio" name="overlayRadio" value="neighbours"> Active neighbouring states</label>
+        <label class="layer-radio"><input type="radio" name="overlayRadio" value="none"> None</label>
+      </div></div>
+    </div>
+    <div class="summary-callout"><i class="bi bi-info-circle"></i><span>Only one primary forecast layer and one contextual overlay are displayed at a time. This avoids misleading visual combinations.</span></div>
+  </article>
+
+  <article class="page-panel">
+    <div class="page-panel-header"><div><h3>Current View Summary</h3><p>Top states under the active filters</p></div><button class="text-link" id="viewFullRanking">View Full Ranking</button></div>
+    <div class="table-responsive"><table class="table view-summary-table"><thead><tr><th>State</th><th>Probability</th><th>Risk Level</th><th>Zone</th></tr></thead><tbody id="viewSummaryBody"></tbody></table></div>
+    <div class="summary-callout" id="viewSummaryText"><i class="bi bi-clipboard-data"></i><span>Showing top states for May 2025 · Horizon: 1 month · Zone: All · Layer: Forecast risk probability · Overlay: Rainfall anomaly.</span></div>
+  </article>
+</section>
+
+<footer class="page-footer-note"><span>Nigeria-only map · No neighbouring-country basemap</span><span>|</span><span>Leaflet choropleth + API-ready filters</span></footer>
+</div></main></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/risk-map.js"></script>
+</body></html>

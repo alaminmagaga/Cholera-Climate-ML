@@ -1,0 +1,173 @@
+state,neighbor,shared_vertices
+Abia,Akwa Ibom,381
+Abia,Anambra,21
+Abia,Cross River,82
+Abia,Ebonyi,78
+Abia,Enugu,27
+Abia,Imo,351
+Abia,Rivers,119
+Abuja Federal Capital Territory,Kaduna,17
+Abuja Federal Capital Territory,Kogi,9
+Abuja Federal Capital Territory,Nasarawa,51
+Abuja Federal Capital Territory,Niger,51
+Adamawa,Borno,526
+Adamawa,Gombe,94
+Adamawa,Taraba,348
+Akwa Ibom,Abia,381
+Akwa Ibom,Cross River,159
+Akwa Ibom,Rivers,15
+Anambra,Abia,21
+Anambra,Delta,90
+Anambra,Edo,3
+Anambra,Enugu,172
+Anambra,Imo,249
+Anambra,Kogi,22
+Anambra,Rivers,4
+Bauchi,Gombe,221
+Bauchi,Jigawa,2031
+Bauchi,Kaduna,117
+Bauchi,Kano,353
+Bauchi,Plateau,527
+Bauchi,Taraba,9
+Bauchi,Yobe,284
+Bayelsa,Delta,229
+Bayelsa,Rivers,154
+Benue,Cross River,343
+Benue,Ebonyi,96
+Benue,Enugu,70
+Benue,Kogi,102
+Benue,Nasarawa,148
+Benue,Taraba,89
+Borno,Adamawa,526
+Borno,Gombe,171
+Borno,Yobe,1735
+Cross River,Abia,82
+Cross River,Akwa Ibom,159
+Cross River,Benue,343
+Cross River,Ebonyi,290
+Delta,Anambra,90
+Delta,Bayelsa,229
+Delta,Edo,354
+Delta,Ondo,22
+Delta,Rivers,45
+Ebonyi,Abia,78
+Ebonyi,Benue,96
+Ebonyi,Cross River,290
+Ebonyi,Enugu,80
+Edo,Anambra,3
+Edo,Delta,354
+Edo,Kogi,240
+Edo,Ondo,504
+Ekiti,Kogi,91
+Ekiti,Kwara,65
+Ekiti,Ondo,198
+Ekiti,Osun,95
+Enugu,Abia,27
+Enugu,Anambra,172
+Enugu,Benue,70
+Enugu,Ebonyi,80
+Enugu,Kogi,122
+Gombe,Adamawa,94
+Gombe,Bauchi,221
+Gombe,Borno,171
+Gombe,Taraba,62
+Gombe,Yobe,135
+Imo,Abia,351
+Imo,Anambra,249
+Imo,Rivers,177
+Jigawa,Bauchi,2031
+Jigawa,Kano,664
+Jigawa,Katsina,205
+Jigawa,Yobe,581
+Kaduna,Abuja Federal Capital Territory,17
+Kaduna,Bauchi,117
+Kaduna,Kano,1000
+Kaduna,Katsina,456
+Kaduna,Nasarawa,134
+Kaduna,Niger,918
+Kaduna,Plateau,160
+Kaduna,Zamfara,278
+Kano,Bauchi,353
+Kano,Jigawa,664
+Kano,Kaduna,1000
+Kano,Katsina,449
+Katsina,Jigawa,205
+Katsina,Kaduna,456
+Katsina,Kano,449
+Katsina,Zamfara,392
+Kebbi,Niger,949
+Kebbi,Sokoto,545
+Kebbi,Zamfara,590
+Kogi,Abuja Federal Capital Territory,9
+Kogi,Anambra,22
+Kogi,Benue,102
+Kogi,Edo,240
+Kogi,Ekiti,91
+Kogi,Enugu,122
+Kogi,Kwara,142
+Kogi,Nasarawa,66
+Kogi,Niger,323
+Kogi,Ondo,66
+Kwara,Ekiti,65
+Kwara,Kogi,142
+Kwara,Niger,236
+Kwara,Osun,109
+Kwara,Oyo,125
+Lagos,Ogun,480
+Nasarawa,Abuja Federal Capital Territory,51
+Nasarawa,Benue,148
+Nasarawa,Kaduna,134
+Nasarawa,Kogi,66
+Nasarawa,Plateau,326
+Nasarawa,Taraba,103
+Niger,Abuja Federal Capital Territory,51
+Niger,Kaduna,918
+Niger,Kebbi,949
+Niger,Kogi,323
+Niger,Kwara,236
+Niger,Zamfara,25
+Ogun,Lagos,480
+Ogun,Ondo,284
+Ogun,Osun,102
+Ogun,Oyo,545
+Ondo,Delta,22
+Ondo,Edo,504
+Ondo,Ekiti,198
+Ondo,Kogi,66
+Ondo,Ogun,284
+Ondo,Osun,125
+Osun,Ekiti,95
+Osun,Kwara,109
+Osun,Ogun,102
+Osun,Ondo,125
+Osun,Oyo,241
+Oyo,Kwara,125
+Oyo,Ogun,545
+Oyo,Osun,241
+Plateau,Bauchi,527
+Plateau,Kaduna,160
+Plateau,Nasarawa,326
+Plateau,Taraba,262
+Rivers,Abia,119
+Rivers,Akwa Ibom,15
+Rivers,Anambra,4
+Rivers,Bayelsa,154
+Rivers,Delta,45
+Rivers,Imo,177
+Sokoto,Kebbi,545
+Sokoto,Zamfara,301
+Taraba,Adamawa,348
+Taraba,Bauchi,9
+Taraba,Benue,89
+Taraba,Gombe,62
+Taraba,Nasarawa,103
+Taraba,Plateau,262
+Yobe,Bauchi,284
+Yobe,Borno,1735
+Yobe,Gombe,135
+Yobe,Jigawa,581
+Zamfara,Kaduna,278
+Zamfara,Katsina,392
+Zamfara,Kebbi,590
+Zamfara,Niger,25
+Zamfara,Sokoto,301

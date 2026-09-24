@@ -1,0 +1,38 @@
+state,zone,emergence_risk_set_rows,emergence_events,emergence_event_rate
+Katsina,North West,13,8,0.6154
+Taraba,North East,27,8,0.2963
+Kano,North West,17,7,0.4118
+Bauchi,North East,18,7,0.3889
+Abia,South East,25,7,0.28
+Bayelsa,South South,16,6,0.375
+Adamawa,North East,23,6,0.2609
+Jigawa,North West,26,6,0.2308
+Ondo,South West,28,6,0.2143
+Gombe,North East,19,5,0.2632
+Niger,North Central,22,5,0.2273
+Sokoto,North West,25,5,0.2
+Kebbi,North West,27,5,0.1852
+Benue,North Central,29,5,0.1724
+Nasarawa,North Central,32,5,0.1562
+Kogi,North Central,33,5,0.1515
+Zamfara,North West,17,4,0.2353
+Borno,North East,19,4,0.2105
+Kaduna,North West,24,4,0.1667
+Yobe,North East,24,4,0.1667
+Ogun,South West,29,4,0.1379
+Ebonyi,South East,30,4,0.1333
+Kwara,North Central,30,4,0.1333
+Ekiti,South West,31,4,0.129
+Imo,South East,31,4,0.129
+Osun,South West,31,4,0.129
+Oyo,South West,31,4,0.129
+Akwa Ibom,South South,32,4,0.125
+Cross River,South South,28,3,0.1071
+Plateau,North Central,28,3,0.1071
+Rivers,South South,32,3,0.0938
+Abuja Federal Capital Territory,North Central,33,3,0.0909
+Delta,South South,32,2,0.0625
+Lagos,South West,32,2,0.0625
+Anambra,South East,34,2,0.0588
+Edo,South South,35,2,0.0571
+Enugu,South East,35,1,0.0286

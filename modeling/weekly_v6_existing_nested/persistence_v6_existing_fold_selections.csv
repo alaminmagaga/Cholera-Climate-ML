@@ -1,0 +1,5 @@
+fold,selected_model,selected_threshold,inner_average_precision,outer_train_rows,outer_test_rows,outer_test_start,outer_test_end
+1,weighted_logistic,0.49,0.836622259893629,81,106,2021-08-23,2021-10-18
+2,balanced_random_forest,0.58,0.8365970041271502,187,74,2021-10-25,2021-12-20
+3,balanced_random_forest,0.14,0.6255255455768591,261,36,2021-12-27,2024-07-15
+4,balanced_random_forest,0.29,0.552075810632815,297,58,2024-07-29,2024-09-23

@@ -1,0 +1,10 @@
+split,burden_class,rows
+test,high,9
+test,low,88
+test,moderate,51
+train,high,54
+train,low,68
+train,moderate,80
+validation,high,4
+validation,low,42
+validation,moderate,30

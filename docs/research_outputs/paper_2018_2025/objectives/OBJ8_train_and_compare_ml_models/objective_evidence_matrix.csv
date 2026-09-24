@@ -1,0 +1,11 @@
+objective_id,objective,status,evidence_type
+OBJ1,Compile a clean and harmonized state-month cholera outbreak dataset for Nigeria from publicly available reports.,implemented,compiled outcomes and QA
+OBJ2,"Collect and preprocess core predictor datasets on rainfall, temperature, humidity proxies, WASH access, population, poverty, and surface-water exposure.",implemented,processed predictor tables
+OBJ3,Construct a state-month panel dataset covering all 36 states and the FCT in Nigeria.,implemented,final merged panel
+OBJ4,"Describe the spatial, temporal, seasonal, and severity-related patterns of cholera outbreaks in Nigeria.",implemented,descriptive tables and plots
+OBJ5,"Compare outbreak dynamics across outbreak and non-outbreak months, high-risk and low-risk states, and earlier and later periods.",implemented,comparative analyses
+OBJ6,"Examine whether cholera outbreaks are explained more strongly by short-term climatic triggers, persistent structural vulnerability, or their interaction.",implemented,importance grouping and ablation
+OBJ7,Assess the role of lagged climate indicators and other feature structures in improving outbreak prediction.,implemented,lag and block ablations
+OBJ8,Train and compare baseline and advanced machine learning models for state-month cholera outbreak prediction.,implemented,model comparison outputs
+OBJ9,Generate interpretable outbreak probabilities and translate them into simple public-health alert categories.,implemented,forecast alert tables
+OBJ10,"Produce a reproducible codebase, cleaned dataset, and research paper draft suitable for publication and policy use.",partially_implemented,codebase plus evidence pack

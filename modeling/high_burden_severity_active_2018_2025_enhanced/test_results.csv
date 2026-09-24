@@ -1,0 +1,2 @@
+model_name,stage,threshold,accuracy,balanced_accuracy,precision,recall,f1,average_precision,roc_auc
+catboost_deeper,test,0.22006104470661852,0.9391891891891891,0.6558752997601919,0.5,0.3333333333333333,0.4,0.3107133049508936,0.6490807354116708

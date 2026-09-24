@@ -1,0 +1,171 @@
+{
+  "dataset": "C:\\Users\\USER\\Cholera Climate ML\\data\\processed_data\\final\\cholera_weekly_early_warning_v5.csv",
+  "test_year": 2024,
+  "predictor_count": 38,
+  "predictors": [
+    "origin_epi_week",
+    "current_cases",
+    "current_outbreak_binary",
+    "current_incidence_per_100k",
+    "current_week_assumed_zero",
+    "parsed_state_count_in_report",
+    "current_source_recovered",
+    "neighbor_count",
+    "neighbor_observed_count",
+    "neighbor_outbreak_count_current",
+    "neighbor_outbreak_fraction_current",
+    "neighbor_cases_sum_current",
+    "rainfall_total_lag1_month",
+    "rainfall_anomaly_lag1_month",
+    "rainfall_total_lag2_month",
+    "rainfall_anomaly_lag2_month",
+    "rainfall_total_lag3_month",
+    "rainfall_anomaly_lag3_month",
+    "temp_mean_lag1_month",
+    "temp_max_lag1_month",
+    "humidity_proxy_lag1_month",
+    "temp_mean_lag2_month",
+    "temp_max_lag2_month",
+    "humidity_proxy_lag2_month",
+    "temp_mean_lag3_month",
+    "temp_max_lag3_month",
+    "humidity_proxy_lag3_month",
+    "surface_water_occurrence_mean",
+    "seasonal_water_fraction",
+    "maximum_water_extent_fraction",
+    "improved_water_access",
+    "improved_sanitation_access",
+    "poverty_rate",
+    "poverty_gap",
+    "poverty_severity",
+    "population_total",
+    "area_sq_km",
+    "population_density"
+  ],
+  "development_years": [
+    2018,
+    2021
+  ],
+  "test_years": [
+    2024
+  ],
+  "selection_rule": "Highest development OOF average precision; threshold maximizes F1 subject to recall >= 0.75 when feasible.",
+  "tasks": [
+    {
+      "task": "emergence",
+      "target": "emergence_target",
+      "selected_model": "balanced_extra_trees",
+      "selected_threshold": 0.12,
+      "recall_floor_used_for_development_selection": 0.75,
+      "development_rows": 878,
+      "development_oof_rows": 515,
+      "test_rows": 543,
+      "test_week_count": 17,
+      "test_metrics": {
+        "threshold": 0.12,
+        "n": 543,
+        "positives": 51,
+        "prevalence": 0.09392265193370165,
+        "accuracy": 0.26703499079189685,
+        "balanced_accuracy": 0.5603778096604495,
+        "precision": 0.10657596371882086,
+        "recall": 0.9215686274509803,
+        "specificity": 0.1991869918699187,
+        "f1": 0.1910569105691057,
+        "roc_auc": 0.6169296987087518,
+        "average_precision": 0.1344682098696696,
+        "brier_score": 0.19417440598019511,
+        "alert_rate": 0.8121546961325967,
+        "false_alert_rate": 0.8008130081300813,
+        "true_negative": 98,
+        "false_positive": 394,
+        "false_negative": 4,
+        "true_positive": 47
+      },
+      "cluster_bootstrap_95_intervals": {
+        "roc_auc": {
+          "lower_95": 0.5330980153805107,
+          "upper_95": 0.7052483119506145
+        },
+        "average_precision": {
+          "lower_95": 0.09751027916580596,
+          "upper_95": 0.19218536926529764
+        },
+        "precision": {
+          "lower_95": 0.07336577694661679,
+          "upper_95": 0.1439227392449517
+        },
+        "recall": {
+          "lower_95": 0.8472222222222222,
+          "upper_95": 1.0
+        },
+        "f1": {
+          "lower_95": 0.1358131067961165,
+          "upper_95": 0.2487956389452332
+        },
+        "brier_score": {
+          "lower_95": 0.17931554088963342,
+          "upper_95": 0.20943009824995237
+        }
+      }
+    },
+    {
+      "task": "persistence",
+      "target": "persistence_target",
+      "selected_model": "balanced_random_forest",
+      "selected_threshold": 0.29,
+      "recall_floor_used_for_development_selection": 0.75,
+      "development_rows": 269,
+      "development_oof_rows": 188,
+      "test_rows": 86,
+      "test_week_count": 15,
+      "test_metrics": {
+        "threshold": 0.29,
+        "n": 86,
+        "positives": 38,
+        "prevalence": 0.4418604651162791,
+        "accuracy": 0.46511627906976744,
+        "balanced_accuracy": 0.518092105263158,
+        "precision": 0.45121951219512196,
+        "recall": 0.9736842105263158,
+        "specificity": 0.0625,
+        "f1": 0.6166666666666667,
+        "roc_auc": 0.71875,
+        "average_precision": 0.6808651176627403,
+        "brier_score": 0.21500048204762937,
+        "alert_rate": 0.9534883720930233,
+        "false_alert_rate": 0.9375,
+        "true_negative": 3,
+        "false_positive": 45,
+        "false_negative": 1,
+        "true_positive": 37
+      },
+      "cluster_bootstrap_95_intervals": {
+        "roc_auc": {
+          "lower_95": 0.640909708850378,
+          "upper_95": 0.8033647486772487
+        },
+        "average_precision": {
+          "lower_95": 0.5368118885131741,
+          "upper_95": 0.8216418846749952
+        },
+        "precision": {
+          "lower_95": 0.3100863646762755,
+          "upper_95": 0.5844155844155844
+        },
+        "recall": {
+          "lower_95": 0.9177364864864865,
+          "upper_95": 1.0
+        },
+        "f1": {
+          "lower_95": 0.47104256336681016,
+          "upper_95": 0.7368421052631579
+        },
+        "brier_score": {
+          "lower_95": 0.19459494123708332,
+          "upper_95": 0.23205002806816005
+        }
+      }
+    }
+  ]
+}

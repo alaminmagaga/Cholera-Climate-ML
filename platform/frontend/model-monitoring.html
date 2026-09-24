@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/dashboard.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+<title>Model Monitoring | Nigeria Cholera Risk Forecast</title>
+</head>
+<body>
+<div class="app-shell" id="appShell">
+<aside class="app-sidebar d-none d-lg-flex" aria-label="Main navigation"></aside>
+<div class="offcanvas offcanvas-start mobile-offcanvas" tabindex="-1" id="mobileNav"></div>
+<main class="app-main"><div class="page-container">
+<header class="page-header">
+  <div class="header-copy"><button class="mobile-menu d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-label="Open navigation"><i class="bi bi-list"></i></button><div><h1>Model Monitoring</h1><p>Forecast performance, alert burden, and readiness evidence</p></div></div>
+  <div class="header-actions"><button class="sidebar-theme-toggle" type="button" data-sidebar-theme-toggle aria-pressed="false"><span class="theme-swatches"><i class="theme-swatch light"></i><i class="theme-swatch blue"></i></span><span data-theme-label>Light sidebar</span></button><button class="profile-button"><span class="avatar">AM</span></button></div>
+</header>
+
+<section class="monitoring-hero">
+  <div><span class="hero-kicker">Research Validation</span><h2 id="monitoringStatus">Loading evaluation evidence…</h2><p id="monitoringDecision">Performance must be judged with strict temporal validation and an explicit operational alert budget.</p></div>
+  <span class="readiness-chip" id="readinessChip">Evaluating</span>
+</section>
+
+<section class="monitoring-kpis" aria-label="Model evaluation summary">
+  <article class="sh-card compact-kpi"><div class="metric-icon blue"><i class="bi bi-bullseye"></i></div><div><span class="metric-label">Current Recall</span><strong id="metricRecall">—</strong><small>Generic 0.50 cutoff</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon orange"><i class="bi bi-check2-circle"></i></div><div><span class="metric-label">Current Precision</span><strong id="metricPrecision">—</strong><small>Generic 0.50 cutoff</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon red"><i class="bi bi-x-octagon"></i></div><div><span class="metric-label">Missed Outbreaks</span><strong id="metricMissed">—</strong><small>Locked retrospective month</small></div></article>
+  <article class="sh-card compact-kpi"><div class="metric-icon green"><i class="bi bi-list-check"></i></div><div><span class="metric-label">Forecast Coverage</span><strong id="metricCoverage">—</strong><small>Expected 37 units</small></div></article>
+</section>
+
+<section class="monitoring-grid mt-3">
+  <article class="page-panel"><div class="page-panel-header"><div><h3>Candidate Two-Track Policy</h3><p>Persistence surveillance separated from emergence ranking</p></div><span class="badge-soft amber">Shadow validation only</span></div><div class="policy-flow"><div><i class="bi bi-activity"></i><strong>Persistence track</strong><span>States already reporting activity remain under active surveillance.</span></div><div><i class="bi bi-stars"></i><strong>Emergence track</strong><span id="emergencePolicy">Loading…</span></div><div><i class="bi bi-person-check"></i><strong>Human review</strong><span>No model signal becomes an operational alert automatically.</span></div></div></article>
+  <article class="page-panel"><div class="page-panel-header"><div><h3>Locked Audit Result</h3><p>Final month withheld from policy selection</p></div><button class="info-button">i</button></div><div class="audit-metric-grid"><div><span>Emergence Recall</span><strong id="auditRecall">—</strong></div><div><span>Watch Precision</span><strong id="auditPrecision">—</strong></div><div><span>ROC-AUC</span><strong id="auditAuc">—</strong></div><div><span>Average Precision</span><strong id="auditAp">—</strong></div></div><div class="summary-callout danger-callout"><i class="bi bi-shield-exclamation"></i><span id="auditInterpretation">Awaiting results.</span></div></article>
+</section>
+
+<section class="page-panel mt-3"><div class="page-panel-header"><div><h3>Monthly Two-Track Performance</h3><p>Signals combine ongoing-activity surveillance with budgeted emergence watches</p></div><span class="micro-copy" id="auditPeriod"></span></div><div class="table-responsive"><table class="table monitoring-table"><thead><tr><th>Predictor Month</th><th>Observed Events</th><th>Signals</th><th>Recall</th><th>Precision</th><th>False Negatives</th><th>False Positives</th></tr></thead><tbody id="monthlyMetrics"></tbody></table></div></section>
+
+<section class="page-panel mt-3"><div class="page-panel-header"><div><h3>Retrained Transition Challengers</h3><p>Separate models selected before the locked audit month</p></div><span class="badge-soft red" id="challengerDecision">Not promoted</span></div><div class="table-responsive"><table class="table monitoring-table"><thead><tr><th>Task</th><th>Selected Model</th><th>Threshold</th><th>Development Recall</th><th>Audit Recall</th><th>Audit Precision</th><th>Audit F2</th><th>Signals</th><th>Decision</th></tr></thead><tbody id="challengerRows"></tbody></table></div><div class="summary-callout danger-callout mt-2"><i class="bi bi-exclamation-diamond"></i><span id="challengerInterpretation">Retraining evidence is loading.</span></div></section>
+
+<section class="monitoring-grid mt-3">
+  <article class="page-panel"><div class="page-panel-header"><div><h3>Recommended Improvements</h3><p>Highest-value next experiments</p></div></div><div class="recommendation-list" id="recommendations"></div></article>
+  <article class="page-panel"><div class="page-panel-header"><div><h3>Synthetic Data Decision</h3><p>How augmentation will be governed</p></div><span class="badge-soft red">Not primary evidence</span></div><p class="monitoring-copy">Synthetic state-month records can reproduce correlations incorrectly and create temporal leakage. They may be tested only inside training folds, never in calibration or test months, and accepted only if they improve performance on untouched real observations.</p><div class="evidence-rule"><i class="bi bi-lock"></i><span><strong>Acceptance rule:</strong> real locked-month improvement, stable calibration, and no subgroup degradation.</span></div></article>
+</section>
+
+<footer class="page-footer-note"><span>Research monitoring</span><span>|</span><span>Not approved for autonomous or public alerting</span></footer>
+</div></main></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/common.js"></script><script src="assets/js/api.js"></script><script src="assets/js/model-monitoring.js"></script>
+</body></html>

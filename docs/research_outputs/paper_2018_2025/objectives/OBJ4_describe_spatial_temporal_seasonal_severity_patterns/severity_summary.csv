@@ -1,0 +1,4 @@
+severity_class,outbreak_rows,total_cases,mean_cases,states_affected
+low,223,967,4.336322869955157,37
+medium,96,2248,23.416666666666668,30
+high,107,38683,361.5233644859813,25
