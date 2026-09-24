@@ -1,0 +1,17 @@
+model_name,threshold_policy,threshold,accuracy,balanced_accuracy,recall,precision,f1,roc_auc,average_precision,tn,fp,fn,tp
+extra_depth8_leaf2,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+extra_depth8_leaf2,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+xgboost_panel,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+xgboost_panel,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+catboost_panel,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+catboost_panel,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+lightgbm_panel,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+lightgbm_panel,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+xgboost_panel_tuned,fbeta,0.05,0.9831081081081081,0.9831081081081081,0.0,0.0,0.0,,,291,5,0,0
+xgboost_panel_tuned,youden,0.05,0.9831081081081081,0.9831081081081081,0.0,0.0,0.0,,,291,5,0,0
+catboost_panel_tuned,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+catboost_panel_tuned,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+lightgbm_panel_tuned,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+lightgbm_panel_tuned,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+weighted_blend,fbeta,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0
+weighted_blend,youden,0.05,1.0,1.0,0.0,0.0,0.0,,,296,0,0,0

@@ -1,0 +1,87 @@
+{
+  "baseline_reference": {
+    "f1": 0.555,
+    "roc_auc": 0.668,
+    "model": "extra_depth8_leaf2"
+  },
+  "leaderboard_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\performance_experiments\\performance_experiment_leaderboard.csv",
+  "best_experiment": {
+    "experiment": "history_spatial_no_smote",
+    "status": "ok",
+    "best_model": "weighted_blend",
+    "target_column": "outbreak_binary_t_plus_1",
+    "f1": 0.5705705705705706,
+    "roc_auc": 0.6896383186705767,
+    "recall": 0.8636363636363636,
+    "precision": 0.4260089686098655,
+    "beats_baseline_f1": true,
+    "beats_baseline_roc_auc": true
+  },
+  "any_beat_baseline": true,
+  "results": [
+    {
+      "experiment": "full_no_smote",
+      "status": "ok",
+      "best_model": "weighted_blend",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5376344086021505,
+      "roc_auc": 0.6660312805474096,
+      "recall": 0.9090909090909091,
+      "precision": 0.3816793893129771,
+      "beats_baseline_f1": false,
+      "beats_baseline_roc_auc": false
+    },
+    {
+      "experiment": "history_spatial_no_smote",
+      "status": "ok",
+      "best_model": "weighted_blend",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5705705705705706,
+      "roc_auc": 0.6896383186705767,
+      "recall": 0.8636363636363636,
+      "precision": 0.4260089686098655,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true
+    },
+    {
+      "experiment": "history_only_no_smote",
+      "status": "ok",
+      "best_model": "weighted_blend",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5579937304075235,
+      "roc_auc": 0.6710166177908113,
+      "recall": 0.8090909090909091,
+      "precision": 0.4258373205741627,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true
+    },
+    {
+      "experiment": "surge_target_no_smote",
+      "status": "failed"
+    },
+    {
+      "experiment": "full_fbeta2_no_smote",
+      "status": "ok",
+      "best_model": "catboost_panel",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5463659147869674,
+      "roc_auc": 0.6600928641251222,
+      "recall": 0.990909090909091,
+      "precision": 0.3771626297577855,
+      "beats_baseline_f1": false,
+      "beats_baseline_roc_auc": false
+    },
+    {
+      "experiment": "extended_full_no_smote",
+      "status": "ok",
+      "best_model": "extra_depth8_leaf2",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5620437956204379,
+      "roc_auc": 0.6696236559139785,
+      "recall": 0.7,
+      "precision": 0.4695121951219512,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true
+    }
+  ]
+}

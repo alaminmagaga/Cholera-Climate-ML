@@ -1,0 +1,83 @@
+{
+  "baseline_reference": {
+    "f1": 0.555,
+    "roc_auc": 0.668
+  },
+  "current_best_reference": {
+    "f1": 0.571,
+    "roc_auc": 0.69,
+    "experiment": "history_spatial_no_smote"
+  },
+  "leaderboard_path": "C:\\Users\\USER\\Downloads\\Cholera-Climate-ML-master\\Cholera-Climate-ML-master\\modeling\\performance_experiments\\round2\\round2_leaderboard.csv",
+  "best_experiment": {
+    "experiment": "history_spatial_climate",
+    "status": "ok",
+    "best_model": "weighted_blend",
+    "feature_set": "history_spatial_climate",
+    "target_column": "outbreak_binary_t_plus_1",
+    "f1": 0.5827338129496403,
+    "roc_auc": 0.675464320625611,
+    "recall": 0.7363636363636363,
+    "precision": 0.48214285714285715,
+    "beats_baseline_f1": true,
+    "beats_baseline_roc_auc": true,
+    "beats_current_best_f1": true,
+    "beats_current_best_roc_auc": false
+  },
+  "any_beat_current_best": true,
+  "results": [
+    {
+      "experiment": "history_spatial_climate",
+      "status": "ok",
+      "best_model": "weighted_blend",
+      "feature_set": "history_spatial_climate",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5827338129496403,
+      "roc_auc": 0.675464320625611,
+      "recall": 0.7363636363636363,
+      "precision": 0.48214285714285715,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true,
+      "beats_current_best_f1": true,
+      "beats_current_best_roc_auc": false
+    },
+    {
+      "experiment": "history_spatial_region_cal",
+      "status": "failed"
+    },
+    {
+      "experiment": "history_spatial_deep_tune",
+      "status": "ok",
+      "best_model": "weighted_blend",
+      "feature_set": "history_spatial",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5782312925170068,
+      "roc_auc": 0.6861681329423266,
+      "recall": 0.7727272727272727,
+      "precision": 0.46195652173913043,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true,
+      "beats_current_best_f1": true,
+      "beats_current_best_roc_auc": false
+    },
+    {
+      "experiment": "surge_target_history_spatial",
+      "status": "failed"
+    },
+    {
+      "experiment": "extended_history_spatial",
+      "status": "ok",
+      "best_model": "extra_depth8_leaf2",
+      "feature_set": "history_spatial",
+      "target_column": "outbreak_binary_t_plus_1",
+      "f1": 0.5572916666666666,
+      "roc_auc": 0.68069403714565,
+      "recall": 0.9727272727272728,
+      "precision": 0.3905109489051095,
+      "beats_baseline_f1": true,
+      "beats_baseline_roc_auc": true,
+      "beats_current_best_f1": false,
+      "beats_current_best_roc_auc": false
+    }
+  ]
+}

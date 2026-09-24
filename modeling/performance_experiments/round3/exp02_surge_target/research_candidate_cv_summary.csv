@@ -1,0 +1,8 @@
+model_name,mean_average_precision,mean_roc_auc
+extra_depth8_leaf2,0.0,0.0
+xgboost_panel,0.0,0.0
+catboost_panel,0.0,0.0
+lightgbm_panel,0.0,0.0
+xgboost_panel_tuned,0.0,0.0
+catboost_panel_tuned,0.0,0.0
+lightgbm_panel_tuned,0.0,0.0
