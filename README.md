@@ -25,7 +25,7 @@ Start with these files:
 
 - Research evidence: [`docs/research_outputs/paper_2018_2025/paper_research_evidence_pack.md`](docs/research_outputs/paper_2018_2025/paper_research_evidence_pack.md)
 - Model comparison: [`docs/research_outputs/paper_2018_2025/model_performance_comparison_table.csv`](docs/research_outputs/paper_2018_2025/model_performance_comparison_table.csv)
-- Current manuscript: [`docs/research_outputs/paper_2018_2025/cholera_nigeria_ml_paper_v3_revised.docx`](docs/research_outputs/paper_2018_2025/cholera_nigeria_ml_paper_v3_revised.docx)
+- Earlier manuscript drafts (**superseded; reference lists contain unverified and fabricated citations, so do not cite or reuse them**): [`docs/research_outputs/paper_2018_2025/`](docs/research_outputs/paper_2018_2025/). Use [`CITATION_CORRECTIONS.md`](docs/research_outputs/paper_2018_2025/CITATION_CORRECTIONS.md) and [`references_verified.bib`](docs/research_outputs/paper_2018_2025/references_verified.bib) instead.
 - Operational-policy audit: [`modeling/early_warning_policy_study/study_summary.json`](modeling/early_warning_policy_study/study_summary.json)
 - Weekly model-selection decision: [`docs/research_outputs/WEEKLY_MODEL_SELECTION.md`](docs/research_outputs/WEEKLY_MODEL_SELECTION.md)
 - Data guide: [`data/README.md`](data/README.md)

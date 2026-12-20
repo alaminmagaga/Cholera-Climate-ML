@@ -51,3 +51,13 @@ The similarly named base and temporal-feature files are upstream variants. Recor
 ## Minimum QA
 
 Verify unique state-month keys, 37 canonical geographic units, valid periods, sensible numeric ranges, source coverage, missingness, and temporal availability. Review the `_qa.json` files and `docs/qa_checklist.md` before modeling.
+
+## What is in Git, and what is not
+
+Everything needed to reproduce the analyses is committed: raw NCDC situation reports, CHIRPS, ERA5, JMP, JRC surface-water and poverty sources, boundaries, all `processed_data/` tables, and the final modelling panels. Raster files (`*.tif`) are stored with **Git LFS**, so run `git lfs install` before cloning, or `git lfs pull` afterwards.
+
+One file is deliberately **not** committed:
+
+| File | Size | Why it is excluded | How to obtain it |
+|---|---|---|---|
+| `Raw data/worldpop/nga_pop_2025_CN_100m_R2025A_v1.tif` | ~157 MB | Not used by any script. Population features come from `nga_pop_2025_CN_1km_R2024B_UA_v1.tif` (see `scripts/data/aggregate_worldpop_population.py`), which is committed. | Download "Nigeria, 2025, constrained, 100 m, release R2025A" from WorldPop (https://www.worldpop.org), only if you need 100 m population. |
