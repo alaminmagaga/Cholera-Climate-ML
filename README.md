@@ -31,6 +31,69 @@ Start with these files:
 - Data guide: [`data/README.md`](data/README.md)
 - Modeling guide: [`modeling/README.md`](modeling/README.md)
 - External collaboration protocol: [External model-improvement challenge](#external-model-improvement-challenge)
+- **Latest result and how to replicate it: [Weekly emergence/persistence benchmark](#weekly-emergencepersistence-benchmark-latest-result)**
+
+## Weekly emergence/persistence benchmark (latest result)
+
+This is the most rigorous evaluation in the repository and the recommended starting point for anyone continuing the work.
+
+**Task.** Forecast, one week ahead and for each of the 37 units, whether a state will report cholera. The task is split into two separate problems:
+
+- *emergence*: next-week activity in a state with no reported cases this week;
+- *persistence*: next-week activity in a state with cases this week.
+
+Rows are built only from weeks exactly seven days apart: 48 week pairs and 1,776 state-rows, from 2018, 2021 and 2024.
+
+**Protocol.** Nested rolling-origin evaluation: 12 initial weeks, then four chronological outer test blocks. Inside each outer training set, the last 25% of weeks are used to choose the model family (logistic regression, balanced random forest or balanced Extra Trees) and the alert threshold (maximum F1 with recall ≥ 0.75). Test weeks are never used for fitting, selection or thresholding. Seven simple baselines and five leave-one-feature-group-out ablations are run through exactly the same folds and threshold rule. Uncertainty comes from a 2,000-sample bootstrap that resamples whole weeks, paired across methods.
+
+**Main findings** (pooled outer-fold test sets: 1,058 emergence rows with 114 events, 274 persistence rows with 157 events):
+
+| Task | Full 38-feature ensemble | Best simple baseline | Paired difference (95% CI) |
+|---|---|---|---|
+| Emergence | ROC-AUC 0.651, AP 0.181, Brier 0.143 | State history rate: ROC-AUC 0.625. 3-feature logistic: AP 0.227, Brier 0.093 | ROC-AUC vs state history +0.027 [−0.014, 0.067]; Brier significantly worse than every baseline |
+| Persistence | ROC-AUC 0.693, F1 0.676 | Current-cases logistic: ROC-AUC 0.731, F1 0.732 | ROC-AUC −0.039 [−0.119, 0.055]; F1 −0.057 [−0.115, −0.008] |
+
+- At a one-week horizon the full ensemble is **not significantly better at ranking** than one- to three-variable surveillance baselines, and for persistence it is significantly worse on F1.
+- Removing **climate** features does not significantly change ROC-AUC for either task. For emergence it does worsen calibration and F1.
+- For persistence, only **outbreak history** matters significantly. For emergence, structural vulnerability and reporting/season features matter.
+- The earlier **monthly** models (`primary_2018_2025_ensemble/`) reach F1 0.536–0.556 only by alerting on 93–100% of state-months. The rule "next month equals this month" achieves F1 0.552 at a 38% alert rate.
+
+**Replicate it** (from the repository root, Python 3.14; about 15 minutes on a laptop):
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements-lock.txt
+
+# Optional: rebuild the weekly dataset from the processed NCDC/climate tables (already committed)
+python scripts\data\build_weekly_v5_dataset.py
+
+# Full-model nested evaluation (reproduces modeling/weekly_v6_existing_nested/)
+python modeling\train_weekly_v6_nested.py
+
+# Baselines, ablations and week-cluster bootstrap (writes modeling/weekly_baselines_ablation/)
+python modeling\evaluate_weekly_baselines.py
+
+# Monthly models vs the last-month rule
+python modeling\evaluate_monthly_last_month_baseline.py
+
+# Tests, including temporal-leakage checks
+python -m pytest -p no:cacheprovider -q tests
+```
+
+Outputs in `modeling/weekly_baselines_ablation/`:
+
+| File | Contents |
+|---|---|
+| `baseline_ablation_metrics.csv` | Every method: confusion counts, ROC-AUC, AP, F1, Brier, alert rate, bootstrap CIs |
+| `paired_bootstrap_vs_v5.csv` | Paired differences (full model minus comparator) with 95% CIs |
+| `per_fold_ranking_metrics.csv` | ROC-AUC/AP per outer fold, for checking temporal stability |
+| `{emergence,persistence}_aligned_predictions.csv` | Row-level probabilities and alerts for every method on identical rows |
+| `monthly_last_month_baseline.csv` | Monthly models vs the last-month rule on the 296-row held-out period |
+
+Re-running the full-model evaluation reproduces the stored V5 predictions to within 1e-15 (seed 42).
+
+**Ways to continue the work:** collect more consecutive weekly reports, especially the gaps in 2019–2020 and 2022–2023; distinguish explicit zero reports from states simply not listed (80% of state-weeks are currently such inferred zeros); test longer horizons (2–4 weeks); add sub-state data or flood and displacement indicators; and try sequence or graph models. Always compare against the baselines above, on the same rows.
 
 ## Publication and reporting framework
 
@@ -322,6 +385,7 @@ Before proposing a new model, review the existing experiment outputs. The projec
 | Emergence/persistence split | `modeling/transition_challengers/` | More defensible target design; still weak for emergence |
 | Weekly V5 baseline | `modeling/weekly_v5/` | Current weekly research baseline; not deployment approved |
 | Weekly V6 existing-data features | `modeling/weekly_v6_existing_nested/` | Experimental: small emergence ranking gains, but lower recall/F1 and worse persistence discrimination |
+| Simple baselines, feature-group ablations, week-cluster bootstrap | `modeling/weekly_baselines_ablation/` | Full ensemble not significantly better at ranking than 1–3-variable baselines; climate adds no significant ranking skill |
 
 Naive SMOTE/GAN-generated state-months are not recommended as primary evidence. If synthetic data are tested, generation must occur inside training folds, obey epidemiological constraints, and be evaluated on untouched real months.
 
@@ -336,7 +400,7 @@ The project was developed with Python and a local virtual environment. From Powe
 python --version
 ```
 
-There is no single locked root dependency manifest yet. Inspect imports and use the environment supplied with the repository; `platform/backend/requirements.txt` covers the API only, not the complete research workflow. For external submissions, provide a locked `requirements.txt`, `environment.yml`, or equivalent.
+Install dependencies with `pip install -r requirements-lock.txt`, which lists the exact versions used for the weekly benchmark (Python 3.14.0). `requirements.txt` gives looser minimum versions for the wider project, and `platform/backend/requirements.txt` covers the API only.
 
 ### Recommended execution order
 
@@ -505,7 +569,23 @@ A manuscript must not claim “all data are available” until these permissions
 
 ## Citation and source acknowledgement
 
-Any publication or derivative analysis should cite the original data providers (NCDC, CHIRPS, Copernicus/ERA5, WHO/UNICEF JMP, WorldPop, the poverty-data publisher, JRC Global Surface Water, and geoBoundaries) according to their current terms. A formal project citation and repository license have not yet been finalized; contact the project owner before redistribution or publication.
+Any publication or derivative analysis should cite this repository (see [`CITATION.cff`](CITATION.cff)) and the original data providers (NCDC, CHIRPS, Copernicus/ERA5, WHO/UNICEF JMP, WorldPop, the poverty-data publisher, JRC Global Surface Water, and geoBoundaries) according to their current terms.
+
+### Licences
+
+- **Code and project documentation:** [MIT License](LICENSE). You may reuse, modify and build on the code, provided you keep the copyright notice.
+- **Third-party data** under `data/` keep their original terms. Check each provider's current terms before redistributing:
+
+| Source | Terms (check the current version) |
+|---|---|
+| NCDC cholera situation reports | Public reports from the Nigeria Centre for Disease Control; cite NCDC |
+| CHIRPS v2 | Public domain; cite Funk et al. (2015) |
+| ERA5 (Copernicus Climate Data Store) | Copernicus licence; acknowledge Copernicus/ECMWF |
+| WHO/UNICEF JMP | WHO/UNICEF terms of use; cite the JMP |
+| WorldPop | CC BY 4.0 |
+| JRC Global Surface Water | Free use with attribution; cite Pekel et al. (2016) |
+| geoBoundaries | CC BY 4.0; see `data/boundaries/*/CITATION-AND-USE-geoBoundaries.txt` |
+| Nigerian poverty statistics | National Bureau of Statistics publication terms |
 
 ## Pre-submission publication checklist
 

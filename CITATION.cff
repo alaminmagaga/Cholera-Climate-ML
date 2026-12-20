@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or the processed datasets, please cite this repository and the original data providers listed in README.md."
+title: "Cholera-Climate-ML: Leakage-controlled forecasting of cholera activity across Nigerian states"
+type: software
+authors:
+  - name: "Cholera-Climate-ML contributors"
+repository-code: "https://github.com/alaminmagaga/Cholera-Climate-ML"
+license: MIT
+keywords:
+  - cholera
+  - early warning
+  - forecasting
+  - climate and health
+  - Nigeria
+  - machine learning
