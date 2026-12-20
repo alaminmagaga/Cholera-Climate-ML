@@ -25,6 +25,8 @@ Predict `outbreak_binary` for a Nigerian state-month. The primary comparison is 
 | `train_transition_challengers.py` | Separate emergence and persistence challengers |
 | `train_weekly_v5.py` | Weekly emergence/persistence baseline and locked 2024 evaluation |
 | `train_weekly_v6_nested.py` | Paired nested comparison of V5 and experimental V6 existing-data features |
+| `evaluate_weekly_baselines.py` | Simple baselines, leave-one-group-out ablations and week-cluster bootstrap on the V5 nested folds |
+| `evaluate_monthly_last_month_baseline.py` | Monthly ensemble models vs the "next month = this month" rule on the held-out period |
 
 ## Experiment directories
 
@@ -45,6 +47,7 @@ Predict `outbreak_binary` for a Nigerian state-month. The primary comparison is 
 | `transition_challengers/` | Emergence/persistence | Exact consecutive-month risk sets |
 | `weekly_v5/` | Weekly emergence/persistence | Current research baseline; not deployment approved |
 | `weekly_v6_existing_nested/` | Weekly feature experiment | Experimental comparison; not the official baseline |
+| `weekly_baselines_ablation/` | Weekly baselines and ablations | Same rows, folds and threshold rule as V5; paired bootstrap CIs |
 
 The weekly model-selection decision and complete metric interpretation are recorded in
 `../docs/research_outputs/WEEKLY_MODEL_SELECTION.md`. Preserve both versions: V5 is the
